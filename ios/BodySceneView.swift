@@ -27,7 +27,7 @@ enum BodyViewAngle: CaseIterable, Identifiable {
     var label: LocalizedStringKey {
         switch self {
         case .front: "Front"
-        case .back: "Back"
+        case .back: "Back view"
         case .right: "Right"
         case .left: "Left"
         }
@@ -44,10 +44,18 @@ enum BodyViewAngle: CaseIterable, Identifiable {
     }
 }
 
-/// A new id turns the body again, even to the same side.
+/// A new id shows the whole body again, even from the same side. No side: from where the camera is now.
 struct BodyLook: Equatable {
-    var side: BodyViewAngle = .front
+    var side: BodyViewAngle? = .front
     var id = UUID()
+}
+
+/// What covers the body on screen, in points: the buttons at the top and the panel at the bottom, small (when
+/// the whole body is shown) and medium (when a piece is open). The camera frames the body in what is left.
+struct BodyInsets: Equatable {
+    var top: CGFloat = 0
+    var compact: CGFloat = 0
+    var medium: CGFloat = 0
 }
 
 /// A piece chosen from the list: the camera goes to it.
@@ -64,6 +72,7 @@ struct BodySceneView: UIViewRepresentable {
     let marks: [PainMark]
     let look: BodyLook
     let focus: BodyFocus?
+    var insets = BodyInsets()
     /// Pieces between the camera and a piece chosen by name: hidden, so a deep muscle is seen.
     var onUncover: (Set<String>) -> Void = { _ in }
     let onPick: (BodyPoint?) -> Void
@@ -71,7 +80,8 @@ struct BodySceneView: UIViewRepresentable {
     func makeCoordinator() -> Coordinator { Coordinator(pieces: pieces) }
 
     func makeUIView(context: Context) -> SCNView {
-        let view = SCNView(frame: .zero)
+        let view = StageView(frame: .zero)
+        view.onResize = { [weak coordinator = context.coordinator] in coordinator?.resized() }
         view.scene = context.coordinator.scene
         view.backgroundColor = .clear
         view.antialiasingMode = .multisampling4X
@@ -94,13 +104,17 @@ struct BodySceneView: UIViewRepresentable {
     func updateUIView(_ view: SCNView, context: Context) {
         let coordinator = context.coordinator
         coordinator.onPick = onPick
+        if coordinator.insets != insets {
+            coordinator.insets = insets
+            coordinator.resized()
+        }
         coordinator.paint(layer: layer, hidden: hidden, selected: selected, marks: marks)
         coordinator.place(marks)
         if coordinator.lastLook != look {
             let first = coordinator.lastLook == nil
             coordinator.lastLook = look
-            // The first look waits for the view's size: it decides how far the camera stands.
-            DispatchQueue.main.async { coordinator.turn(to: look.side, animated: !first) }
+            // The first look waits for the view's size (StageView calls back): it decides how far the camera stands.
+            if !first { coordinator.turn(to: look.side, animated: true) }
         }
         if let focus, coordinator.lastFocus != focus {
             coordinator.lastFocus = focus
@@ -113,14 +127,33 @@ struct BodySceneView: UIViewRepresentable {
         }
     }
 
+    /// Tells when its size changes, so the whole body is framed for the space it really has.
+    final class StageView: SCNView {
+        var onResize: (() -> Void)?
+        private var lastSize: CGSize = .zero
+
+        override func layoutSubviews() {
+            super.layoutSubviews()
+            guard bounds.size != lastSize, bounds.width > 1, bounds.height > 1 else { return }
+            lastSize = bounds.size
+            onResize?()
+        }
+    }
+
     final class Coordinator: NSObject {
         static let center = SCNVector3(0, 0.79, 0.09)
-        private static let distance: Float = 3.75
+        private static let fieldOfView: Float = 28
+        /// The body is 1.72 m tall and 0.66 m wide with the arms, plus a little air.
+        private static let frameHeight: Float = 1.72 * 1.1
+        private static let frameWidth: Float = 0.66 * 1.2
+        /// The camera went close to a piece: a new size doesn't pull it back.
+        private var isClose = false
 
         let scene = SCNScene()
         let camera = SCNNode()
         weak var view: SCNView?
         var onPick: ((BodyPoint?) -> Void)?
+        var insets = BodyInsets()
         var lastLook: BodyLook?
         var lastFocus: BodyFocus?
 
@@ -195,26 +228,75 @@ struct BodySceneView: UIViewRepresentable {
 
         // MARK: Camera
 
-        func turn(to side: BodyViewAngle, animated: Bool) {
-            guard let view else { return }
-            let size = view.bounds.size
-            let aspect = size.height > 0 ? Float(size.width / size.height) : 0.6
-            // A narrow screen needs more distance for the arms to fit.
-            let fit = max(1, 0.5 / aspect)
-            let target = SIMD3<Float>(Self.center.x, Self.center.y, Self.center.z)
-            glide(target: target, to: target + side.direction * Self.distance * fit, animated: animated)
+        func resized() {
+            if !isClose { turn(to: lastLook?.side ?? .front, animated: false) }
+        }
+
+        /// The whole body, as large as the free space allows: from a side, or from where the camera is now.
+        func turn(to side: BodyViewAngle?, animated: Bool) {
+            guard let view, view.bounds.width > 1, view.bounds.height > 1 else { return }
+            isClose = false
+            let height = Float(view.bounds.height)
+            let free = max(0.3, (height - Float(insets.top + insets.compact)) / height)
+            let aspect = Float(view.bounds.width) / height
+            let half = tan(Self.fieldOfView / 2 * .pi / 180)
+            // Whichever is tighter: the height of the body in the free space, or its width on a narrow screen.
+            let distance = max(Self.frameHeight / 2 / (half * free), Self.frameWidth / 2 / (half * aspect))
+            let middle = SIMD3<Float>(Self.center.x, Self.center.y, Self.center.z)
+            let previous = SIMD3<Float>(view.defaultCameraController.target.x, view.defaultCameraController.target.y,
+                                        view.defaultCameraController.target.z)
+            var direction = side?.direction ?? (camera.simdPosition - previous)
+            direction.y = side == nil ? min(max(direction.y, -0.3), 0.3) : 0
+            if simd_length(direction) < 0.001 { direction = [0, 0, 1] }
+            let target = middle + [0, lift(distance: distance, bottom: insets.compact), 0]
+            glide(target: target, to: target + simd_normalize(direction) * distance, animated: animated)
+        }
+
+        /// How far above a point the camera must look, so the point sits in the middle of the free space and not
+        /// under the panel.
+        private func lift(distance: Float, bottom: CGFloat) -> Float {
+            guard let view, view.bounds.height > 1 else { return 0 }
+            let height = view.bounds.height
+            let offset = Float((insets.top - bottom) / 2 / (height / 2))
+            // A free space lower than the middle of the view (tall top bar): the camera looks above the point.
+            return offset * tan(Self.fieldOfView / 2 * .pi / 180) * distance
+        }
+
+        /// A piece just tapped: if the panel that opens would cover it, the body rises a little.
+        private func reveal(_ point: SIMD3<Float>) {
+            guard let view, view.bounds.height > 1 else { return }
+            let height = view.bounds.height
+            let projected = view.projectPoint(SCNVector3(point.x, point.y, point.z))
+            let free = (insets.top + 40)...(height - insets.medium - 40)
+            guard !free.contains(CGFloat(projected.y)) else { return }
+            let wanted = insets.top + (height - insets.top - insets.medium) / 2
+            let distance = simd_distance(camera.simdPosition, point)
+            let shift = Float((CGFloat(projected.y) - wanted) / (height / 2)) * tan(Self.fieldOfView / 2 * .pi / 180) * distance
+            let target = SIMD3<Float>(view.defaultCameraController.target.x, view.defaultCameraController.target.y,
+                                      view.defaultCameraController.target.z) - [0, shift, 0]
+            glide(target: target, to: camera.simdPosition - [0, shift, 0], animated: true)
         }
 
         /// Goes to a piece and gives back the point of its surface the camera sees, and what covers it from there.
-        func focus(on node: String) -> (BodyPoint, Set<String>)? {
+        /// The camera goes to a piece: seen from the side it sits on, close enough to tell it apart, far enough to see
+        /// where on the body it is, and above the panel. Gives back from where it looks.
+        @discardableResult
+        func approach(_ node: String) -> (position: SIMD3<Float>, direction: SIMD3<Float>, middle: SIMD3<Float>)? {
             guard let piece = pieces[node] else { return nil }
             let middle = SIMD3<Float>(piece.center.x, piece.center.y, piece.center.z)
-            // Seen from the side it sits on: front, back or out.
             var direction = SIMD3<Float>(middle.x * 1.2, 0, middle.z - Self.center.z)
             if simd_length(direction) < 0.0001 { direction = [0, 0, 1] }
             direction = simd_normalize(direction)
-            let position = middle + direction * max(1, piece.size * 3)
-            glide(target: middle, to: position, animated: true)
+            let distance = max(1.4, piece.size * 3)
+            let target = middle + [0, lift(distance: distance, bottom: insets.medium), 0]
+            let position = target + direction * distance
+            isClose = true
+            glide(target: target, to: position, animated: true)
+            return (position, direction, middle)
+        }
+
+        func focus(on node: String) -> (BodyPoint, Set<String>)? {
+            guard let piece = pieces[node], let (position, direction, middle) = approach(node) else { return nil }
             var best = middle
             var least = Float.greatestFiniteMagnitude
             for v in piece.vertices {
@@ -245,7 +327,7 @@ struct BodySceneView: UIViewRepresentable {
         private func glide(target: SIMD3<Float>, to position: SIMD3<Float>, animated: Bool) {
             view?.defaultCameraController.target = SCNVector3(target.x, target.y, target.z)
             // A pinch may have narrowed the lens: each new look starts from the same one.
-            camera.camera?.fieldOfView = 28
+            camera.camera?.fieldOfView = CGFloat(Self.fieldOfView)
             SCNTransaction.begin()
             SCNTransaction.animationDuration = animated ? 0.9 : 0
             SCNTransaction.animationTimingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
@@ -327,6 +409,8 @@ struct BodySceneView: UIViewRepresentable {
                 if let hit = view.hitTest(point, options: options).first, let name = hit.node.name {
                     let w = hit.worldCoordinates
                     onPick?(BodyPoint(node: name, x: Double(w.x), y: Double(w.y), z: Double(w.z)))
+                    // The camera goes to what was tapped, so it is clear what the panel talks about.
+                    if approach(name) == nil { reveal(SIMD3(w.x, w.y, w.z)) }
                     return
                 }
             }

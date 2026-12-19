@@ -1,4 +1,4 @@
-Kinesia body: the 3D body of Kinesia's pain map and the code that draws it.
+Kinesia body: the 3D body of Kinesia's pain map, its 3D face, and the code that draws them.
 © 2026 Arcade Studio.
 
 Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
@@ -15,4 +15,9 @@ This work is adapted from:
   divided into body zones.
 - Z-Anatomy (https://github.com/Z-Anatomy/The-blend), licensed under CC Attribution-ShareAlike 4.0 International
   (https://creativecommons.org/licenses/by-sa/4.0/). Modified: muscles aligned to the BodyParts3D skeleton,
-  merged by muscle and side, simplified.
+  merged by muscle and side, simplified. The face
+  uses its facial muscles, facial and trigeminal nerves and skull bones, aligned to the BodyParts3D skull, simplified
+  and tied to the ICT-FaceKit skin.
+- ICT-FaceKit, © 2020 USC Institute for Creative Technologies, MIT licence (https://github.com/USC-ICT/ICT-FaceKit);
+  its notice is in LICENSE-ICT-FaceKit.txt.
+  The generic head and its expressions, mixed into the movements of the facial test.
