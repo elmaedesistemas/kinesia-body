@@ -1,0 +1,18 @@
+Kinesia body: the 3D body of Kinesia's pain map and the code that draws it.
+© 2026 Arcade Studio.
+
+Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+You may share and adapt this material for any purpose, including commercially, as long as you give appropriate
+credit, provide a link to the licence, indicate if changes were made, and distribute your contributions under the
+same licence.
+
+This work is adapted from:
+
+- BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International
+  (https://creativecommons.org/licenses/by/4.0/). Modified: parts merged by muscle and side, simplified, skin
+  divided into body zones.
+- Z-Anatomy (https://github.com/Z-Anatomy/The-blend), licensed under CC Attribution-ShareAlike 4.0 International
+  (https://creativecommons.org/licenses/by-sa/4.0/). Modified: muscles aligned to the BodyParts3D skeleton,
+  merged by muscle and side, simplified.

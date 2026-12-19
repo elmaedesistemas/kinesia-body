@@ -1,0 +1,286 @@
+// BodyViewer.tsx
+// kinesia-web
+//
+// Created by Deiby Mejia Ruiz on 16/12/26.
+//
+// The 3D body in the studio (see ../studio/scene): tells which piece was touched and shows the pain marks.
+
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import * as THREE from "three";
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
+import type { Layer } from "@/lib/anatomy";
+import { painColor, type PainMark } from "@/lib/painMap";
+import { openStudio, xrayMaterial } from "../studio/scene";
+
+export type BodyView = "front" | "back" | "right" | "left";
+export type BodyPoint = { node: string; x: number; y: number; z: number };
+
+const CENTER = new THREE.Vector3(0, 0.79, 0.09);
+const DISTANCE = 3.75;
+const DIRECTIONS: Record<BodyView, [number, number, number]> = { front: [0, 0, 1], back: [0, 0, -1], right: [-1, 0, 0], left: [1, 0, 0] };
+const CLAY: Record<Layer, string> = { skin: "#a8a6a2", muscle: "#a3a19d", bone: "#cfcac0" };
+const TENDONS = new Set(["iliotibialTract", "achillesTendon"]);
+const SELECTED = new THREE.Color("#7fe9da");
+
+/** Grey clay. Neighbouring muscles are slightly lighter or darker, so their edges can be told apart. */
+function baseColor(node: string): THREE.Color {
+  const [layer, key] = node.split(":") as [Layer, string];
+  if (TENDONS.has(key)) return new THREE.Color("#c4c0b8");
+  const color = new THREE.Color(CLAY[layer]);
+  if (layer === "muscle") {
+    const hash = [...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 997, 7);
+    color.offsetHSL(0, 0, ((hash % 11) - 5) * 0.009);
+  }
+  return color;
+}
+
+type Look = { layer: Layer; hidden: ReadonlySet<string>; selected: string | null; marks: PainMark[] };
+type Piece = THREE.Mesh<THREE.BufferGeometry, THREE.Material>;
+
+/** What React tells the scene to do. */
+type Stage = {
+  look: (view: BodyView, intro?: boolean) => void;
+  focus: (node: string) => BodyPoint | null;
+  paint: (look: Look) => void;
+  /** Returns how to take them off. */
+  placeMarks: (marks: PainMark[]) => () => void;
+};
+
+export function BodyViewer({
+  layer,
+  view,
+  hidden,
+  selected,
+  focus,
+  marks,
+  calm = false,
+  onPick,
+  onFocused,
+}: {
+  layer: Layer;
+  /** A new object turns the body again, even to the same side. */
+  view: { side: BodyView };
+  hidden: ReadonlySet<string>;
+  selected: string | null;
+  /** A piece chosen from the list: the camera goes to it. A new object repeats it. */
+  focus: { node: string } | null;
+  marks: PainMark[];
+  /** Inside a page that scrolls: it turns, but the wheel and a vertical swipe move the page. Fixed on mount. */
+  calm?: boolean;
+  onPick: (point: BodyPoint | null) => void;
+  onFocused: (point: BodyPoint) => void;
+}) {
+  const host = useRef<HTMLDivElement>(null);
+  const [stage, setStage] = useState<Stage | null>(null);
+  const [failed, setFailed] = useState(false);
+  const pick = useRef(onPick);
+  const focused = useRef(onFocused);
+  useEffect(() => {
+    pick.current = onPick;
+    focused.current = onFocused;
+  });
+
+  useEffect(() => {
+    const element = host.current;
+    if (!element) return;
+    let gone = false;
+    const pieces = new Map<string, Piece>();
+    const studio = openStudio(element, {
+      near: 0.35,
+      far: 5.5,
+      onTap: (under) => {
+        const touchable = [...pieces.values()].filter((m) => m.userData.touchable);
+        // A fingertip is wider than the gaps between muscles: if it falls in one, take what is right beside it.
+        let hit = under(touchable);
+        for (const [dx, dy] of [[-8, 0], [8, 0], [0, -8], [0, 8], [-14, 0], [14, 0]]) hit ??= under(touchable, dx, dy);
+        pick.current(hit ? { node: hit.object.userData.node as string, x: hit.point.x, y: hit.point.y, z: hit.point.z } : null);
+      },
+    });
+    if (!studio) {
+      queueMicrotask(() => setFailed(true));
+      return;
+    }
+    const { scene, camera, controls, render, glide } = studio;
+    if (calm) {
+      controls.enableZoom = false;
+      controls.enablePan = false;
+      studio.renderer.domElement.style.touchAction = "pan-y";
+    }
+
+    const look = (side: BodyView, intro = false) => {
+      // A narrow screen needs more distance for the arms to fit.
+      const fit = Math.max(1, 0.5 / camera.aspect);
+      const position = CENTER.clone().addScaledVector(new THREE.Vector3(...DIRECTIONS[side]), DISTANCE * fit);
+      if (intro) {
+        // It opens close to the shoulder and steps back to the whole body.
+        controls.target.set(-0.06, 1.22, 0.06);
+        camera.position.set(-1.1, 1.4, 0.75);
+      }
+      glide(CENTER, position, intro ? 1900 : 900);
+    };
+
+    const solid = new Map<string, THREE.MeshStandardMaterial>();
+    const ghost = xrayMaterial();
+    const group = new THREE.Group();
+    scene.add(group);
+
+    const focus = (node: string): BodyPoint | null => {
+      const mesh = pieces.get(node);
+      if (!mesh) return null;
+      const box = new THREE.Box3().setFromObject(mesh);
+      const middle = box.getCenter(new THREE.Vector3());
+      const size = box.getSize(new THREE.Vector3()).length();
+      // Seen from the side it sits on: front, back or out.
+      const direction = new THREE.Vector3(middle.x * 1.2, 0, middle.z - CENTER.z || 0.01).normalize();
+      const position3 = middle.clone().addScaledVector(direction, Math.max(1, size * 3));
+      glide(middle, position3);
+      // The point of its surface closest to the camera's line of sight.
+      const ray = new THREE.Ray(position3.clone(), direction.clone().negate());
+      const position = mesh.geometry.getAttribute("position");
+      const v = new THREE.Vector3();
+      const best = new THREE.Vector3();
+      let least = Infinity;
+      for (let i = 0; i < position.count; i++) {
+        v.fromBufferAttribute(position, i).applyMatrix4(mesh.matrixWorld);
+        const score = ray.distanceSqToPoint(v) * 4 + v.distanceToSquared(position3) * 0.05;
+        if (score < least) {
+          least = score;
+          best.copy(v);
+        }
+      }
+      return { node, x: best.x, y: best.y, z: best.z };
+    };
+
+    // The chosen piece also shows through what covers it: most deep muscles can't be seen otherwise.
+    const glow = new THREE.Mesh(
+      new THREE.BufferGeometry(),
+      new THREE.MeshBasicMaterial({ color: SELECTED, transparent: true, opacity: 0.3, depthTest: false, depthWrite: false }),
+    );
+    glow.visible = false;
+    glow.matrixAutoUpdate = false;
+    glow.frustumCulled = false;
+    scene.add(glow);
+
+    /** What is shown and in which color. */
+    const paint = ({ layer, hidden, selected, marks }: Look) => {
+      const pain = new Map<string, number>();
+      for (const m of marks) pain.set(m.node, Math.max(pain.get(m.node) ?? 0, m.intensity));
+      for (const [node, mesh] of pieces) {
+        const own = node.split(":")[0] as Layer;
+        const xray = layer === "bone" && own === "skin";
+        mesh.visible = xray || (!hidden.has(node) && (own === layer || (layer === "muscle" && own === "bone")));
+        mesh.material = xray ? ghost : solid.get(node)!;
+        mesh.userData.touchable = mesh.visible && !xray;
+        if (xray) continue;
+        const color = baseColor(node);
+        // Skin zones are large: there only the point is colored, not the whole abdomen.
+        const intensity = pain.get(node);
+        if (intensity !== undefined && own !== "skin") color.lerp(new THREE.Color(painColor(intensity)), 0.7);
+        if (node === selected) color.lerp(SELECTED, 0.6);
+        const clay = solid.get(node)!;
+        clay.color.copy(color);
+        clay.emissive.copy(SELECTED);
+        clay.emissiveIntensity = node === selected ? 0.12 : 0;
+      }
+      const chosen = selected ? pieces.get(selected) : undefined;
+      glow.visible = !!chosen?.visible;
+      if (chosen) {
+        glow.geometry = chosen.geometry;
+        glow.matrix.copy(chosen.matrixWorld);
+      }
+      render();
+    };
+
+    const dotShape = new THREE.SphereGeometry(1, 20, 14);
+    const placeMarks = (marks: PainMark[]) => {
+      const dots = marks.flatMap((m) =>
+        // Twice: solid where it is in sight, faint through the body so a mark behind is never missed.
+        [true, false].map((through) => {
+          const material = new THREE.MeshBasicMaterial({
+            color: painColor(m.intensity), transparent: true, opacity: through ? 0.28 : 0.85, depthTest: !through,
+          });
+          const dot = new THREE.Mesh(dotShape, material);
+          dot.position.set(m.x, m.y, m.z);
+          dot.scale.setScalar(0.012 + m.intensity * 0.0014);
+          dot.renderOrder = through ? 1 : 2;
+          group.add(dot);
+          return dot;
+        }),
+      );
+      render();
+      return () => {
+        for (const dot of dots) {
+          group.remove(dot);
+          dot.material.dispose();
+        }
+      };
+    };
+
+    new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load(
+      "/anatomy/body.glb",
+      (gltf) => {
+        if (gone) return;
+        gltf.scene.updateMatrixWorld(true);
+        gltf.scene.traverse((o) => {
+          if (!(o instanceof THREE.Mesh)) return;
+          // three removes the colons from `name`; the original stays in userData.
+          const node = String(o.userData.name ?? "");
+          if (!node) return;
+          if (!o.geometry.getAttribute("normal")) o.geometry.computeVertexNormals();
+          const clay = new THREE.MeshStandardMaterial({ color: baseColor(node), roughness: 0.62, side: THREE.DoubleSide });
+          o.material = clay;
+          solid.set(node, clay);
+          o.userData.node = node;
+          pieces.set(node, o as Piece);
+        });
+        scene.add(gltf.scene);
+        setStage({ look, focus, paint, placeMarks });
+      },
+      undefined,
+      () => !gone && setFailed(true),
+    );
+
+    return () => {
+      gone = true;
+      pieces.forEach((m) => {
+        m.geometry.dispose();
+      });
+      solid.forEach((m) => m.dispose());
+      ghost.dispose();
+      dotShape.dispose();
+      glow.material.dispose();
+      studio.close();
+      setStage(null);
+    };
+  }, [calm]);
+
+  const opened = useRef(false);
+  useEffect(() => {
+    if (!stage) return;
+    stage.look(view.side, !opened.current);
+    opened.current = true;
+  }, [stage, view]);
+
+  useEffect(() => {
+    if (!stage || !focus) return;
+    const point = stage.focus(focus.node);
+    if (point) focused.current(point);
+  }, [stage, focus]);
+
+  useEffect(() => stage?.paint({ layer, hidden, selected, marks }), [stage, layer, hidden, selected, marks]);
+  useEffect(() => stage?.placeMarks(marks), [stage, marks]);
+
+  return (
+    <div className="relative size-full">
+      <div ref={host} className={`absolute inset-0 cursor-grab active:cursor-grabbing ${calm ? "touch-pan-y" : "touch-none"}`} role="img" aria-label="Cuerpo en 3D. También puedes elegir la zona en la lista." />
+      {!stage && (
+        <p role="status" className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-white/55">
+          {failed ? "No pudimos abrir el cuerpo en 3D. Recarga la página o prueba con otro navegador." : "Cargando el cuerpo…"}
+        </p>
+      )}
+    </div>
+  );
+}
