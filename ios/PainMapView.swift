@@ -203,7 +203,7 @@ struct PainMapView: View {
             }
             if isolated != nil {
                 Button { isolated = nil } label: {
-                    floatingLabel("Show every muscle", icon: "scope")
+                    floatingLabel("Show the whole body", icon: "scope")
                 }
             }
             Menu {
@@ -244,6 +244,8 @@ struct PainMapView: View {
         switch layer {
         case .skin: "Skin"
         case .muscle: "Muscles"
+        case .joint: "Joints"
+        case .nerve: "Nerves"
         case .bone: "Bones"
         }
     }
@@ -345,14 +347,14 @@ struct PainMapView: View {
                     }
                     .disabled(marks.count >= PainMapRepository.maxMarks)
                 }
-                if BodyAnatomy.layer(of: point.node) == .muscle {
+                if let kind = BodyAnatomy.layer(of: point.node), [BodyLayer.muscle, .nerve, .joint].contains(kind) {
                     let alone = isolated == point.node
                     Button {
                         isolated = alone ? nil : point.node
                         // The camera goes to it, so the whole muscle is in sight.
                         if !alone { focus = BodyFocus(node: point.node) }
                     } label: {
-                        Label(alone ? "Show every muscle" : "Isolate", systemImage: "scope")
+                        Label(alone ? "Show the whole body" : "Isolate", systemImage: "scope")
                             .font(.subheadline.weight(.semibold))
                     }
                     .foregroundStyle(.white.opacity(0.8))
@@ -506,9 +508,9 @@ struct PainMapView: View {
     }
 
     private func show(_ node: String) {
-        if let own = BodyAnatomy.layer(of: node) { layer = own }
+        if let own = BodyAnatomy.layer(of: BodyAnatomy.resolve(node)) { layer = own }
         withAnimation(.snappy) { detent = .medium }
-        hidden.remove(node)
+        hidden.remove(BodyAnatomy.resolve(node))
         focus = BodyFocus(node: node)
     }
 
@@ -680,19 +682,22 @@ private struct PieceSearchSheet: View {
             .frame(height: 48)
             .background(.white.opacity(0.08), in: Capsule())
             .overlay { Capsule().stroke(typing ? Self.accent.opacity(0.7) : .white.opacity(0.08), lineWidth: 1) }
-            HStack(spacing: 8) {
-                ForEach(BodyLayer.allCases) { option in
-                    Button {
-                        withAnimation(.snappy) { layer = option }
-                    } label: {
-                        Text(layerLabel(option))
-                            .font(.footnote.weight(.semibold))
-                            .padding(.horizontal, 16)
-                            .frame(height: 36)
-                            .background(option == layer ? Color.white.opacity(0.92) : Color.white.opacity(0.08), in: Capsule())
-                            .foregroundStyle(option == layer ? Color.black : Color.white)
+            // Five layers don't fit across a phone: the row scrolls.
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(BodyLayer.allCases) { option in
+                        Button {
+                            withAnimation(.snappy) { layer = option }
+                        } label: {
+                            Text(layerLabel(option))
+                                .font(.footnote.weight(.semibold))
+                                .padding(.horizontal, 16)
+                                .frame(height: 36)
+                                .background(option == layer ? Color.white.opacity(0.92) : Color.white.opacity(0.08), in: Capsule())
+                                .foregroundStyle(option == layer ? Color.black : Color.white)
+                        }
+                        .accessibilityAddTraits(option == layer ? .isSelected : [])
                     }
-                    .accessibilityAddTraits(option == layer ? .isSelected : [])
                 }
             }
             if list.isEmpty {
@@ -783,6 +788,8 @@ private struct PieceSearchSheet: View {
         switch layer {
         case .skin: "Skin"
         case .muscle: "Muscles"
+        case .joint: "Joints"
+        case .nerve: "Nerves"
         case .bone: "Bones"
         }
     }

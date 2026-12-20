@@ -1,0 +1,1658 @@
+{
+  "Acetabular labrum": {
+    "name_en": "Acetabular labrum",
+    "name_es": "Labrum acetabular",
+    "action_en": "Deepens the hip socket and seals the joint.",
+    "action_es": "Profundiza el acetábulo y sella la articulación de la cadera."
+  },
+  "Anterior cells of ethmoid bone": {
+    "name_en": "Anterior ethmoid cells",
+    "name_es": "Celdas etmoidales anteriores",
+    "action_en": null,
+    "action_es": null
+  },
+  "Anterior cruciate ligament": {
+    "name_en": "Anterior cruciate ligament",
+    "name_es": "Ligamento cruzado anterior",
+    "action_en": "Stops the shin from sliding forward under the thigh.",
+    "action_es": "Evita que la tibia se deslice hacia delante bajo el fémur."
+  },
+  "Anterior longitudinal ligament": {
+    "name_en": "Anterior longitudinal ligament",
+    "name_es": "Ligamento longitudinal anterior",
+    "action_en": "Runs down the front of the spine and limits bending backward.",
+    "action_es": "Recorre el frente de la columna y limita la extensión."
+  },
+  "Anterior sacro-iliac ligament": {
+    "name_en": "Anterior sacroiliac ligament",
+    "name_es": "Ligamento sacroilíaco anterior",
+    "action_en": "Holds the front of the sacroiliac joint together.",
+    "action_es": "Mantiene unida la parte anterior de la articulación sacroilíaca."
+  },
+  "Arcuate popliteal ligament": {
+    "name_en": "Arcuate popliteal ligament",
+    "name_es": "Ligamento poplíteo arqueado",
+    "action_en": "Reinforces the back and outer corner of the knee.",
+    "action_es": "Refuerza la parte posterolateral de la rodilla."
+  },
+  "Articular capsule of elbow joint": {
+    "name_en": "Elbow joint capsule",
+    "name_es": "Cápsula articular del codo",
+    "action_en": "Encloses the elbow and holds its bones together.",
+    "action_es": "Envuelve el codo y mantiene unidos sus huesos."
+  },
+  "Articular capsule of glenohumeral joint": {
+    "name_en": "Shoulder joint capsule",
+    "name_es": "Cápsula articular del hombro (glenohumeral)",
+    "action_en": "Encloses the shoulder joint, loose enough to allow wide movement.",
+    "action_es": "Envuelve el hombro; es laxa para permitir un amplio movimiento."
+  },
+  "Articular capsule of hip joint": {
+    "name_en": "Hip joint capsule",
+    "name_es": "Cápsula articular de la cadera",
+    "action_en": "Encloses the hip and keeps the femoral head in its socket.",
+    "action_es": "Envuelve la cadera y mantiene la cabeza femoral en el acetábulo."
+  },
+  "Articular capsule of interphalangeal joint of great toe": {
+    "name_en": "Interphalangeal joint capsule of the big toe",
+    "name_es": "Cápsula articular interfalángica del dedo gordo del pie",
+    "action_en": "Encloses the joint between the two bones of the big toe.",
+    "action_es": "Envuelve la articulación entre las dos falanges del dedo gordo."
+  },
+  "Articular capsule of knee joint": {
+    "name_en": "Knee joint capsule",
+    "name_es": "Cápsula articular de la rodilla",
+    "action_en": "Encloses the knee and holds its fluid.",
+    "action_es": "Envuelve la rodilla y contiene su líquido sinovial."
+  },
+  "Articular capsule of radiocarpal joint": {
+    "name_en": "Wrist joint capsule",
+    "name_es": "Cápsula articular de la muñeca (radiocarpiana)",
+    "action_en": "Encloses the wrist joint between the radius and carpal bones.",
+    "action_es": "Envuelve la articulación entre el radio y los huesos del carpo."
+  },
+  "Articular capsule of superior tibiofibular joint": {
+    "name_en": "Proximal tibiofibular joint capsule",
+    "name_es": "Cápsula articular tibioperonea proximal",
+    "action_en": "Holds the top of the fibula against the tibia.",
+    "action_es": "Mantiene la cabeza del peroné unida a la tibia."
+  },
+  "Articular capsule of temporomandibular joint": {
+    "name_en": "Temporomandibular joint capsule",
+    "name_es": "Cápsula articular temporomandibular",
+    "action_en": "Encloses the jaw joint in front of the ear.",
+    "action_es": "Envuelve la articulación de la mandíbula, delante del oído."
+  },
+  "Articular capsules of distal interphalangeal joints": {
+    "name_en": "Distal interphalangeal joint capsules of the hand",
+    "name_es": "Cápsulas articulares interfalángicas distales de la mano",
+    "action_en": "Enclose the finger joints nearest the fingertips.",
+    "action_es": "Envuelven las articulaciones de los dedos más cercanas a la punta."
+  },
+  "Articular capsules of distal interphalangeal joints of foot": {
+    "name_en": "Distal interphalangeal joint capsules of the foot",
+    "name_es": "Cápsulas articulares interfalángicas distales del pie",
+    "action_en": "Enclose the toe joints nearest the tips.",
+    "action_es": "Envuelven las articulaciones de los dedos del pie más cercanas a la punta."
+  },
+  "Articular capsules of metacarpophalangeal joints": {
+    "name_en": "Metacarpophalangeal joint capsules",
+    "name_es": "Cápsulas articulares metacarpofalángicas",
+    "action_en": "Enclose the knuckle joints where fingers meet the hand.",
+    "action_es": "Envuelven los nudillos, donde los dedos se unen a la mano."
+  },
+  "Articular capsules of metatarsophalangeal joints": {
+    "name_en": "Metatarsophalangeal joint capsules",
+    "name_es": "Cápsulas articulares metatarsofalángicas",
+    "action_en": "Enclose the joints where the toes meet the foot.",
+    "action_es": "Envuelven las articulaciones donde los dedos se unen al pie."
+  },
+  "Articular capsules of proximal interphalangeal joints": {
+    "name_en": "Proximal interphalangeal joint capsules of the hand",
+    "name_es": "Cápsulas articulares interfalángicas proximales de la mano",
+    "action_en": "Enclose the middle joints of the fingers.",
+    "action_es": "Envuelven las articulaciones medias de los dedos."
+  },
+  "Articular capsules of proximal interphalangeal joints of foot": {
+    "name_en": "Proximal interphalangeal joint capsules of the foot",
+    "name_es": "Cápsulas articulares interfalángicas proximales del pie",
+    "action_en": "Enclose the first joints within the toes.",
+    "action_es": "Envuelven las primeras articulaciones dentro de los dedos del pie."
+  },
+  "Articular disc of temporomandibular joint": {
+    "name_en": "Temporomandibular joint disc",
+    "name_es": "Disco articular temporomandibular",
+    "action_en": "Cushions the jaw joint and guides it when the mouth opens.",
+    "action_es": "Amortigua la articulación de la mandíbula y la guía al abrir la boca."
+  },
+  "Arytenoid cartilage": {
+    "name_en": "Arytenoid cartilage",
+    "name_es": "Cartílago aritenoides",
+    "action_en": null,
+    "action_es": null
+  },
+  "Atlas (C1)": {
+    "name_en": "Atlas (C1)",
+    "name_es": "Atlas (C1)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Axis (C2)": {
+    "name_en": "Axis (C2)",
+    "name_es": "Axis (C2)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Body of sternum": {
+    "name_en": "Body of sternum",
+    "name_es": "Cuerpo del esternón",
+    "action_en": null,
+    "action_es": null
+  },
+  "Calcaneus": {
+    "name_en": "Calcaneus",
+    "name_es": "Calcáneo",
+    "action_en": null,
+    "action_es": null
+  },
+  "Capitate bone": {
+    "name_en": "Capitate",
+    "name_es": "Hueso grande (capitato)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Clavicle": {
+    "name_en": "Clavicle",
+    "name_es": "Clavícula",
+    "action_en": null,
+    "action_es": null
+  },
+  "Coccyx": {
+    "name_en": "Coccyx",
+    "name_es": "Cóccix",
+    "action_en": null,
+    "action_es": null
+  },
+  "Collateral interphalangeal ligaments of foot": {
+    "name_en": "Collateral interphalangeal ligaments of the foot",
+    "name_es": "Ligamentos colaterales interfalángicos del pie",
+    "action_en": "Stop the toe joints from bending sideways.",
+    "action_es": "Impiden que las articulaciones de los dedos del pie se doblen hacia los lados."
+  },
+  "Collateral interphalangeal ligaments of hand": {
+    "name_en": "Collateral interphalangeal ligaments of the hand",
+    "name_es": "Ligamentos colaterales interfalángicos de la mano",
+    "action_en": "Stop the finger joints from bending sideways.",
+    "action_es": "Impiden que las articulaciones de los dedos se doblen hacia los lados."
+  },
+  "Collateral metacarpophalangeal ligaments": {
+    "name_en": "Collateral metacarpophalangeal ligaments",
+    "name_es": "Ligamentos colaterales metacarpofalángicos",
+    "action_en": "Steady the knuckles against sideways movement.",
+    "action_es": "Estabilizan los nudillos frente a movimientos laterales."
+  },
+  "Collateral metatarsophalangeal ligaments": {
+    "name_en": "Collateral metatarsophalangeal ligaments",
+    "name_es": "Ligamentos colaterales metatarsofalángicos",
+    "action_en": "Steady the base of the toes against sideways movement.",
+    "action_es": "Estabilizan la base de los dedos del pie frente a movimientos laterales."
+  },
+  "Corniculate cartilage": {
+    "name_en": "Corniculate cartilage",
+    "name_es": "Cartílago corniculado",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of eighth rib": {
+    "name_en": "Costal cartilage of rib 8",
+    "name_es": "Cartílago costal de la costilla 8",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of fifth rib": {
+    "name_en": "Costal cartilage of rib 5",
+    "name_es": "Cartílago costal de la costilla 5",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of first rib": {
+    "name_en": "Costal cartilage of rib 1",
+    "name_es": "Cartílago costal de la costilla 1",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of fourth rib": {
+    "name_en": "Costal cartilage of rib 4",
+    "name_es": "Cartílago costal de la costilla 4",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of ninth rib": {
+    "name_en": "Costal cartilage of rib 9",
+    "name_es": "Cartílago costal de la costilla 9",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of second rib": {
+    "name_en": "Costal cartilage of rib 2",
+    "name_es": "Cartílago costal de la costilla 2",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of seventh rib": {
+    "name_en": "Costal cartilage of rib 7",
+    "name_es": "Cartílago costal de la costilla 7",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of sixth rib": {
+    "name_en": "Costal cartilage of rib 6",
+    "name_es": "Cartílago costal de la costilla 6",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of tenth rib": {
+    "name_en": "Costal cartilage of rib 10",
+    "name_es": "Cartílago costal de la costilla 10",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costal cartilage of third rib": {
+    "name_en": "Costal cartilage of rib 3",
+    "name_es": "Cartílago costal de la costilla 3",
+    "action_en": null,
+    "action_es": null
+  },
+  "Costotransverse ligament": {
+    "name_en": "Costotransverse ligament",
+    "name_es": "Ligamento costotransverso",
+    "action_en": "Ties the neck of a rib to its vertebra.",
+    "action_es": "Une el cuello de la costilla a la apófisis transversa de su vértebra."
+  },
+  "Cricoid cartilage": {
+    "name_en": "Cricoid cartilage",
+    "name_es": "Cartílago cricoides",
+    "action_en": null,
+    "action_es": null
+  },
+  "Cricopharyngeal ligament": {
+    "name_en": "Cricopharyngeal ligament",
+    "name_es": "Ligamento cricofaríngeo",
+    "action_en": "Anchors the throat wall to the back of the larynx.",
+    "action_es": "Fija la pared de la faringe a la parte posterior de la laringe."
+  },
+  "Cuboid bone": {
+    "name_en": "Cuboid",
+    "name_es": "Cuboides",
+    "action_en": null,
+    "action_es": null
+  },
+  "Descending part of iliofemoral ligament": {
+    "name_en": "Iliofemoral ligament, descending part",
+    "name_es": "Ligamento iliofemoral, porción descendente",
+    "action_en": "Limits the hip from stretching too far backward.",
+    "action_es": "Limita la extensión excesiva de la cadera."
+  },
+  "Distal phalanx of fifth finger of foot": {
+    "name_en": "Distal phalanx of the little toe",
+    "name_es": "Falange distal del quinto dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of fifth finger of hand": {
+    "name_en": "Distal phalanx of the little finger",
+    "name_es": "Falange distal del meñique",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of first finger of foot": {
+    "name_en": "Distal phalanx of the big toe (hallux)",
+    "name_es": "Falange distal del dedo gordo del pie (hallux)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of first finger of hand": {
+    "name_en": "Distal phalanx of the thumb",
+    "name_es": "Falange distal del pulgar",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of fourth finger of foot": {
+    "name_en": "Distal phalanx of the fourth toe",
+    "name_es": "Falange distal del cuarto dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of fourth finger of hand": {
+    "name_en": "Distal phalanx of the ring finger",
+    "name_es": "Falange distal del anular",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of second finger of foot": {
+    "name_en": "Distal phalanx of the second toe",
+    "name_es": "Falange distal del segundo dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of second finger of hand": {
+    "name_en": "Distal phalanx of the index finger",
+    "name_es": "Falange distal del índice",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of third finger of foot": {
+    "name_en": "Distal phalanx of the third toe",
+    "name_es": "Falange distal del tercer dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Distal phalanx of third finger of hand": {
+    "name_en": "Distal phalanx of the middle finger",
+    "name_es": "Falange distal del dedo medio",
+    "action_en": null,
+    "action_es": null
+  },
+  "Dorsal carpometacarpal ligaments": {
+    "name_en": "Dorsal carpometacarpal ligaments",
+    "name_es": "Ligamentos carpometacarpianos dorsales",
+    "action_en": "Tie the wrist bones to the hand bones on the back of the hand.",
+    "action_es": "Unen el carpo a los metacarpianos por el dorso de la mano."
+  },
+  "Dorsal intercarpal ligaments": {
+    "name_en": "Dorsal intercarpal ligaments",
+    "name_es": "Ligamentos intercarpianos dorsales",
+    "action_en": "Bind the wrist bones together on the back of the wrist.",
+    "action_es": "Unen los huesos del carpo entre sí por el dorso."
+  },
+  "Dorsal tarsometatarsal ligaments": {
+    "name_en": "Dorsal tarsometatarsal ligaments",
+    "name_es": "Ligamentos tarsometatarsianos dorsales",
+    "action_en": "Tie the midfoot bones to the metatarsals on top of the foot.",
+    "action_es": "Unen el tarso a los metatarsianos por el dorso del pie."
+  },
+  "Eighth rib": {
+    "name_en": "Rib 8",
+    "name_es": "Costilla 8",
+    "action_en": null,
+    "action_es": null
+  },
+  "Eleventh rib": {
+    "name_en": "Rib 11",
+    "name_es": "Costilla 11",
+    "action_en": null,
+    "action_es": null
+  },
+  "Ethmoid bone": {
+    "name_en": "Ethmoid bone",
+    "name_es": "Etmoides",
+    "action_en": null,
+    "action_es": null
+  },
+  "External intercostal membrane": {
+    "name_en": "External intercostal membrane",
+    "name_es": "Membrana intercostal externa",
+    "action_en": "Fills the front of the gaps between ribs.",
+    "action_es": "Cierra la parte anterior de los espacios entre costillas."
+  },
+  "Femur": {
+    "name_en": "Femur",
+    "name_es": "Fémur",
+    "action_en": null,
+    "action_es": null
+  },
+  "Fibula": {
+    "name_en": "Fibula",
+    "name_es": "Peroné (fíbula)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Fifth metacarpal bone": {
+    "name_en": "Metacarpal 5",
+    "name_es": "Metacarpiano 5",
+    "action_en": null,
+    "action_es": null
+  },
+  "Fifth metatarsal bone": {
+    "name_en": "Metatarsal 5",
+    "name_es": "Metatarsiano 5",
+    "action_en": null,
+    "action_es": null
+  },
+  "Fifth rib": {
+    "name_en": "Rib 5",
+    "name_es": "Costilla 5",
+    "action_en": null,
+    "action_es": null
+  },
+  "First metacarpal bone": {
+    "name_en": "Metacarpal 1",
+    "name_es": "Metacarpiano 1",
+    "action_en": null,
+    "action_es": null
+  },
+  "First metatarsal bone": {
+    "name_en": "Metatarsal 1",
+    "name_es": "Metatarsiano 1",
+    "action_en": null,
+    "action_es": null
+  },
+  "First rib": {
+    "name_en": "Rib 1",
+    "name_es": "Costilla 1",
+    "action_en": null,
+    "action_es": null
+  },
+  "Fourth metacarpal bone": {
+    "name_en": "Metacarpal 4",
+    "name_es": "Metacarpiano 4",
+    "action_en": null,
+    "action_es": null
+  },
+  "Fourth metatarsal bone": {
+    "name_en": "Metatarsal 4",
+    "name_es": "Metatarsiano 4",
+    "action_en": null,
+    "action_es": null
+  },
+  "Fourth rib": {
+    "name_en": "Rib 4",
+    "name_es": "Costilla 4",
+    "action_en": null,
+    "action_es": null
+  },
+  "Frenula capsulae": {
+    "name_en": "Retinacula of the hip capsule",
+    "name_es": "Frenillos de la cápsula de la cadera",
+    "action_en": "Capsule folds on the femoral neck that carry blood vessels.",
+    "action_es": "Pliegues de la cápsula sobre el cuello femoral que llevan vasos."
+  },
+  "Frontal bone": {
+    "name_en": "Frontal bone",
+    "name_es": "Hueso frontal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Glenoid labrum": {
+    "name_en": "Glenoid labrum",
+    "name_es": "Labrum glenoideo",
+    "action_en": "Deepens the shoulder socket to help keep the humerus in place.",
+    "action_es": "Profundiza la glenoide y ayuda a mantener el húmero en su sitio."
+  },
+  "Hamate bone": {
+    "name_en": "Hamate",
+    "name_es": "Ganchoso (hamato)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Hip bone": {
+    "name_en": "Hip bone",
+    "name_es": "Hueso coxal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Humerus": {
+    "name_en": "Humerus",
+    "name_es": "Húmero",
+    "action_en": null,
+    "action_es": null
+  },
+  "Hyoid bone": {
+    "name_en": "Hyoid bone",
+    "name_es": "Hueso hioides",
+    "action_en": null,
+    "action_es": null
+  },
+  "Incus": {
+    "name_en": "Incus",
+    "name_es": "Yunque",
+    "action_en": null,
+    "action_es": null
+  },
+  "Inferior nasal concha bone": {
+    "name_en": "Inferior nasal concha",
+    "name_es": "Cornete nasal inferior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Intermediate cuneiform bone": {
+    "name_en": "Intermediate cuneiform",
+    "name_es": "Cuña intermedia (cuneiforme intermedio)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Internal intercostal membrane": {
+    "name_en": "Internal intercostal membrane",
+    "name_es": "Membrana intercostal interna",
+    "action_en": "Fills the back of the gaps between ribs.",
+    "action_es": "Cierra la parte posterior de los espacios entre costillas."
+  },
+  "Interosseous membrane of forearm": {
+    "name_en": "Interosseous membrane of the forearm",
+    "name_es": "Membrana interósea del antebrazo",
+    "action_en": "Joins the radius and ulna and passes load between them.",
+    "action_es": "Une el radio y el cúbito y reparte la carga entre ambos."
+  },
+  "Interosseous membrane of leg": {
+    "name_en": "Interosseous membrane of the leg",
+    "name_es": "Membrana interósea de la pierna",
+    "action_en": "Joins the tibia and fibula and anchors leg muscles.",
+    "action_es": "Une la tibia y el peroné y sirve de anclaje a músculos."
+  },
+  "Interpubic disc": {
+    "name_en": "Interpubic disc",
+    "name_es": "Disco interpúbico",
+    "action_en": "Cushions and joins the two pubic bones at the front.",
+    "action_es": "Amortigua y une los dos pubis por delante."
+  },
+  "Interspinous ligaments": {
+    "name_en": "Interspinous ligaments",
+    "name_es": "Ligamentos interespinosos",
+    "action_en": "Link neighbouring spinous processes and limit forward bending.",
+    "action_es": "Unen apófisis espinosas vecinas y limitan la flexión."
+  },
+  "Intervertebral disc C2-C3": {
+    "name_en": "Disc C2–C3",
+    "name_es": "Disco C2–C3",
+    "action_en": "Cushions and joins vertebrae C2 and C3.",
+    "action_es": "Amortigua y une las vértebras C2 y C3."
+  },
+  "Intervertebral disc C3-C4": {
+    "name_en": "Disc C3–C4",
+    "name_es": "Disco C3–C4",
+    "action_en": "Cushions and joins vertebrae C3 and C4.",
+    "action_es": "Amortigua y une las vértebras C3 y C4."
+  },
+  "Intervertebral disc C4-C5": {
+    "name_en": "Disc C4–C5",
+    "name_es": "Disco C4–C5",
+    "action_en": "Cushions and joins vertebrae C4 and C5.",
+    "action_es": "Amortigua y une las vértebras C4 y C5."
+  },
+  "Intervertebral disc C5-C6": {
+    "name_en": "Disc C5–C6",
+    "name_es": "Disco C5–C6",
+    "action_en": "Cushions and joins vertebrae C5 and C6.",
+    "action_es": "Amortigua y une las vértebras C5 y C6."
+  },
+  "Intervertebral disc C6-C7": {
+    "name_en": "Disc C6–C7",
+    "name_es": "Disco C6–C7",
+    "action_en": "Cushions and joins vertebrae C6 and C7.",
+    "action_es": "Amortigua y une las vértebras C6 y C7."
+  },
+  "Intervertebral disc C7-T1": {
+    "name_en": "Disc C7–T1",
+    "name_es": "Disco C7–T1",
+    "action_en": "Cushions and joins vertebrae C7 and T1.",
+    "action_es": "Amortigua y une las vértebras C7 y T1."
+  },
+  "Intervertebral disc L1-L2": {
+    "name_en": "Disc L1–L2",
+    "name_es": "Disco L1–L2",
+    "action_en": "Cushions and joins vertebrae L1 and L2.",
+    "action_es": "Amortigua y une las vértebras L1 y L2."
+  },
+  "Intervertebral disc L2-L3": {
+    "name_en": "Disc L2–L3",
+    "name_es": "Disco L2–L3",
+    "action_en": "Cushions and joins vertebrae L2 and L3.",
+    "action_es": "Amortigua y une las vértebras L2 y L3."
+  },
+  "Intervertebral disc L3-L4": {
+    "name_en": "Disc L3–L4",
+    "name_es": "Disco L3–L4",
+    "action_en": "Cushions and joins vertebrae L3 and L4.",
+    "action_es": "Amortigua y une las vértebras L3 y L4."
+  },
+  "Intervertebral disc L4-L5": {
+    "name_en": "Disc L4–L5",
+    "name_es": "Disco L4–L5",
+    "action_en": "Cushions and joins vertebrae L4 and L5.",
+    "action_es": "Amortigua y une las vértebras L4 y L5."
+  },
+  "Intervertebral disc L5-S1": {
+    "name_en": "Disc L5–S1",
+    "name_es": "Disco L5–S1",
+    "action_en": "Cushions and joins vertebra L5 and the sacrum.",
+    "action_es": "Amortigua y une la vértebra L5 con el sacro."
+  },
+  "Intervertebral disc T1-T2": {
+    "name_en": "Disc T1–T2",
+    "name_es": "Disco T1–T2",
+    "action_en": "Cushions and joins vertebrae T1 and T2.",
+    "action_es": "Amortigua y une las vértebras T1 y T2."
+  },
+  "Intervertebral disc T10-T11": {
+    "name_en": "Disc T10–T11",
+    "name_es": "Disco T10–T11",
+    "action_en": "Cushions and joins vertebrae T10 and T11.",
+    "action_es": "Amortigua y une las vértebras T10 y T11."
+  },
+  "Intervertebral disc T11-T12": {
+    "name_en": "Disc T11–T12",
+    "name_es": "Disco T11–T12",
+    "action_en": "Cushions and joins vertebrae T11 and T12.",
+    "action_es": "Amortigua y une las vértebras T11 y T12."
+  },
+  "Intervertebral disc T12-L1": {
+    "name_en": "Disc T12–L1",
+    "name_es": "Disco T12–L1",
+    "action_en": "Cushions and joins vertebrae T12 and L1.",
+    "action_es": "Amortigua y une las vértebras T12 y L1."
+  },
+  "Intervertebral disc T2-T3": {
+    "name_en": "Disc T2–T3",
+    "name_es": "Disco T2–T3",
+    "action_en": "Cushions and joins vertebrae T2 and T3.",
+    "action_es": "Amortigua y une las vértebras T2 y T3."
+  },
+  "Intervertebral disc T3-T4": {
+    "name_en": "Disc T3–T4",
+    "name_es": "Disco T3–T4",
+    "action_en": "Cushions and joins vertebrae T3 and T4.",
+    "action_es": "Amortigua y une las vértebras T3 y T4."
+  },
+  "Intervertebral disc T4-T5": {
+    "name_en": "Disc T4–T5",
+    "name_es": "Disco T4–T5",
+    "action_en": "Cushions and joins vertebrae T4 and T5.",
+    "action_es": "Amortigua y une las vértebras T4 y T5."
+  },
+  "Intervertebral disc T5-T6": {
+    "name_en": "Disc T5–T6",
+    "name_es": "Disco T5–T6",
+    "action_en": "Cushions and joins vertebrae T5 and T6.",
+    "action_es": "Amortigua y une las vértebras T5 y T6."
+  },
+  "Intervertebral disc T6-T7": {
+    "name_en": "Disc T6–T7",
+    "name_es": "Disco T6–T7",
+    "action_en": "Cushions and joins vertebrae T6 and T7.",
+    "action_es": "Amortigua y une las vértebras T6 y T7."
+  },
+  "Intervertebral disc T7-T8": {
+    "name_en": "Disc T7–T8",
+    "name_es": "Disco T7–T8",
+    "action_en": "Cushions and joins vertebrae T7 and T8.",
+    "action_es": "Amortigua y une las vértebras T7 y T8."
+  },
+  "Intervertebral disc T8-T9": {
+    "name_en": "Disc T8–T9",
+    "name_es": "Disco T8–T9",
+    "action_en": "Cushions and joins vertebrae T8 and T9.",
+    "action_es": "Amortigua y une las vértebras T8 y T9."
+  },
+  "Intervertebral disc T9-T10": {
+    "name_en": "Disc T9–T10",
+    "name_es": "Disco T9–T10",
+    "action_en": "Cushions and joins vertebrae T9 and T10.",
+    "action_es": "Amortigua y une las vértebras T9 y T10."
+  },
+  "Intra-articular ligament of head of rib": {
+    "name_en": "Intra-articular ligament of the rib head",
+    "name_es": "Ligamento intraarticular de la cabeza de la costilla",
+    "action_en": "Anchors the rib head to the disc between two vertebrae.",
+    "action_es": "Fija la cabeza de la costilla al disco entre dos vértebras."
+  },
+  "Ischiofemoral ligament": {
+    "name_en": "Ischiofemoral ligament",
+    "name_es": "Ligamento isquiofemoral",
+    "action_en": "Reinforces the back of the hip and limits inward rotation.",
+    "action_es": "Refuerza la parte posterior de la cadera y limita la rotación interna."
+  },
+  "Lacrimal bone": {
+    "name_en": "Lacrimal bone",
+    "name_es": "Hueso lagrimal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lateral cuneiform bone": {
+    "name_en": "Lateral cuneiform",
+    "name_es": "Cuña lateral (cuneiforme lateral)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lateral meniscus": {
+    "name_en": "Lateral meniscus",
+    "name_es": "Menisco lateral",
+    "action_en": "Cushions and stabilizes the outer side of the knee.",
+    "action_es": "Amortigua y estabiliza el lado externo de la rodilla."
+  },
+  "Lateral process of nasal septal cartilage": {
+    "name_en": "Upper lateral nasal cartilage",
+    "name_es": "Cartílago lateral superior de la nariz",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lateral thyrohyoid ligament": {
+    "name_en": "Lateral thyrohyoid ligament",
+    "name_es": "Ligamento tirohioideo lateral",
+    "action_en": "Links the thyroid cartilage to the hyoid bone at the sides.",
+    "action_es": "Une el cartílago tiroides al hioides por los lados."
+  },
+  "Ligament of head of femur": {
+    "name_en": "Ligament of the head of the femur",
+    "name_es": "Ligamento de la cabeza del fémur (redondo)",
+    "action_en": "Carries a small artery to the femoral head.",
+    "action_es": "Lleva una pequeña arteria a la cabeza del fémur."
+  },
+  "Ligamenta flava": {
+    "name_en": "Ligamenta flava",
+    "name_es": "Ligamentos amarillos",
+    "action_en": "Elastic bands between vertebral arches that help straighten the spine.",
+    "action_es": "Bandas elásticas entre láminas vertebrales que ayudan a enderezar la columna."
+  },
+  "Long plantar ligament": {
+    "name_en": "Long plantar ligament",
+    "name_es": "Ligamento plantar largo",
+    "action_en": "Supports the outer arch of the foot.",
+    "action_es": "Sostiene el arco externo del pie."
+  },
+  "Lower canine": {
+    "name_en": "Lower canine",
+    "name_es": "Canino inferior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lower first molar tooth": {
+    "name_en": "Lower first molar",
+    "name_es": "Primer molar inferior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lower first premolar": {
+    "name_en": "Lower first premolar",
+    "name_es": "Primer premolar inferior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lower lateral incisor": {
+    "name_en": "Lower lateral incisor",
+    "name_es": "Incisivo lateral inferior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lower medial incisor": {
+    "name_en": "Lower central incisor",
+    "name_es": "Incisivo central inferior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lower second molar tooth": {
+    "name_en": "Lower second molar",
+    "name_es": "Segundo molar inferior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lower second premolar": {
+    "name_en": "Lower second premolar",
+    "name_es": "Segundo premolar inferior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Lunate bone": {
+    "name_en": "Lunate",
+    "name_es": "Semilunar",
+    "action_en": null,
+    "action_es": null
+  },
+  "Major alar cartilage": {
+    "name_en": "Major alar cartilage",
+    "name_es": "Cartílago alar mayor",
+    "action_en": null,
+    "action_es": null
+  },
+  "Malleus": {
+    "name_en": "Malleus",
+    "name_es": "Martillo",
+    "action_en": null,
+    "action_es": null
+  },
+  "Mandible": {
+    "name_en": "Mandible",
+    "name_es": "Mandíbula",
+    "action_en": null,
+    "action_es": null
+  },
+  "Manubrium of sternum": {
+    "name_en": "Manubrium of sternum",
+    "name_es": "Manubrio del esternón",
+    "action_en": null,
+    "action_es": null
+  },
+  "Maxilla": {
+    "name_en": "Maxilla",
+    "name_es": "Maxilar",
+    "action_en": null,
+    "action_es": null
+  },
+  "Medial cuneiform bone": {
+    "name_en": "Medial cuneiform",
+    "name_es": "Cuña medial (cuneiforme medial)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Medial meniscus": {
+    "name_en": "Medial meniscus",
+    "name_es": "Menisco medial",
+    "action_en": "Cushions and stabilizes the inner side of the knee.",
+    "action_es": "Amortigua y estabiliza el lado interno de la rodilla."
+  },
+  "Median cricothyroid ligament": {
+    "name_en": "Median cricothyroid ligament",
+    "name_es": "Ligamento cricotiroideo medio",
+    "action_en": "Joins the cricoid and thyroid cartilages at the front of the larynx.",
+    "action_es": "Une los cartílagos cricoides y tiroides por delante de la laringe."
+  },
+  "Median thyrohyoid ligament": {
+    "name_en": "Median thyrohyoid ligament",
+    "name_es": "Ligamento tirohioideo medio",
+    "action_en": "Links the thyroid cartilage to the hyoid bone in the midline.",
+    "action_es": "Une el cartílago tiroides al hioides en la línea media."
+  },
+  "Middle cells of ethmoid bone": {
+    "name_en": "Middle ethmoid cells",
+    "name_es": "Celdas etmoidales medias",
+    "action_en": null,
+    "action_es": null
+  },
+  "Middle phalanx of fifth finger of foot": {
+    "name_en": "Middle phalanx of the little toe",
+    "name_es": "Falange media del quinto dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Middle phalanx of fifth finger of hand": {
+    "name_en": "Middle phalanx of the little finger",
+    "name_es": "Falange media del meñique",
+    "action_en": null,
+    "action_es": null
+  },
+  "Middle phalanx of fourth finger of foot": {
+    "name_en": "Middle phalanx of the fourth toe",
+    "name_es": "Falange media del cuarto dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Middle phalanx of fourth finger of hand": {
+    "name_en": "Middle phalanx of the ring finger",
+    "name_es": "Falange media del anular",
+    "action_en": null,
+    "action_es": null
+  },
+  "Middle phalanx of second finger of foot": {
+    "name_en": "Middle phalanx of the second toe",
+    "name_es": "Falange media del segundo dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Middle phalanx of second finger of hand": {
+    "name_en": "Middle phalanx of the index finger",
+    "name_es": "Falange media del índice",
+    "action_en": null,
+    "action_es": null
+  },
+  "Middle phalanx of third finger of foot": {
+    "name_en": "Middle phalanx of the third toe",
+    "name_es": "Falange media del tercer dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Middle phalanx of third finger of hand": {
+    "name_en": "Middle phalanx of the middle finger",
+    "name_es": "Falange media del dedo medio",
+    "action_en": null,
+    "action_es": null
+  },
+  "Nasal bone": {
+    "name_en": "Nasal bone",
+    "name_es": "Hueso nasal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Nasal septal cartilage": {
+    "name_en": "Nasal septal cartilage",
+    "name_es": "Cartílago del tabique nasal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Navicular bone": {
+    "name_en": "Navicular",
+    "name_es": "Navicular (escafoides del pie)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Ninth rib": {
+    "name_en": "Rib 9",
+    "name_es": "Costilla 9",
+    "action_en": null,
+    "action_es": null
+  },
+  "Nuchal ligament": {
+    "name_en": "Nuchal ligament",
+    "name_es": "Ligamento nucal",
+    "action_en": "Limits neck flexion and anchors neck muscles.",
+    "action_es": "Limita la flexión del cuello y sirve de anclaje a sus músculos."
+  },
+  "Nucleus pulposus C2-C3": {
+    "name_en": "Nucleus pulposus C2–C3",
+    "name_es": "Núcleo pulposo C2–C3",
+    "action_en": "Gel core of the C2–C3 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco C2–C3 que absorbe la presión."
+  },
+  "Nucleus pulposus C3-C4": {
+    "name_en": "Nucleus pulposus C3–C4",
+    "name_es": "Núcleo pulposo C3–C4",
+    "action_en": "Gel core of the C3–C4 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco C3–C4 que absorbe la presión."
+  },
+  "Nucleus pulposus C4-C5": {
+    "name_en": "Nucleus pulposus C4–C5",
+    "name_es": "Núcleo pulposo C4–C5",
+    "action_en": "Gel core of the C4–C5 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco C4–C5 que absorbe la presión."
+  },
+  "Nucleus pulposus C5-C6": {
+    "name_en": "Nucleus pulposus C5–C6",
+    "name_es": "Núcleo pulposo C5–C6",
+    "action_en": "Gel core of the C5–C6 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco C5–C6 que absorbe la presión."
+  },
+  "Nucleus pulposus C6-C7": {
+    "name_en": "Nucleus pulposus C6–C7",
+    "name_es": "Núcleo pulposo C6–C7",
+    "action_en": "Gel core of the C6–C7 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco C6–C7 que absorbe la presión."
+  },
+  "Nucleus pulposus C7-T1": {
+    "name_en": "Nucleus pulposus C7–T1",
+    "name_es": "Núcleo pulposo C7–T1",
+    "action_en": "Gel core of the C7–T1 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco C7–T1 que absorbe la presión."
+  },
+  "Nucleus pulposus L1-L2": {
+    "name_en": "Nucleus pulposus L1–L2",
+    "name_es": "Núcleo pulposo L1–L2",
+    "action_en": "Gel core of the L1–L2 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco L1–L2 que absorbe la presión."
+  },
+  "Nucleus pulposus L2-L3": {
+    "name_en": "Nucleus pulposus L2–L3",
+    "name_es": "Núcleo pulposo L2–L3",
+    "action_en": "Gel core of the L2–L3 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco L2–L3 que absorbe la presión."
+  },
+  "Nucleus pulposus L3-L4": {
+    "name_en": "Nucleus pulposus L3–L4",
+    "name_es": "Núcleo pulposo L3–L4",
+    "action_en": "Gel core of the L3–L4 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco L3–L4 que absorbe la presión."
+  },
+  "Nucleus pulposus L4-L5": {
+    "name_en": "Nucleus pulposus L4–L5",
+    "name_es": "Núcleo pulposo L4–L5",
+    "action_en": "Gel core of the L4–L5 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco L4–L5 que absorbe la presión."
+  },
+  "Nucleus pulposus L5-S1": {
+    "name_en": "Nucleus pulposus L5–S1",
+    "name_es": "Núcleo pulposo L5–S1",
+    "action_en": "Gel core of the L5–S1 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco L5–S1 que absorbe la presión."
+  },
+  "Nucleus pulposus T1-T2": {
+    "name_en": "Nucleus pulposus T1–T2",
+    "name_es": "Núcleo pulposo T1–T2",
+    "action_en": "Gel core of the T1–T2 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T1–T2 que absorbe la presión."
+  },
+  "Nucleus pulposus T10-T11": {
+    "name_en": "Nucleus pulposus T10–T11",
+    "name_es": "Núcleo pulposo T10–T11",
+    "action_en": "Gel core of the T10–T11 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T10–T11 que absorbe la presión."
+  },
+  "Nucleus pulposus T11-T12": {
+    "name_en": "Nucleus pulposus T11–T12",
+    "name_es": "Núcleo pulposo T11–T12",
+    "action_en": "Gel core of the T11–T12 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T11–T12 que absorbe la presión."
+  },
+  "Nucleus pulposus T12-L1": {
+    "name_en": "Nucleus pulposus T12–L1",
+    "name_es": "Núcleo pulposo T12–L1",
+    "action_en": "Gel core of the T12–L1 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T12–L1 que absorbe la presión."
+  },
+  "Nucleus pulposus T2-T3": {
+    "name_en": "Nucleus pulposus T2–T3",
+    "name_es": "Núcleo pulposo T2–T3",
+    "action_en": "Gel core of the T2–T3 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T2–T3 que absorbe la presión."
+  },
+  "Nucleus pulposus T3-T4": {
+    "name_en": "Nucleus pulposus T3–T4",
+    "name_es": "Núcleo pulposo T3–T4",
+    "action_en": "Gel core of the T3–T4 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T3–T4 que absorbe la presión."
+  },
+  "Nucleus pulposus T4-T5": {
+    "name_en": "Nucleus pulposus T4–T5",
+    "name_es": "Núcleo pulposo T4–T5",
+    "action_en": "Gel core of the T4–T5 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T4–T5 que absorbe la presión."
+  },
+  "Nucleus pulposus T5-T6": {
+    "name_en": "Nucleus pulposus T5–T6",
+    "name_es": "Núcleo pulposo T5–T6",
+    "action_en": "Gel core of the T5–T6 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T5–T6 que absorbe la presión."
+  },
+  "Nucleus pulposus T6-T7": {
+    "name_en": "Nucleus pulposus T6–T7",
+    "name_es": "Núcleo pulposo T6–T7",
+    "action_en": "Gel core of the T6–T7 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T6–T7 que absorbe la presión."
+  },
+  "Nucleus pulposus T7-T8": {
+    "name_en": "Nucleus pulposus T7–T8",
+    "name_es": "Núcleo pulposo T7–T8",
+    "action_en": "Gel core of the T7–T8 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T7–T8 que absorbe la presión."
+  },
+  "Nucleus pulposus T8-T9": {
+    "name_en": "Nucleus pulposus T8–T9",
+    "name_es": "Núcleo pulposo T8–T9",
+    "action_en": "Gel core of the T8–T9 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T8–T9 que absorbe la presión."
+  },
+  "Nucleus pulposus T9-T10": {
+    "name_en": "Nucleus pulposus T9–T10",
+    "name_es": "Núcleo pulposo T9–T10",
+    "action_en": "Gel core of the T9–T10 disc that absorbs pressure.",
+    "action_es": "Centro gelatinoso del disco T9–T10 que absorbe la presión."
+  },
+  "Obturator membrane": {
+    "name_en": "Obturator membrane",
+    "name_es": "Membrana obturatriz",
+    "action_en": "Closes the opening in the hip bone and anchors hip muscles.",
+    "action_es": "Cierra el agujero obturador y sirve de anclaje a músculos de la cadera."
+  },
+  "Occipital bone": {
+    "name_en": "Occipital bone",
+    "name_es": "Hueso occipital",
+    "action_en": null,
+    "action_es": null
+  },
+  "Palatine bone": {
+    "name_en": "Palatine bone",
+    "name_es": "Hueso palatino",
+    "action_en": null,
+    "action_es": null
+  },
+  "Palmar carpometacarpal ligaments": {
+    "name_en": "Palmar carpometacarpal ligaments",
+    "name_es": "Ligamentos carpometacarpianos palmares",
+    "action_en": "Tie the wrist bones to the hand bones on the palm side.",
+    "action_es": "Unen el carpo a los metacarpianos por la palma."
+  },
+  "Palmar interphalangeal ligaments": {
+    "name_en": "Palmar plates of the interphalangeal joints",
+    "name_es": "Placas palmares interfalángicas",
+    "action_en": "Stop the finger joints from bending backward.",
+    "action_es": "Impiden la hiperextensión de las articulaciones de los dedos."
+  },
+  "Parietal bone": {
+    "name_en": "Parietal bone",
+    "name_es": "Hueso parietal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Patella": {
+    "name_en": "Patella",
+    "name_es": "Rótula",
+    "action_en": null,
+    "action_es": null
+  },
+  "Pisiform bone": {
+    "name_en": "Pisiform",
+    "name_es": "Pisiforme",
+    "action_en": null,
+    "action_es": null
+  },
+  "Plantar interphalangeal ligaments": {
+    "name_en": "Plantar plates of the interphalangeal joints",
+    "name_es": "Placas plantares interfalángicas",
+    "action_en": "Stop the toe joints from bending backward.",
+    "action_es": "Impiden la hiperextensión de las articulaciones de los dedos del pie."
+  },
+  "Plantar metatarsophalangeal ligaments": {
+    "name_en": "Plantar plates of the metatarsophalangeal joints",
+    "name_es": "Placas plantares metatarsofalángicas",
+    "action_en": "Support the ball of the foot and limit toe overextension.",
+    "action_es": "Sostienen la base de los dedos y limitan su hiperextensión."
+  },
+  "Posterior cells of ethmoid bone": {
+    "name_en": "Posterior ethmoid cells",
+    "name_es": "Celdas etmoidales posteriores",
+    "action_en": null,
+    "action_es": null
+  },
+  "Posterior cruciate ligament": {
+    "name_en": "Posterior cruciate ligament",
+    "name_es": "Ligamento cruzado posterior",
+    "action_en": "Stops the shin from sliding backward under the thigh.",
+    "action_es": "Evita que la tibia se deslice hacia atrás bajo el fémur."
+  },
+  "Posterior longitudinal ligament": {
+    "name_en": "Posterior longitudinal ligament",
+    "name_es": "Ligamento longitudinal posterior",
+    "action_en": "Runs behind the vertebral bodies and limits bending forward.",
+    "action_es": "Recorre la parte posterior de los cuerpos vertebrales y limita la flexión."
+  },
+  "Posterior sacro-iliac ligament": {
+    "name_en": "Posterior sacroiliac ligament",
+    "name_es": "Ligamento sacroilíaco posterior",
+    "action_en": "Binds the sacrum to the pelvis from behind.",
+    "action_es": "Une el sacro a la pelvis por detrás."
+  },
+  "Proximal phalanx of fifth finger of foot": {
+    "name_en": "Proximal phalanx of the little toe",
+    "name_es": "Falange proximal del quinto dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of fifth finger of hand": {
+    "name_en": "Proximal phalanx of the little finger",
+    "name_es": "Falange proximal del meñique",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of first finger of foot": {
+    "name_en": "Proximal phalanx of the big toe (hallux)",
+    "name_es": "Falange proximal del dedo gordo del pie (hallux)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of first finger of hand": {
+    "name_en": "Proximal phalanx of the thumb",
+    "name_es": "Falange proximal del pulgar",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of fourth finger of foot": {
+    "name_en": "Proximal phalanx of the fourth toe",
+    "name_es": "Falange proximal del cuarto dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of fourth finger of hand": {
+    "name_en": "Proximal phalanx of the ring finger",
+    "name_es": "Falange proximal del anular",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of second finger of foot": {
+    "name_en": "Proximal phalanx of the second toe",
+    "name_es": "Falange proximal del segundo dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of second finger of hand": {
+    "name_en": "Proximal phalanx of the index finger",
+    "name_es": "Falange proximal del índice",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of third finger of foot": {
+    "name_en": "Proximal phalanx of the third toe",
+    "name_es": "Falange proximal del tercer dedo del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Proximal phalanx of third finger of hand": {
+    "name_en": "Proximal phalanx of the middle finger",
+    "name_es": "Falange proximal del dedo medio",
+    "action_en": null,
+    "action_es": null
+  },
+  "Pubic symphysis": {
+    "name_en": "Pubic symphysis",
+    "name_es": "Sínfisis del pubis",
+    "action_en": "Joins the two halves of the pelvis at the front.",
+    "action_es": "Une las dos mitades de la pelvis por delante."
+  },
+  "Quadrangular membrane": {
+    "name_en": "Quadrangular membrane",
+    "name_es": "Membrana cuadrangular",
+    "action_en": "Supports the upper wall of the larynx above the vocal folds.",
+    "action_es": "Sostiene la pared de la laringe por encima de las cuerdas vocales."
+  },
+  "Radiate carpal ligament": {
+    "name_en": "Radiate carpal ligament",
+    "name_es": "Ligamento radiado del carpo",
+    "action_en": "Fans out from the capitate to steady the palm side of the wrist.",
+    "action_es": "Se abre desde el hueso grande y estabiliza la cara palmar del carpo."
+  },
+  "Radiate ligament of head of rib": {
+    "name_en": "Radiate ligament of the rib head",
+    "name_es": "Ligamento radiado de la cabeza de la costilla",
+    "action_en": "Fans out to hold the rib head against the vertebrae.",
+    "action_es": "Se abre en abanico y fija la cabeza costal a las vértebras."
+  },
+  "Radius": {
+    "name_en": "Radius",
+    "name_es": "Radio",
+    "action_en": null,
+    "action_es": null
+  },
+  "Sacrococcygeal symphysis": {
+    "name_en": "Sacrococcygeal joint",
+    "name_es": "Sínfisis sacrococcígea",
+    "action_en": "Joins the tailbone to the sacrum with slight movement.",
+    "action_es": "Une el cóccix al sacro con un leve movimiento."
+  },
+  "Sacrotuberous ligament": {
+    "name_en": "Sacrotuberous ligament",
+    "name_es": "Ligamento sacrotuberoso",
+    "action_en": "Stops the sacrum from tipping forward in the pelvis.",
+    "action_es": "Impide que el sacro bascule hacia delante en la pelvis."
+  },
+  "Sacrum": {
+    "name_en": "Sacrum",
+    "name_es": "Sacro",
+    "action_en": null,
+    "action_es": null
+  },
+  "Scaphoid bone": {
+    "name_en": "Scaphoid",
+    "name_es": "Escafoides",
+    "action_en": null,
+    "action_es": null
+  },
+  "Scapula": {
+    "name_en": "Scapula",
+    "name_es": "Escápula (omóplato)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Second metacarpal bone": {
+    "name_en": "Metacarpal 2",
+    "name_es": "Metacarpiano 2",
+    "action_en": null,
+    "action_es": null
+  },
+  "Second metatarsal bone": {
+    "name_en": "Metatarsal 2",
+    "name_es": "Metatarsiano 2",
+    "action_en": null,
+    "action_es": null
+  },
+  "Second rib": {
+    "name_en": "Rib 2",
+    "name_es": "Costilla 2",
+    "action_en": null,
+    "action_es": null
+  },
+  "Sesamoid bones of foot": {
+    "name_en": "Sesamoid bones of the foot",
+    "name_es": "Huesos sesamoideos del pie",
+    "action_en": null,
+    "action_es": null
+  },
+  "Seventh rib": {
+    "name_en": "Rib 7",
+    "name_es": "Costilla 7",
+    "action_en": null,
+    "action_es": null
+  },
+  "Sinus of frontal bone": {
+    "name_en": "Frontal sinus",
+    "name_es": "Seno frontal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Sinus of sphenoid bone": {
+    "name_en": "Sphenoid sinus",
+    "name_es": "Seno esfenoidal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Sixth rib": {
+    "name_en": "Rib 6",
+    "name_es": "Costilla 6",
+    "action_en": null,
+    "action_es": null
+  },
+  "Sphenoid bone": {
+    "name_en": "Sphenoid bone",
+    "name_es": "Esfenoides",
+    "action_en": null,
+    "action_es": null
+  },
+  "Stapes": {
+    "name_en": "Stapes",
+    "name_es": "Estribo",
+    "action_en": null,
+    "action_es": null
+  },
+  "Stylohyoid ligament": {
+    "name_en": "Stylohyoid ligament",
+    "name_es": "Ligamento estilohioideo",
+    "action_en": "Suspends the hyoid bone from the skull.",
+    "action_es": "Suspende el hueso hioides del cráneo."
+  },
+  "Supraspinous ligament": {
+    "name_en": "Supraspinous ligament",
+    "name_es": "Ligamento supraespinoso",
+    "action_en": "Runs over the tips of the spinous processes and limits forward bending.",
+    "action_es": "Recorre las puntas de las apófisis espinosas y limita la flexión."
+  },
+  "Talocalcaneal interosseous ligament": {
+    "name_en": "Interosseous talocalcaneal ligament",
+    "name_es": "Ligamento astragalocalcáneo interóseo",
+    "action_en": "Binds the talus to the heel bone and steadies the subtalar joint.",
+    "action_es": "Une el astrágalo al calcáneo y estabiliza la articulación subastragalina."
+  },
+  "Talus": {
+    "name_en": "Talus",
+    "name_es": "Astrágalo (talus)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Temporal bone": {
+    "name_en": "Temporal bone",
+    "name_es": "Hueso temporal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Tenth rib": {
+    "name_en": "Rib 10",
+    "name_es": "Costilla 10",
+    "action_en": null,
+    "action_es": null
+  },
+  "Third metacarpal bone": {
+    "name_en": "Metacarpal 3",
+    "name_es": "Metacarpiano 3",
+    "action_en": null,
+    "action_es": null
+  },
+  "Third metatarsal bone": {
+    "name_en": "Metatarsal 3",
+    "name_es": "Metatarsiano 3",
+    "action_en": null,
+    "action_es": null
+  },
+  "Third rib": {
+    "name_en": "Rib 3",
+    "name_es": "Costilla 3",
+    "action_en": null,
+    "action_es": null
+  },
+  "Thyroid cartilage": {
+    "name_en": "Thyroid cartilage",
+    "name_es": "Cartílago tiroides",
+    "action_en": null,
+    "action_es": null
+  },
+  "Tibia": {
+    "name_en": "Tibia",
+    "name_es": "Tibia",
+    "action_en": null,
+    "action_es": null
+  },
+  "Transverse acetabular ligament": {
+    "name_en": "Transverse acetabular ligament",
+    "name_es": "Ligamento transverso del acetábulo",
+    "action_en": "Bridges the notch at the bottom of the hip socket.",
+    "action_es": "Cierra la escotadura inferior del acetábulo."
+  },
+  "Transverse ligament of knee": {
+    "name_en": "Transverse ligament of the knee",
+    "name_es": "Ligamento transverso de la rodilla",
+    "action_en": "Connects the front of the two menisci.",
+    "action_es": "Une los cuernos anteriores de los dos meniscos."
+  },
+  "Transverse part of iliofemoral ligament": {
+    "name_en": "Iliofemoral ligament, transverse part",
+    "name_es": "Ligamento iliofemoral, porción transversa",
+    "action_en": "Limits hip extension and outward rotation.",
+    "action_es": "Limita la extensión y la rotación externa de la cadera."
+  },
+  "Trapezium bone": {
+    "name_en": "Trapezium",
+    "name_es": "Trapecio",
+    "action_en": null,
+    "action_es": null
+  },
+  "Trapezoid bone": {
+    "name_en": "Trapezoid",
+    "name_es": "Trapezoide",
+    "action_en": null,
+    "action_es": null
+  },
+  "Triquetrum bone": {
+    "name_en": "Triquetrum",
+    "name_es": "Piramidal",
+    "action_en": null,
+    "action_es": null
+  },
+  "Triradiate cartilage": {
+    "name_en": "Triradiate cartilage",
+    "name_es": "Cartílago trirradiado",
+    "action_en": null,
+    "action_es": null
+  },
+  "Twelfth rib": {
+    "name_en": "Rib 12",
+    "name_es": "Costilla 12",
+    "action_en": null,
+    "action_es": null
+  },
+  "Ulna": {
+    "name_en": "Ulna",
+    "name_es": "Cúbito (ulna)",
+    "action_en": null,
+    "action_es": null
+  },
+  "Upper canine": {
+    "name_en": "Upper canine",
+    "name_es": "Canino superior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Upper first molar tooth": {
+    "name_en": "Upper first molar",
+    "name_es": "Primer molar superior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Upper first premolar": {
+    "name_en": "Upper first premolar",
+    "name_es": "Primer premolar superior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Upper lateral incisor": {
+    "name_en": "Upper lateral incisor",
+    "name_es": "Incisivo lateral superior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Upper medial incisor": {
+    "name_en": "Upper central incisor",
+    "name_es": "Incisivo central superior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Upper second molar tooth": {
+    "name_en": "Upper second molar",
+    "name_es": "Segundo molar superior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Upper second premolar": {
+    "name_en": "Upper second premolar",
+    "name_es": "Segundo premolar superior",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra C3": {
+    "name_en": "Vertebra C3",
+    "name_es": "Vértebra C3",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra C4": {
+    "name_en": "Vertebra C4",
+    "name_es": "Vértebra C4",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra C5": {
+    "name_en": "Vertebra C5",
+    "name_es": "Vértebra C5",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra C6": {
+    "name_en": "Vertebra C6",
+    "name_es": "Vértebra C6",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra C7": {
+    "name_en": "Vertebra C7",
+    "name_es": "Vértebra C7",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra L1": {
+    "name_en": "Vertebra L1",
+    "name_es": "Vértebra L1",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra L2": {
+    "name_en": "Vertebra L2",
+    "name_es": "Vértebra L2",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra L3": {
+    "name_en": "Vertebra L3",
+    "name_es": "Vértebra L3",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra L4": {
+    "name_en": "Vertebra L4",
+    "name_es": "Vértebra L4",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra L5": {
+    "name_en": "Vertebra L5",
+    "name_es": "Vértebra L5",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T1": {
+    "name_en": "Vertebra T1",
+    "name_es": "Vértebra T1",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T10": {
+    "name_en": "Vertebra T10",
+    "name_es": "Vértebra T10",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T11": {
+    "name_en": "Vertebra T11",
+    "name_es": "Vértebra T11",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T12": {
+    "name_en": "Vertebra T12",
+    "name_es": "Vértebra T12",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T2": {
+    "name_en": "Vertebra T2",
+    "name_es": "Vértebra T2",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T3": {
+    "name_en": "Vertebra T3",
+    "name_es": "Vértebra T3",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T4": {
+    "name_en": "Vertebra T4",
+    "name_es": "Vértebra T4",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T5": {
+    "name_en": "Vertebra T5",
+    "name_es": "Vértebra T5",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T6": {
+    "name_en": "Vertebra T6",
+    "name_es": "Vértebra T6",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T7": {
+    "name_en": "Vertebra T7",
+    "name_es": "Vértebra T7",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T8": {
+    "name_en": "Vertebra T8",
+    "name_es": "Vértebra T8",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vertebra T9": {
+    "name_en": "Vertebra T9",
+    "name_es": "Vértebra T9",
+    "action_en": null,
+    "action_es": null
+  },
+  "Vomer": {
+    "name_en": "Vomer",
+    "name_es": "Vómer",
+    "action_en": null,
+    "action_es": null
+  },
+  "Xiphoid process": {
+    "name_en": "Xiphoid process",
+    "name_es": "Apófisis xifoides",
+    "action_en": null,
+    "action_es": null
+  },
+  "Zona orbicularis": {
+    "name_en": "Zona orbicularis",
+    "name_es": "Zona orbicular",
+    "action_en": "Ring of capsule fibres that hugs the femoral neck.",
+    "action_es": "Anillo de fibras capsulares que rodea el cuello del fémur."
+  },
+  "Zygomatic bone": {
+    "name_en": "Zygomatic bone",
+    "name_es": "Hueso cigomático",
+    "action_en": null,
+    "action_es": null
+  }
+}

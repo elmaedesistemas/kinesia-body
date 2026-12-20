@@ -1,0 +1,1676 @@
+{
+  "Abducens nerve (VI)": {
+    "name_en": "Abducens nerve (VI)",
+    "name_es": "Nervio abducens (VI) (motor ocular externo)",
+    "action_en": "Turns the eye outward.",
+    "action_es": "Mueve el ojo hacia afuera."
+  },
+  "Accessory nerve (XI)": {
+    "name_en": "Accessory nerve (XI)",
+    "name_es": "Nervio accesorio (XI) (espinal)",
+    "action_en": "Moves the sternocleidomastoid and trapezius: turns the head and lifts the shoulder.",
+    "action_es": "Mueve el esternocleidomastoideo y el trapecio: gira la cabeza y eleva el hombro."
+  },
+  "Amygdaloid body": {
+    "name_en": "Amygdala",
+    "name_es": "Cuerpo amigdalino (amígdala cerebral)",
+    "action_en": "Processes emotions, especially fear, and emotional memory.",
+    "action_es": "Procesa las emociones, sobre todo el miedo, y la memoria emocional."
+  },
+  "Angular gyrus": {
+    "name_en": "Angular gyrus",
+    "name_es": "Giro angular",
+    "action_en": "Links reading, language, numbers and spatial attention.",
+    "action_es": "Integra lectura, lenguaje, números y atención espacial."
+  },
+  "Anterior branch of medial antebrachial cutaneous nerve": {
+    "name_en": "Medial antebrachial cutaneous nerve, anterior branch",
+    "name_es": "Nervio cutáneo antebraquial medial, rama anterior",
+    "action_en": "Feels the skin of the front inner forearm.",
+    "action_es": "Da sensibilidad a la piel de la cara anterior e interna del antebrazo."
+  },
+  "Anterior branch of obturator nerve": {
+    "name_en": "Obturator nerve, anterior branch",
+    "name_es": "Nervio obturador, rama anterior",
+    "action_en": "Moves the adductor longus, brevis and gracilis; feels the inner thigh.",
+    "action_es": "Mueve los aductores largo y corto y el grácil; da sensibilidad a la cara interna del muslo."
+  },
+  "Anterior commissure": {
+    "name_en": "Anterior commissure",
+    "name_es": "Comisura anterior",
+    "action_en": "Connects both temporal lobes and smell areas across the midline.",
+    "action_es": "Conecta ambos lóbulos temporales y áreas del olfato entre hemisferios."
+  },
+  "Anterior corticospinal tract": {
+    "name_en": "Anterior corticospinal tract",
+    "name_es": "Tracto corticoespinal anterior",
+    "action_en": "Carries movement orders from the cortex to trunk and neck muscles.",
+    "action_es": "Lleva órdenes de movimiento de la corteza a los músculos del tronco y cuello."
+  },
+  "Anterior cutaneous branches of femoral nerve": {
+    "name_en": "Femoral nerve, anterior cutaneous branches",
+    "name_es": "Nervio femoral, ramos cutáneos anteriores",
+    "action_en": "Feel the skin of the front and inner thigh.",
+    "action_es": "Dan sensibilidad a la piel de la cara anterior e interna del muslo."
+  },
+  "Anterior division of inferior trunk of brachial plexus": {
+    "name_en": "Brachial plexus, inferior trunk, anterior division",
+    "name_es": "Plexo braquial, tronco inferior, división anterior",
+    "action_en": "Carries C8–T1 fibers to the medial cord for the front of arm and hand.",
+    "action_es": "Lleva fibras de C8–T1 al fascículo medial, para la cara anterior del brazo y la mano."
+  },
+  "Anterior division of mandibular nerve": {
+    "name_en": "Mandibular nerve, anterior division",
+    "name_es": "Nervio mandibular, división anterior",
+    "action_en": "Moves the chewing muscles; feels the cheek.",
+    "action_es": "Mueve los músculos de la masticación; da sensibilidad a la mejilla."
+  },
+  "Anterior division of middle trunk of brachial plexus": {
+    "name_en": "Brachial plexus, middle trunk, anterior division",
+    "name_es": "Plexo braquial, tronco medio, división anterior",
+    "action_en": "Carries C7 fibers to the lateral cord for the front of the arm.",
+    "action_es": "Lleva fibras de C7 al fascículo lateral, para la cara anterior del brazo."
+  },
+  "Anterior division of superior trunk of brachial plexus": {
+    "name_en": "Brachial plexus, superior trunk, anterior division",
+    "name_es": "Plexo braquial, tronco superior, división anterior",
+    "action_en": "Carries C5–C6 fibers to the lateral cord for the arm flexors.",
+    "action_es": "Lleva fibras de C5–C6 al fascículo lateral, para los flexores del brazo."
+  },
+  "Anterior fasciculus proprius": {
+    "name_en": "Anterior fasciculus proprius",
+    "name_es": "Fascículo propio anterior",
+    "action_en": "Short fibers linking spinal cord segments for reflexes.",
+    "action_es": "Fibras cortas que unen segmentos medulares para los reflejos."
+  },
+  "Anterior horn of spinal cord": {
+    "name_en": "Anterior horn of spinal cord",
+    "name_es": "Asta anterior de la médula espinal",
+    "action_en": "Holds the motor neurons that drive skeletal muscles.",
+    "action_es": "Contiene las motoneuronas que activan los músculos esqueléticos."
+  },
+  "Anterior interosseous nerve of forearm": {
+    "name_en": "Anterior interosseous nerve",
+    "name_es": "Nervio interóseo anterior",
+    "action_en": "Moves deep forearm flexors of thumb and index finger and pronator quadratus.",
+    "action_es": "Mueve los flexores profundos del pulgar e índice y el pronador cuadrado."
+  },
+  "Anterior occipital sulcus*": {
+    "name_en": "Anterior occipital sulcus",
+    "name_es": "Surco occipital anterior",
+    "action_en": "Separates the occipital lobe from the temporal and parietal lobes laterally.",
+    "action_es": "Separa el lóbulo occipital de los lóbulos temporal y parietal en la cara lateral."
+  },
+  "Anterior quadrangular lobule": {
+    "name_en": "Anterior quadrangular lobule",
+    "name_es": "Lobulillo cuadrangular anterior",
+    "action_en": "Part of the anterior cerebellum; helps control posture and gait.",
+    "action_es": "Parte del cerebelo anterior; ayuda a controlar la postura y la marcha."
+  },
+  "Anterior root of posterior femoral cutaneous nerve": {
+    "name_en": "Posterior femoral cutaneous nerve, anterior root",
+    "name_es": "Nervio cutáneo femoral posterior, raíz anterior",
+    "action_en": "Sacral fibers forming the nerve that feels the back of the thigh.",
+    "action_es": "Fibras sacras que forman el nervio que da sensibilidad a la parte posterior del muslo."
+  },
+  "Anterior root of spinal nerve": {
+    "name_en": "Anterior root of spinal nerve",
+    "name_es": "Raíz anterior del nervio espinal",
+    "action_en": "Carries motor signals from the spinal cord out to the muscles.",
+    "action_es": "Lleva las órdenes motoras de la médula espinal hacia los músculos."
+  },
+  "Anterior spinocerebellar tract": {
+    "name_en": "Anterior spinocerebellar tract",
+    "name_es": "Tracto espinocerebeloso anterior",
+    "action_en": "Carries leg movement and position signals to the cerebellum.",
+    "action_es": "Lleva al cerebelo información del movimiento y la posición de la pierna."
+  },
+  "Anterior spinothalamic tract": {
+    "name_en": "Anterior spinothalamic tract",
+    "name_es": "Tracto espinotalámico anterior",
+    "action_en": "Carries crude touch and pressure up to the thalamus.",
+    "action_es": "Lleva el tacto grueso y la presión hasta el tálamo."
+  },
+  "Aqueduct of midbrain": {
+    "name_en": "Cerebral aqueduct",
+    "name_es": "Acueducto del mesencéfalo (de Silvio)",
+    "action_en": "Channel carrying cerebrospinal fluid from the third to the fourth ventricle.",
+    "action_es": "Conducto que lleva líquido cefalorraquídeo del tercer al cuarto ventrículo."
+  },
+  "Axillary nerve": {
+    "name_en": "Axillary nerve",
+    "name_es": "Nervio axilar (circunflejo)",
+    "action_en": "Moves the deltoid and teres minor; feels the skin over the shoulder.",
+    "action_es": "Mueve el deltoides y el redondo menor; da sensibilidad a la piel del hombro."
+  },
+  "Base of peduncle": {
+    "name_en": "Cerebral crus (base of peduncle)",
+    "name_es": "Base del pedúnculo cerebral",
+    "action_en": "Carries movement pathways from the cortex down to brainstem and spinal cord.",
+    "action_es": "Lleva las vías motoras de la corteza al tronco encefálico y la médula."
+  },
+  "Biventral lobule": {
+    "name_en": "Biventral lobule",
+    "name_es": "Lobulillo biventral",
+    "action_en": "Part of the cerebellum's lower surface; helps coordinate movement.",
+    "action_es": "Parte de la cara inferior del cerebelo; ayuda a coordinar el movimiento."
+  },
+  "Buccal nerve": {
+    "name_en": "Buccal nerve",
+    "name_es": "Nervio bucal",
+    "action_en": "Feels the skin and lining of the cheek.",
+    "action_es": "Da sensibilidad a la piel y la mucosa de la mejilla."
+  },
+  "Calcarine sulcus": {
+    "name_en": "Calcarine sulcus",
+    "name_es": "Surco calcarino",
+    "action_en": "Holds the primary visual cortex; separates cuneus from lingual gyrus.",
+    "action_es": "Aloja la corteza visual primaria; separa el cúneo del giro lingual."
+  },
+  "Cauda equina": {
+    "name_en": "Cauda equina",
+    "name_es": "Cola de caballo",
+    "action_en": "Lumbar and sacral roots that supply legs, bladder, bowel and genitals.",
+    "action_es": "Raíces lumbares y sacras que inervan piernas, vejiga, intestino y genitales."
+  },
+  "Caudate nucleus": {
+    "name_en": "Caudate nucleus",
+    "name_es": "Núcleo caudado",
+    "action_en": "Helps start and control movement and learn habits.",
+    "action_es": "Ayuda a iniciar y controlar el movimiento y a aprender hábitos."
+  },
+  "Central canal'": {
+    "name_en": "Central canal of spinal cord",
+    "name_es": "Conducto central de la médula espinal",
+    "action_en": "Thin channel of cerebrospinal fluid running through the spinal cord.",
+    "action_es": "Conducto delgado con líquido cefalorraquídeo que recorre la médula espinal."
+  },
+  "Central lobule": {
+    "name_en": "Central lobule",
+    "name_es": "Lóbulo central",
+    "action_en": "Part of the anterior cerebellar vermis; helps balance and trunk posture.",
+    "action_es": "Parte del vermis anterior del cerebelo; ayuda al equilibrio y la postura del tronco."
+  },
+  "Central sulcus": {
+    "name_en": "Central sulcus",
+    "name_es": "Surco central (cisura de Rolando)",
+    "action_en": "Separates the motor area (front) from the touch area (back).",
+    "action_es": "Separa el área motora (adelante) del área sensitiva (atrás)."
+  },
+  "Chorda tympani": {
+    "name_en": "Chorda tympani",
+    "name_es": "Cuerda del tímpano",
+    "action_en": "Carries taste from the front of the tongue; drives two salivary glands.",
+    "action_es": "Lleva el gusto de la parte anterior de la lengua y activa dos glándulas salivales."
+  },
+  "Choroid plexus": {
+    "name_en": "Choroid plexus",
+    "name_es": "Plexo coroideo",
+    "action_en": "Makes cerebrospinal fluid inside the ventricles.",
+    "action_es": "Produce el líquido cefalorraquídeo dentro de los ventrículos."
+  },
+  "Cingulate gyrus (Posteroventral part*)": {
+    "name_en": "Cingulate gyrus, posteroventral part",
+    "name_es": "Giro cingulado, parte posteroventral",
+    "action_en": "Links memory, attention and self-related thinking.",
+    "action_es": "Integra memoria, atención y pensamiento sobre uno mismo."
+  },
+  "Cingulate gyrus and sulcus (Middle anterior part)": {
+    "name_en": "Cingulate gyrus and sulcus, middle anterior part",
+    "name_es": "Giro y surco cingulado, parte media anterior",
+    "action_en": "Helps control attention, emotion and the choice of actions.",
+    "action_es": "Ayuda a controlar la atención, la emoción y la elección de acciones."
+  },
+  "Cingulate gyrus and sulcus (Middle posterior part)": {
+    "name_en": "Cingulate gyrus and sulcus, middle posterior part",
+    "name_es": "Giro y surco cingulado, parte media posterior",
+    "action_en": "Helps plan body movements and orient the body in space.",
+    "action_es": "Ayuda a planear movimientos y orientar el cuerpo en el espacio."
+  },
+  "Cingulate gyrus and sulcus (Posterior dorsal part)": {
+    "name_en": "Cingulate gyrus and sulcus, posterior dorsal part",
+    "name_es": "Giro y surco cingulado, parte posterior dorsal",
+    "action_en": "Links memory, spatial orientation and attention.",
+    "action_es": "Integra memoria, orientación espacial y atención."
+  },
+  "Cingulate sulcus (Marginal part*)": {
+    "name_en": "Cingulate sulcus, marginal part",
+    "name_es": "Surco cingulado, parte marginal",
+    "action_en": "Separates the paracentral lobule from the precuneus.",
+    "action_es": "Separa el lobulillo paracentral del precúneo."
+  },
+  "Circular sulcus of insula": {
+    "name_en": "Circular sulcus of insula",
+    "name_es": "Surco circular de la ínsula",
+    "action_en": "Outlines the insula, separating it from the surrounding lobes.",
+    "action_es": "Rodea la ínsula y la separa de los lóbulos vecinos."
+  },
+  "Cochlea": {
+    "name_en": "Cochlea",
+    "name_es": "Cóclea (caracol)",
+    "action_en": "Inner-ear organ that turns sound into nerve signals.",
+    "action_es": "Órgano del oído interno que convierte el sonido en señales nerviosas."
+  },
+  "Cochlear nerve": {
+    "name_en": "Cochlear nerve",
+    "name_es": "Nervio coclear",
+    "action_en": "Carries hearing from the cochlea to the brainstem.",
+    "action_es": "Lleva la audición de la cóclea al tronco encefálico."
+  },
+  "Collateral sulcus": {
+    "name_en": "Collateral sulcus",
+    "name_es": "Surco colateral",
+    "action_en": "Separates the parahippocampal gyrus from the fusiform gyrus.",
+    "action_es": "Separa el giro parahipocampal del giro fusiforme."
+  },
+  "Common fibular nerve": {
+    "name_en": "Common fibular nerve",
+    "name_es": "Nervio fibular común (peroneo común)",
+    "action_en": "Lifts the foot and toes and turns the foot out; feels the outer leg.",
+    "action_es": "Levanta el pie y los dedos y lo gira hacia afuera; da sensibilidad a la cara externa de la pierna."
+  },
+  "Common palmar digital branches of median nerve": {
+    "name_en": "Median nerve, common palmar digital branches",
+    "name_es": "Nervio mediano, nervios digitales palmares comunes",
+    "action_en": "Feel the palm side of thumb to half the ring finger; move lumbricals.",
+    "action_es": "Dan sensibilidad palmar del pulgar a la mitad del anular; mueven lumbricales."
+  },
+  "Common palmar digital branches of ulnar nerve": {
+    "name_en": "Ulnar nerve, common palmar digital branches",
+    "name_es": "Nervio cubital, nervios digitales palmares comunes",
+    "action_en": "Feel the palm side of the little finger and half the ring finger.",
+    "action_es": "Dan sensibilidad palmar al meñique y a la mitad del anular."
+  },
+  "Common plantar digital branches of lateral plantar nerve": {
+    "name_en": "Lateral plantar nerve, common plantar digital branches",
+    "name_es": "Nervio plantar lateral, nervios digitales plantares comunes",
+    "action_en": "Feel the sole under the fourth and little toes.",
+    "action_es": "Dan sensibilidad a la planta bajo el cuarto y quinto dedo."
+  },
+  "Common plantar digital branches of medial plantar nerve": {
+    "name_en": "Medial plantar nerve, common plantar digital branches",
+    "name_es": "Nervio plantar medial, nervios digitales plantares comunes",
+    "action_en": "Feel the sole under the big toe to the fourth toe.",
+    "action_es": "Dan sensibilidad a la planta bajo el primer al cuarto dedo."
+  },
+  "Corpus callosum": {
+    "name_en": "Corpus callosum",
+    "name_es": "Cuerpo calloso",
+    "action_en": "Connects the left and right cerebral hemispheres.",
+    "action_es": "Conecta los hemisferios cerebrales izquierdo y derecho."
+  },
+  "Culmen": {
+    "name_en": "Culmen",
+    "name_es": "Culmen",
+    "action_en": "Part of the anterior cerebellar vermis; helps posture and gait.",
+    "action_es": "Parte del vermis anterior del cerebelo; ayuda a la postura y la marcha."
+  },
+  "Cuneate fasciculus": {
+    "name_en": "Cuneate fasciculus",
+    "name_es": "Fascículo cuneiforme (de Burdach)",
+    "action_en": "Carries fine touch and joint position from the arms and upper trunk.",
+    "action_es": "Lleva el tacto fino y la posición articular de brazos y tronco superior."
+  },
+  "Cuneus": {
+    "name_en": "Cuneus",
+    "name_es": "Cúneo",
+    "action_en": "Processes vision from the lower visual field.",
+    "action_es": "Procesa la visión del campo visual inferior."
+  },
+  "Declive": {
+    "name_en": "Declive",
+    "name_es": "Declive",
+    "action_en": "Part of the cerebellar vermis; helps coordinate eye and body movement.",
+    "action_es": "Parte del vermis del cerebelo; coordina movimientos de los ojos y del cuerpo."
+  },
+  "Deep branch of radial nerve": {
+    "name_en": "Radial nerve, deep branch",
+    "name_es": "Nervio radial, rama profunda",
+    "action_en": "Moves the supinator and the muscles that extend wrist, fingers and thumb.",
+    "action_es": "Mueve el supinador y los extensores de muñeca, dedos y pulgar."
+  },
+  "Deep branch of ulnar nerve": {
+    "name_en": "Ulnar nerve, deep branch",
+    "name_es": "Nervio cubital, rama profunda",
+    "action_en": "Moves most small hand muscles: interossei, hypothenar and adductor pollicis.",
+    "action_es": "Mueve casi todos los músculos pequeños de la mano: interóseos, hipotenares y aductor del pulgar."
+  },
+  "Deep fibular nerve": {
+    "name_en": "Deep fibular nerve",
+    "name_es": "Nervio fibular profundo (peroneo profundo)",
+    "action_en": "Lifts the foot and toes; feels the skin between first and second toes.",
+    "action_es": "Levanta el pie y los dedos; da sensibilidad entre el primer y segundo dedo."
+  },
+  "Dorsal branch of ulnar nerve": {
+    "name_en": "Ulnar nerve, dorsal branch",
+    "name_es": "Nervio cubital, rama dorsal",
+    "action_en": "Feels the back of the hand on the little-finger side.",
+    "action_es": "Da sensibilidad al dorso de la mano del lado del meñique."
+  },
+  "Dorsal digital branches of deep fibular nerve": {
+    "name_en": "Deep fibular nerve, dorsal digital branches",
+    "name_es": "Nervio fibular profundo, nervios digitales dorsales",
+    "action_en": "Feel the skin between the big and second toes.",
+    "action_es": "Dan sensibilidad a la piel entre el primer y segundo dedo del pie."
+  },
+  "Dorsal digital branches of radial nerve": {
+    "name_en": "Radial nerve, dorsal digital branches",
+    "name_es": "Nervio radial, nervios digitales dorsales",
+    "action_en": "Feel the back of the thumb, index, middle and half the ring finger.",
+    "action_es": "Dan sensibilidad al dorso del pulgar, índice, medio y mitad del anular."
+  },
+  "Dorsal digital branches of superficial fibular nerve": {
+    "name_en": "Superficial fibular nerve, dorsal digital branches",
+    "name_es": "Nervio fibular superficial, nervios digitales dorsales",
+    "action_en": "Feel the top of most toes.",
+    "action_es": "Dan sensibilidad al dorso de la mayoría de los dedos del pie."
+  },
+  "Dorsal digital branches of ulnar nerve": {
+    "name_en": "Ulnar nerve, dorsal digital branches",
+    "name_es": "Nervio cubital, nervios digitales dorsales",
+    "action_en": "Feel the back of the little finger and half the ring finger.",
+    "action_es": "Dan sensibilidad al dorso del meñique y la mitad del anular."
+  },
+  "Dorsal scapular nerve": {
+    "name_en": "Dorsal scapular nerve",
+    "name_es": "Nervio dorsal de la escápula",
+    "action_en": "Moves the rhomboids and levator scapulae to pull and lift the shoulder blade.",
+    "action_es": "Mueve los romboides y el elevador de la escápula: retrae y eleva la escápula."
+  },
+  "Facial nerve (VII)": {
+    "name_en": "Facial nerve (VII)",
+    "name_es": "Nervio facial (VII)",
+    "action_en": "Moves the face muscles; carries taste and drives tears and saliva.",
+    "action_es": "Mueve los músculos de la cara; lleva el gusto y activa lágrimas y saliva."
+  },
+  "Falx cerebri": {
+    "name_en": "Falx cerebri",
+    "name_es": "Hoz del cerebro",
+    "action_en": "Fold of dura mater that separates the two cerebral hemispheres.",
+    "action_es": "Pliegue de duramadre que separa los dos hemisferios cerebrales."
+  },
+  "Femoral branch of genitofemoral nerve": {
+    "name_en": "Genitofemoral nerve, femoral branch",
+    "name_es": "Nervio genitofemoral, rama femoral",
+    "action_en": "Feels a small patch of skin on the upper front thigh.",
+    "action_es": "Da sensibilidad a una zona pequeña de la parte alta y anterior del muslo."
+  },
+  "Femoral nerve": {
+    "name_en": "Femoral nerve",
+    "name_es": "Nervio femoral (crural)",
+    "action_en": "Straightens the knee and helps bend the hip; feels the front thigh.",
+    "action_es": "Extiende la rodilla y ayuda a flexionar la cadera; da sensibilidad a la cara anterior del muslo."
+  },
+  "Flocculus": {
+    "name_en": "Flocculus",
+    "name_es": "Flóculo",
+    "action_en": "Coordinates eye movements with head motion and balance.",
+    "action_es": "Coordina los movimientos de los ojos con la cabeza y el equilibrio."
+  },
+  "Folium of vermis": {
+    "name_en": "Folium of vermis",
+    "name_es": "Folium del vermis",
+    "action_en": "Part of the cerebellar vermis; helps coordinate eye movements.",
+    "action_es": "Parte del vermis del cerebelo; ayuda a coordinar los movimientos oculares."
+  },
+  "Fornix": {
+    "name_en": "Fornix",
+    "name_es": "Fórnix (trígono cerebral)",
+    "action_en": "Carries memory signals from the hippocampus to the hypothalamus.",
+    "action_es": "Lleva señales de memoria del hipocampo al hipotálamo."
+  },
+  "Fourth ventricle": {
+    "name_en": "Fourth ventricle",
+    "name_es": "Cuarto ventrículo",
+    "action_en": "Fluid space between brainstem and cerebellum, draining to the spinal canal.",
+    "action_es": "Espacio con líquido entre el tronco y el cerebelo, que drena hacia la médula."
+  },
+  "Ganglia of sympathetic trunk": {
+    "name_en": "Sympathetic trunk ganglia",
+    "name_es": "Ganglios del tronco simpático",
+    "action_en": "Relay stations for automatic signals to vessels, glands and organs.",
+    "action_es": "Estaciones de relevo de señales automáticas a vasos, glándulas y órganos."
+  },
+  "Genital branch of genitofemoral nerve": {
+    "name_en": "Genitofemoral nerve, genital branch",
+    "name_es": "Nervio genitofemoral, rama genital",
+    "action_en": "Moves the cremaster; feels the skin of the genital area.",
+    "action_es": "Mueve el cremáster; da sensibilidad a la piel de la zona genital."
+  },
+  "Genitofemoral nerve": {
+    "name_en": "Genitofemoral nerve",
+    "name_es": "Nervio genitofemoral",
+    "action_en": "Feels the genital area and upper front thigh; moves the cremaster.",
+    "action_es": "Da sensibilidad a la zona genital y la parte alta del muslo; mueve el cremáster."
+  },
+  "Globus pallidus": {
+    "name_en": "Globus pallidus",
+    "name_es": "Globo pálido",
+    "action_en": "Main output of the basal ganglia; regulates movement.",
+    "action_es": "Principal salida de los ganglios basales; regula el movimiento."
+  },
+  "Glossopharyngeal nerve (IX)": {
+    "name_en": "Glossopharyngeal nerve (IX)",
+    "name_es": "Nervio glosofaríngeo (IX)",
+    "action_en": "Feels and tastes the back of the tongue and throat; helps swallowing.",
+    "action_es": "Da sensibilidad y gusto a la parte posterior de la lengua y la faringe; ayuda a tragar."
+  },
+  "Gracile fasciculus": {
+    "name_en": "Gracile fasciculus",
+    "name_es": "Fascículo grácil (de Goll)",
+    "action_en": "Carries fine touch and joint position from the legs and lower trunk.",
+    "action_es": "Lleva el tacto fino y la posición articular de piernas y tronco inferior."
+  },
+  "Gracile lobule": {
+    "name_en": "Gracile lobule",
+    "name_es": "Lobulillo grácil",
+    "action_en": "Part of the cerebellar hemisphere; helps coordinate limb movement.",
+    "action_es": "Parte del hemisferio cerebeloso; ayuda a coordinar las extremidades."
+  },
+  "Habenula": {
+    "name_en": "Habenula",
+    "name_es": "Habénula",
+    "action_en": "Links emotion and reward with brainstem centers.",
+    "action_es": "Conecta emoción y recompensa con centros del tronco encefálico."
+  },
+  "Hippocampal commissure": {
+    "name_en": "Hippocampal commissure",
+    "name_es": "Comisura del hipocampo (del fórnix)",
+    "action_en": "Connects the two hippocampi across the midline.",
+    "action_es": "Conecta los dos hipocampos entre hemisferios."
+  },
+  "Hippocampus": {
+    "name_en": "Hippocampus",
+    "name_es": "Hipocampo",
+    "action_en": "Forms new memories and helps spatial navigation.",
+    "action_es": "Forma nuevos recuerdos y ayuda a orientarse en el espacio."
+  },
+  "Hypoglossal nerve (XII)": {
+    "name_en": "Hypoglossal nerve (XII)",
+    "name_es": "Nervio hipogloso (XII)",
+    "action_en": "Moves the tongue.",
+    "action_es": "Mueve la lengua."
+  },
+  "Hypothalamus": {
+    "name_en": "Hypothalamus",
+    "name_es": "Hipotálamo",
+    "action_en": "Controls hormones, temperature, hunger, thirst and sleep.",
+    "action_es": "Controla hormonas, temperatura, hambre, sed y sueño."
+  },
+  "Ilio-inguinal nerve": {
+    "name_en": "Ilio-inguinal nerve",
+    "name_es": "Nervio ilioinguinal",
+    "action_en": "Feels the groin and upper inner thigh; helps the lower abdominal muscles.",
+    "action_es": "Da sensibilidad a la ingle y la parte alta interna del muslo; inerva abdominales bajos."
+  },
+  "Iliohypogastric nerve": {
+    "name_en": "Iliohypogastric nerve",
+    "name_es": "Nervio iliohipogástrico",
+    "action_en": "Moves the lower abdominal wall; feels the skin above the pubis and hip.",
+    "action_es": "Mueve la pared abdominal baja; da sensibilidad sobre el pubis y la cadera."
+  },
+  "Inferior alveolar nerve": {
+    "name_en": "Inferior alveolar nerve",
+    "name_es": "Nervio alveolar inferior (dentario inferior)",
+    "action_en": "Feels the lower teeth; moves the mylohyoid muscle.",
+    "action_es": "Da sensibilidad a los dientes inferiores; mueve el milohioideo."
+  },
+  "Inferior colliculus": {
+    "name_en": "Inferior colliculus",
+    "name_es": "Colículo inferior",
+    "action_en": "Relay station for hearing in the midbrain.",
+    "action_es": "Estación de relevo de la audición en el mesencéfalo."
+  },
+  "Inferior frontal sulcus": {
+    "name_en": "Inferior frontal sulcus",
+    "name_es": "Surco frontal inferior",
+    "action_en": "Separates the middle from the inferior frontal gyrus.",
+    "action_es": "Separa el giro frontal medio del giro frontal inferior."
+  },
+  "Inferior lateral brachial cutaneous nerve": {
+    "name_en": "Inferior lateral brachial cutaneous nerve",
+    "name_es": "Nervio cutáneo braquial lateral inferior",
+    "action_en": "Feels the skin of the lower outer arm.",
+    "action_es": "Da sensibilidad a la piel de la parte baja y externa del brazo."
+  },
+  "Inferior occipital gyrus and sulcus*": {
+    "name_en": "Inferior occipital gyrus and sulcus",
+    "name_es": "Giro y surco occipital inferior",
+    "action_en": "Processes visual shapes, including faces.",
+    "action_es": "Procesa formas visuales, incluidas las caras."
+  },
+  "Inferior semilunar lobule": {
+    "name_en": "Inferior semilunar lobule",
+    "name_es": "Lobulillo semilunar inferior",
+    "action_en": "Part of the cerebellar hemisphere; helps coordinate movement.",
+    "action_es": "Parte del hemisferio cerebeloso; ayuda a coordinar el movimiento."
+  },
+  "Inferior subscapular nerve": {
+    "name_en": "Inferior subscapular nerve",
+    "name_es": "Nervio subescapular inferior",
+    "action_en": "Moves the lower subscapularis and teres major to turn the arm in.",
+    "action_es": "Mueve el subescapular inferior y el redondo mayor: rotación interna del brazo."
+  },
+  "Inferior temporal gyrus": {
+    "name_en": "Inferior temporal gyrus",
+    "name_es": "Giro temporal inferior",
+    "action_en": "Recognizes objects and shapes seen.",
+    "action_es": "Reconoce objetos y formas vistos."
+  },
+  "Inferior temporal sulcus": {
+    "name_en": "Inferior temporal sulcus",
+    "name_es": "Surco temporal inferior",
+    "action_en": "Separates the middle from the inferior temporal gyrus.",
+    "action_es": "Separa el giro temporal medio del giro temporal inferior."
+  },
+  "Inferior trunk of brachial plexus": {
+    "name_en": "Brachial plexus, inferior trunk",
+    "name_es": "Plexo braquial, tronco inferior",
+    "action_en": "C8–T1 fibers that mainly supply the small muscles of the hand.",
+    "action_es": "Fibras de C8–T1 que inervan sobre todo los músculos pequeños de la mano."
+  },
+  "Infrapatellar branch of saphenous nerve": {
+    "name_en": "Saphenous nerve, infrapatellar branch",
+    "name_es": "Nervio safeno, rama infrapatelar",
+    "action_en": "Feels the skin in front of and below the kneecap.",
+    "action_es": "Da sensibilidad a la piel delante y debajo de la rótula."
+  },
+  "Insula (Subcentral gyrus and ant. and post. sulci*)": {
+    "name_en": "Subcentral gyrus and anterior and posterior subcentral sulci",
+    "name_es": "Giro subcentral y surcos subcentrales anterior y posterior",
+    "action_en": "Joins the motor and touch areas near the insula; face and throat.",
+    "action_es": "Une las áreas motora y sensitiva junto a la ínsula; cara y garganta."
+  },
+  "Intercostal nerves": {
+    "name_en": "Intercostal nerves",
+    "name_es": "Nervios intercostales",
+    "action_en": "Move the muscles between the ribs and abdomen; feel the chest and belly skin.",
+    "action_es": "Mueven los músculos intercostales y abdominales; dan sensibilidad al tórax y abdomen."
+  },
+  "Intermediate dorsal cutaneous nerve of foot": {
+    "name_en": "Intermediate dorsal cutaneous nerve of foot",
+    "name_es": "Nervio cutáneo dorsal intermedio del pie",
+    "action_en": "Feels the skin on the top and outer side of the foot.",
+    "action_es": "Da sensibilidad a la piel del dorso y lado externo del pie."
+  },
+  "Intermediomedial nucleus": {
+    "name_en": "Intermediomedial nucleus",
+    "name_es": "Núcleo intermediomedial",
+    "action_en": "Relays automatic signals from internal organs in the spinal cord.",
+    "action_es": "Releva señales automáticas de los órganos internos en la médula."
+  },
+  "Interpeduncular fossa": {
+    "name_en": "Interpeduncular fossa",
+    "name_es": "Fosa interpeduncular",
+    "action_en": "Space between the cerebral peduncles where the oculomotor nerves emerge.",
+    "action_es": "Espacio entre los pedúnculos cerebrales donde salen los nervios oculomotores."
+  },
+  "Intraparietal sulcus": {
+    "name_en": "Intraparietal sulcus",
+    "name_es": "Surco intraparietal",
+    "action_en": "Separates the superior from the inferior parietal lobule.",
+    "action_es": "Separa el lobulillo parietal superior del inferior."
+  },
+  "Lat_Fis-ant-Horizont": {
+    "name_en": "Lateral sulcus, anterior horizontal ramus",
+    "name_es": "Surco lateral, rama anterior horizontal",
+    "action_en": "Separates the orbital from the triangular part of the inferior frontal gyrus.",
+    "action_es": "Separa la porción orbitaria de la triangular del giro frontal inferior."
+  },
+  "Lat_Fis-ant-Vertical": {
+    "name_en": "Lateral sulcus, anterior ascending ramus",
+    "name_es": "Surco lateral, rama anterior ascendente",
+    "action_en": "Separates the triangular from the opercular part of the inferior frontal gyrus.",
+    "action_es": "Separa la porción triangular de la opercular del giro frontal inferior."
+  },
+  "Lat_Fis-post": {
+    "name_en": "Lateral sulcus, posterior ramus",
+    "name_es": "Surco lateral, rama posterior (cisura de Silvio)",
+    "action_en": "Separates the temporal lobe from the frontal and parietal lobes.",
+    "action_es": "Separa el lóbulo temporal de los lóbulos frontal y parietal."
+  },
+  "Lateral antebrachial cutaneous nerve": {
+    "name_en": "Lateral antebrachial cutaneous nerve",
+    "name_es": "Nervio cutáneo antebraquial lateral",
+    "action_en": "Feels the skin of the thumb side of the forearm.",
+    "action_es": "Da sensibilidad a la piel del lado del pulgar del antebrazo."
+  },
+  "Lateral corticospinal tract": {
+    "name_en": "Lateral corticospinal tract",
+    "name_es": "Tracto corticoespinal lateral",
+    "action_en": "Main pathway carrying voluntary movement orders to the limbs.",
+    "action_es": "Vía principal que lleva las órdenes de movimiento voluntario a las extremidades."
+  },
+  "Lateral fasciculus proprius": {
+    "name_en": "Lateral fasciculus proprius",
+    "name_es": "Fascículo propio lateral",
+    "action_en": "Short fibers linking spinal cord segments for reflexes.",
+    "action_es": "Fibras cortas que unen segmentos medulares para los reflejos."
+  },
+  "Lateral femoral cutaneous nerve": {
+    "name_en": "Lateral femoral cutaneous nerve",
+    "name_es": "Nervio cutáneo femoral lateral",
+    "action_en": "Feels the skin of the outer thigh.",
+    "action_es": "Da sensibilidad a la piel de la cara externa del muslo."
+  },
+  "Lateral geniculate body": {
+    "name_en": "Lateral geniculate body",
+    "name_es": "Cuerpo geniculado lateral",
+    "action_en": "Relays vision from the eyes to the visual cortex.",
+    "action_es": "Releva la visión de los ojos a la corteza visual."
+  },
+  "Lateral intermediate substance": {
+    "name_en": "Lateral intermediate substance",
+    "name_es": "Sustancia intermedia lateral",
+    "action_en": "Spinal gray matter holding sympathetic neurons.",
+    "action_es": "Sustancia gris medular con neuronas simpáticas."
+  },
+  "Lateral occipital gyrus (Middle occipital gyrus*)": {
+    "name_en": "Middle occipital gyrus",
+    "name_es": "Giro occipital medio (lateral)",
+    "action_en": "Processes vision, including object position and motion.",
+    "action_es": "Procesa la visión, incluida la posición y el movimiento de objetos."
+  },
+  "Lateral occipitotemporal gyrus": {
+    "name_en": "Fusiform gyrus (lateral occipitotemporal gyrus)",
+    "name_es": "Giro occipitotemporal lateral (fusiforme)",
+    "action_en": "Recognizes faces, words and objects.",
+    "action_es": "Reconoce caras, palabras y objetos."
+  },
+  "Lateral pectoral nerve": {
+    "name_en": "Lateral pectoral nerve",
+    "name_es": "Nervio pectoral lateral",
+    "action_en": "Moves the pectoralis major.",
+    "action_es": "Mueve el pectoral mayor."
+  },
+  "Lateral plantar nerve": {
+    "name_en": "Lateral plantar nerve",
+    "name_es": "Nervio plantar lateral",
+    "action_en": "Moves most small foot muscles; feels the outer sole.",
+    "action_es": "Mueve la mayoría de los músculos pequeños del pie; da sensibilidad a la planta externa."
+  },
+  "Lateral spinothalamic tract": {
+    "name_en": "Lateral spinothalamic tract",
+    "name_es": "Tracto espinotalámico lateral",
+    "action_en": "Carries pain and temperature up to the thalamus.",
+    "action_es": "Lleva el dolor y la temperatura hasta el tálamo."
+  },
+  "Lateral ventricle": {
+    "name_en": "Lateral ventricle",
+    "name_es": "Ventrículo lateral",
+    "action_en": "Fluid-filled cavity inside each cerebral hemisphere.",
+    "action_es": "Cavidad con líquido dentro de cada hemisferio cerebral."
+  },
+  "Lateral vestibulospinal tract": {
+    "name_en": "Lateral vestibulospinal tract",
+    "name_es": "Tracto vestibuloespinal lateral",
+    "action_en": "Carries balance signals that keep antigravity muscles active.",
+    "action_es": "Lleva señales de equilibrio que activan los músculos antigravitatorios."
+  },
+  "Lentiform nucleus": {
+    "name_en": "Lentiform nucleus",
+    "name_es": "Núcleo lenticular",
+    "action_en": "Putamen and globus pallidus together; regulates movement.",
+    "action_es": "Putamen y globo pálido juntos; regula el movimiento."
+  },
+  "Lingual gyrus": {
+    "name_en": "Lingual gyrus",
+    "name_es": "Giro lingual",
+    "action_en": "Processes vision from the upper visual field, and colors.",
+    "action_es": "Procesa la visión del campo visual superior y los colores."
+  },
+  "Lingual nerve": {
+    "name_en": "Lingual nerve",
+    "name_es": "Nervio lingual",
+    "action_en": "Feels the front two-thirds of the tongue and floor of the mouth.",
+    "action_es": "Da sensibilidad a los dos tercios anteriores de la lengua y al piso de la boca."
+  },
+  "Lingula of cerebellum": {
+    "name_en": "Lingula of cerebellum",
+    "name_es": "Língula del cerebelo",
+    "action_en": "Small front part of the vermis; helps balance.",
+    "action_es": "Parte anterior pequeña del vermis; ayuda al equilibrio."
+  },
+  "Long thoracic nerve": {
+    "name_en": "Long thoracic nerve",
+    "name_es": "Nervio torácico largo",
+    "action_en": "Moves the serratus anterior, holding the shoulder blade against the ribs.",
+    "action_es": "Mueve el serrato anterior, que mantiene la escápula pegada a las costillas."
+  },
+  "Lunate sulcus": {
+    "name_en": "Lunate sulcus",
+    "name_es": "Surco semilunar (lunado)",
+    "action_en": "Marks the edge of the primary visual area on the occipital lobe.",
+    "action_es": "Marca el borde del área visual primaria en el lóbulo occipital."
+  },
+  "Mamillary body": {
+    "name_en": "Mammillary body",
+    "name_es": "Cuerpo mamilar",
+    "action_en": "Relays memory signals from the fornix to the thalamus.",
+    "action_es": "Releva señales de memoria del fórnix al tálamo."
+  },
+  "Maxillary nerve": {
+    "name_en": "Maxillary nerve (V2)",
+    "name_es": "Nervio maxilar (V2)",
+    "action_en": "Feels the mid face, upper teeth, upper lip and nose.",
+    "action_es": "Da sensibilidad a la parte media de la cara, dientes superiores, labio superior y nariz."
+  },
+  "Medial antebrachial cutaneous nerve": {
+    "name_en": "Medial antebrachial cutaneous nerve",
+    "name_es": "Nervio cutáneo antebraquial medial",
+    "action_en": "Feels the skin of the inner forearm.",
+    "action_es": "Da sensibilidad a la piel de la cara interna del antebrazo."
+  },
+  "Medial brachial cutaneous nerve": {
+    "name_en": "Medial brachial cutaneous nerve",
+    "name_es": "Nervio cutáneo braquial medial",
+    "action_en": "Feels the skin of the inner arm.",
+    "action_es": "Da sensibilidad a la piel de la cara interna del brazo."
+  },
+  "Medial crural cutaneous branches of saphenous nerve": {
+    "name_en": "Saphenous nerve, medial crural cutaneous branches",
+    "name_es": "Nervio safeno, ramos cutáneos crurales mediales",
+    "action_en": "Feel the skin of the inner leg.",
+    "action_es": "Dan sensibilidad a la piel de la cara interna de la pierna."
+  },
+  "Medial dorsal cutaneous nerve of foot": {
+    "name_en": "Medial dorsal cutaneous nerve of foot",
+    "name_es": "Nervio cutáneo dorsal medial del pie",
+    "action_en": "Feels the top inner side of the foot and big toe.",
+    "action_es": "Da sensibilidad al dorso interno del pie y al dedo gordo."
+  },
+  "Medial geniculate body": {
+    "name_en": "Medial geniculate body",
+    "name_es": "Cuerpo geniculado medial",
+    "action_en": "Relays hearing to the auditory cortex.",
+    "action_es": "Releva la audición a la corteza auditiva."
+  },
+  "Medial occipitotemporal gyrus (Parahippocampal*)": {
+    "name_en": "Parahippocampal gyrus (medial occipitotemporal gyrus)",
+    "name_es": "Giro parahipocampal (occipitotemporal medial)",
+    "action_en": "Helps memory and recognizing places and scenes.",
+    "action_es": "Ayuda a la memoria y a reconocer lugares y escenas."
+  },
+  "Medial pectoral nerve": {
+    "name_en": "Medial pectoral nerve",
+    "name_es": "Nervio pectoral medial",
+    "action_en": "Moves the pectoralis minor and part of the pectoralis major.",
+    "action_es": "Mueve el pectoral menor y parte del pectoral mayor."
+  },
+  "Medial plantar nerve": {
+    "name_en": "Medial plantar nerve",
+    "name_es": "Nervio plantar medial",
+    "action_en": "Moves some big-toe muscles; feels the inner sole.",
+    "action_es": "Mueve algunos músculos del dedo gordo; da sensibilidad a la planta interna."
+  },
+  "Medial reticulospinal tract": {
+    "name_en": "Medial reticulospinal tract",
+    "name_es": "Tracto reticuloespinal medial",
+    "action_en": "Carries signals that adjust posture and muscle tone.",
+    "action_es": "Lleva señales que ajustan la postura y el tono muscular."
+  },
+  "Medial sural cutaneous nerve": {
+    "name_en": "Medial sural cutaneous nerve",
+    "name_es": "Nervio cutáneo sural medial",
+    "action_en": "Feels the skin of the back of the calf; helps form the sural nerve.",
+    "action_es": "Da sensibilidad a la parte posterior de la pantorrilla; forma el nervio sural."
+  },
+  "Median nerve": {
+    "name_en": "Median nerve",
+    "name_es": "Nervio mediano",
+    "action_en": "Bends wrist and fingers, moves the thumb; feels thumb to half ring finger.",
+    "action_es": "Flexiona muñeca y dedos y mueve el pulgar; da sensibilidad del pulgar a la mitad del anular."
+  },
+  "Medulla oblongata": {
+    "name_en": "Medulla oblongata",
+    "name_es": "Médula oblonga (bulbo raquídeo)",
+    "action_en": "Controls breathing, heart rate and swallowing.",
+    "action_es": "Controla la respiración, el ritmo cardíaco y la deglución."
+  },
+  "Meningeal branch of maxillary nerve": {
+    "name_en": "Maxillary nerve, meningeal branch",
+    "name_es": "Nervio maxilar, ramo meníngeo",
+    "action_en": "Feels the dura mater of the middle cranial fossa.",
+    "action_es": "Da sensibilidad a la duramadre de la fosa craneal media."
+  },
+  "Mental nerve": {
+    "name_en": "Mental nerve",
+    "name_es": "Nervio mentoniano",
+    "action_en": "Feels the skin of the chin and lower lip.",
+    "action_es": "Da sensibilidad a la piel del mentón y el labio inferior."
+  },
+  "Midbrain": {
+    "name_en": "Midbrain",
+    "name_es": "Mesencéfalo",
+    "action_en": "Relays vision, hearing and movement signals; controls eye movements.",
+    "action_es": "Releva visión, audición y movimiento; controla los movimientos de los ojos."
+  },
+  "Middle frontal gyrus": {
+    "name_en": "Middle frontal gyrus",
+    "name_es": "Giro frontal medio",
+    "action_en": "Supports working memory, attention and planning.",
+    "action_es": "Sostiene la memoria de trabajo, la atención y la planificación."
+  },
+  "Middle temporal gyrus": {
+    "name_en": "Middle temporal gyrus",
+    "name_es": "Giro temporal medio",
+    "action_en": "Processes word meaning and seen motion.",
+    "action_es": "Procesa el significado de las palabras y el movimiento visto."
+  },
+  "Middle trunk of brachial plexus": {
+    "name_en": "Brachial plexus, middle trunk",
+    "name_es": "Plexo braquial, tronco medio",
+    "action_en": "C7 fibers that supply arm extensors and part of the forearm.",
+    "action_es": "Fibras de C7 para los extensores del brazo y parte del antebrazo."
+  },
+  "Motor root of trigeminal nerve": {
+    "name_en": "Trigeminal nerve, motor root",
+    "name_es": "Nervio trigémino, raíz motora",
+    "action_en": "Carries movement orders to the chewing muscles.",
+    "action_es": "Lleva las órdenes de movimiento a los músculos de la masticación."
+  },
+  "Muscular branches of axillary nerve": {
+    "name_en": "Axillary nerve, muscular branches",
+    "name_es": "Nervio axilar, ramos musculares",
+    "action_en": "Move the deltoid and teres minor.",
+    "action_es": "Mueven el deltoides y el redondo menor."
+  },
+  "Muscular branches of deep fibular nerve": {
+    "name_en": "Deep fibular nerve, muscular branches",
+    "name_es": "Nervio fibular profundo, ramos musculares",
+    "action_en": "Move the tibialis anterior and toe extensors to lift the foot.",
+    "action_es": "Mueven el tibial anterior y los extensores de los dedos para levantar el pie."
+  },
+  "Muscular branches of median nerve": {
+    "name_en": "Median nerve, muscular branches",
+    "name_es": "Nervio mediano, ramos musculares",
+    "action_en": "Move the forearm flexors and pronators.",
+    "action_es": "Mueven los flexores y pronadores del antebrazo."
+  },
+  "Muscular branches of radial nerve": {
+    "name_en": "Radial nerve, muscular branches",
+    "name_es": "Nervio radial, ramos musculares",
+    "action_en": "Move the triceps, brachioradialis and wrist extensors.",
+    "action_es": "Mueven el tríceps, el braquiorradial y los extensores de la muñeca."
+  },
+  "Muscular branches of ulnar nerve": {
+    "name_en": "Ulnar nerve, muscular branches",
+    "name_es": "Nervio cubital, ramos musculares",
+    "action_en": "Move the flexor carpi ulnaris and half of the deep finger flexor.",
+    "action_es": "Mueven el flexor cubital del carpo y la mitad del flexor profundo de los dedos."
+  },
+  "Musculocutaneous nerve": {
+    "name_en": "Musculocutaneous nerve",
+    "name_es": "Nervio musculocutáneo",
+    "action_en": "Bends the elbow (biceps, brachialis); feels the outer forearm.",
+    "action_es": "Flexiona el codo (bíceps, braquial); da sensibilidad a la cara externa del antebrazo."
+  },
+  "Nerve to mylohyoid muscle": {
+    "name_en": "Nerve to mylohyoid",
+    "name_es": "Nervio milohioideo",
+    "action_en": "Moves the mylohyoid and anterior digastric, raising the mouth floor.",
+    "action_es": "Mueve el milohioideo y el vientre anterior del digástrico; eleva el piso de la boca."
+  },
+  "Nerve to piriformis muscle": {
+    "name_en": "Nerve to piriformis",
+    "name_es": "Nervio del músculo piriforme",
+    "action_en": "Moves the piriformis, which turns the hip outward.",
+    "action_es": "Mueve el piriforme, que rota la cadera hacia afuera."
+  },
+  "Nerve to quadratus femoris muscle": {
+    "name_en": "Nerve to quadratus femoris",
+    "name_es": "Nervio del músculo cuadrado femoral",
+    "action_en": "Moves the quadratus femoris and inferior gemellus to turn the hip out.",
+    "action_es": "Mueve el cuadrado femoral y el gemelo inferior: rotación externa de cadera."
+  },
+  "Nodule of vermis": {
+    "name_en": "Nodule of vermis",
+    "name_es": "Nódulo del vermis",
+    "action_en": "Coordinates balance and eye movements with the inner ear.",
+    "action_es": "Coordina el equilibrio y los movimientos oculares con el oído interno."
+  },
+  "Nucleus of accessory nerve": {
+    "name_en": "Accessory nerve nucleus",
+    "name_es": "Núcleo del nervio accesorio",
+    "action_en": "Motor neurons for the sternocleidomastoid and trapezius.",
+    "action_es": "Motoneuronas del esternocleidomastoideo y el trapecio."
+  },
+  "Obturator nerve": {
+    "name_en": "Obturator nerve",
+    "name_es": "Nervio obturador",
+    "action_en": "Pulls the thigh inward (adductors); feels the inner thigh.",
+    "action_es": "Lleva el muslo hacia adentro (aductores); da sensibilidad a la cara interna del muslo."
+  },
+  "Occipital pole": {
+    "name_en": "Occipital pole",
+    "name_es": "Polo occipital",
+    "action_en": "Back tip of the brain; processes central vision.",
+    "action_es": "Extremo posterior del cerebro; procesa la visión central."
+  },
+  "Occipitotemporal sulcus (Lateral part*)": {
+    "name_en": "Occipitotemporal sulcus",
+    "name_es": "Surco occipitotemporal",
+    "action_en": "Separates the fusiform gyrus from the inferior temporal gyrus.",
+    "action_es": "Separa el giro fusiforme del giro temporal inferior."
+  },
+  "Oculomotor nerve (III)": {
+    "name_en": "Oculomotor nerve (III)",
+    "name_es": "Nervio oculomotor (III) (motor ocular común)",
+    "action_en": "Moves most eye muscles, lifts the eyelid and narrows the pupil.",
+    "action_es": "Mueve la mayoría de los músculos del ojo, eleva el párpado y contrae la pupila."
+  },
+  "Olfactory nerve (I)": {
+    "name_en": "Olfactory nerve (I)",
+    "name_es": "Nervio olfatorio (I)",
+    "action_en": "Carries the sense of smell.",
+    "action_es": "Lleva el sentido del olfato."
+  },
+  "Olfactory sulcus": {
+    "name_en": "Olfactory sulcus",
+    "name_es": "Surco olfatorio",
+    "action_en": "Separates the straight gyrus from the orbital gyri; holds the olfactory tract.",
+    "action_es": "Separa el giro recto de los giros orbitarios; aloja el tracto olfatorio."
+  },
+  "Olive": {
+    "name_en": "Olive",
+    "name_es": "Oliva bulbar",
+    "action_en": "Relays signals to the cerebellum for fine movement timing.",
+    "action_es": "Envía señales al cerebelo para el ajuste fino del movimiento."
+  },
+  "Opercular part of inferior frontal gyrus": {
+    "name_en": "Inferior frontal gyrus, opercular part",
+    "name_es": "Giro frontal inferior, porción opercular",
+    "action_en": "Part of Broca's area; produces speech.",
+    "action_es": "Parte del área de Broca; produce el habla."
+  },
+  "Ophthalmic nerve": {
+    "name_en": "Ophthalmic nerve (V1)",
+    "name_es": "Nervio oftálmico (V1)",
+    "action_en": "Feels the forehead, scalp front, upper eyelid, eye and nose.",
+    "action_es": "Da sensibilidad a la frente, cuero cabelludo anterior, párpado superior, ojo y nariz."
+  },
+  "Optic chiasm": {
+    "name_en": "Optic chiasm",
+    "name_es": "Quiasma óptico",
+    "action_en": "Where half of each optic nerve crosses to the other side.",
+    "action_es": "Donde la mitad de cada nervio óptico cruza al lado opuesto."
+  },
+  "Optic nerve (II)": {
+    "name_en": "Optic nerve (II)",
+    "name_es": "Nervio óptico (II)",
+    "action_en": "Carries vision from the eye to the brain.",
+    "action_es": "Lleva la visión del ojo al cerebro."
+  },
+  "Optic tract": {
+    "name_en": "Optic tract",
+    "name_es": "Tracto óptico (cintilla óptica)",
+    "action_en": "Carries vision from the chiasm to the lateral geniculate body.",
+    "action_es": "Lleva la visión del quiasma al cuerpo geniculado lateral."
+  },
+  "Orbital gyri": {
+    "name_en": "Orbital gyri",
+    "name_es": "Giros orbitarios",
+    "action_en": "Guide decisions, reward and social behavior.",
+    "action_es": "Guían decisiones, recompensa y conducta social."
+  },
+  "Orbital gyri (Frontomarginal gyrus and sulcus*)": {
+    "name_en": "Frontomarginal gyrus and sulcus",
+    "name_es": "Giro y surco frontomarginal",
+    "action_en": "Front edge of the frontal lobe; supports planning and decisions.",
+    "action_es": "Borde anterior del lóbulo frontal; apoya la planificación y las decisiones."
+  },
+  "Orbital part of  inferior frontal gyrus": {
+    "name_en": "Inferior frontal gyrus, orbital part",
+    "name_es": "Giro frontal inferior, porción orbitaria",
+    "action_en": "Helps with word meaning and control of behavior.",
+    "action_es": "Ayuda con el significado de las palabras y el control de la conducta."
+  },
+  "Orbital sulci (H-shaped orbital sulci*)": {
+    "name_en": "Orbital sulci (H-shaped)",
+    "name_es": "Surcos orbitarios (en H)",
+    "action_en": "Separate the orbital gyri on the underside of the frontal lobe.",
+    "action_es": "Separan los giros orbitarios en la cara inferior del lóbulo frontal."
+  },
+  "Orbital sulci (Lateral Orbital sulcus*)": {
+    "name_en": "Lateral orbital sulcus",
+    "name_es": "Surco orbitario lateral",
+    "action_en": "Separates the lateral orbital gyrus from the other orbital gyri.",
+    "action_es": "Separa el giro orbitario lateral de los demás giros orbitarios."
+  },
+  "Palmar branch of median nerve": {
+    "name_en": "Median nerve, palmar branch",
+    "name_es": "Nervio mediano, ramo palmar",
+    "action_en": "Feels the skin of the central palm.",
+    "action_es": "Da sensibilidad a la piel del centro de la palma."
+  },
+  "Palmar branch of ulnar nerve": {
+    "name_en": "Ulnar nerve, palmar branch",
+    "name_es": "Nervio cubital, ramo palmar",
+    "action_en": "Feels the skin of the palm on the little-finger side.",
+    "action_es": "Da sensibilidad a la palma del lado del meñique."
+  },
+  "Paracentral gyrus and sulcus*": {
+    "name_en": "Paracentral lobule and sulcus",
+    "name_es": "Lobulillo y surco paracentral",
+    "action_en": "Moves and feels the leg and foot; helps bladder control.",
+    "action_es": "Mueve y da sensibilidad a la pierna y el pie; ayuda al control de la vejiga."
+  },
+  "Paracentral sulcus": {
+    "name_en": "Paracentral sulcus",
+    "name_es": "Surco paracentral",
+    "action_en": "Separates the paracentral lobule from the superior frontal gyrus.",
+    "action_es": "Separa el lobulillo paracentral del giro frontal superior."
+  },
+  "Parieto-occipital sulcus": {
+    "name_en": "Parieto-occipital sulcus",
+    "name_es": "Surco parietooccipital",
+    "action_en": "Separates the parietal from the occipital lobe.",
+    "action_es": "Separa el lóbulo parietal del occipital."
+  },
+  "Peduncle of flocculus": {
+    "name_en": "Peduncle of flocculus",
+    "name_es": "Pedúnculo del flóculo",
+    "action_en": "Connects the flocculus to the nodule of the vermis.",
+    "action_es": "Une el flóculo con el nódulo del vermis."
+  },
+  "Pons": {
+    "name_en": "Pons",
+    "name_es": "Puente (protuberancia)",
+    "action_en": "Relays signals between cortex and cerebellum; helps breathing and sleep.",
+    "action_es": "Releva señales entre la corteza y el cerebelo; ayuda a la respiración y el sueño."
+  },
+  "Postcentral gyrus": {
+    "name_en": "Postcentral gyrus",
+    "name_es": "Giro poscentral",
+    "action_en": "Primary touch area: feels touch, pain and body position.",
+    "action_es": "Área sensitiva primaria: siente tacto, dolor y posición del cuerpo."
+  },
+  "Postcentral sulcus": {
+    "name_en": "Postcentral sulcus",
+    "name_es": "Surco poscentral",
+    "action_en": "Separates the postcentral gyrus from the parietal lobules.",
+    "action_es": "Separa el giro poscentral de los lobulillos parietales."
+  },
+  "Posterior antebrachial cutaneous nerve": {
+    "name_en": "Posterior antebrachial cutaneous nerve",
+    "name_es": "Nervio cutáneo antebraquial posterior",
+    "action_en": "Feels the skin of the back of the forearm.",
+    "action_es": "Da sensibilidad a la piel de la cara posterior del antebrazo."
+  },
+  "Posterior branch of medial antebrachial cutaneous nerve": {
+    "name_en": "Medial antebrachial cutaneous nerve, posterior branch",
+    "name_es": "Nervio cutáneo antebraquial medial, rama posterior",
+    "action_en": "Feels the skin of the back inner forearm.",
+    "action_es": "Da sensibilidad a la piel posterior e interna del antebrazo."
+  },
+  "Posterior branch of obturator nerve": {
+    "name_en": "Obturator nerve, posterior branch",
+    "name_es": "Nervio obturador, rama posterior",
+    "action_en": "Moves the obturator externus and adductor magnus; feels the knee joint.",
+    "action_es": "Mueve el obturador externo y el aductor mayor; da sensibilidad a la rodilla."
+  },
+  "Posterior cochlear nucleus": {
+    "name_en": "Dorsal cochlear nucleus",
+    "name_es": "Núcleo coclear posterior",
+    "action_en": "First brainstem relay for hearing.",
+    "action_es": "Primer relevo de la audición en el tronco encefálico."
+  },
+  "Posterior commissure": {
+    "name_en": "Posterior commissure",
+    "name_es": "Comisura posterior",
+    "action_en": "Connects both sides of the midbrain for the pupil light reflex.",
+    "action_es": "Conecta ambos lados del mesencéfalo para el reflejo pupilar."
+  },
+  "Posterior cord of brachial plexus": {
+    "name_en": "Brachial plexus, posterior cord",
+    "name_es": "Plexo braquial, fascículo posterior",
+    "action_en": "Gives the radial and axillary nerves for the back of the arm and shoulder.",
+    "action_es": "Da los nervios radial y axilar para la parte posterior del brazo y el hombro."
+  },
+  "Posterior division of inferior trunk of brachial plexus": {
+    "name_en": "Brachial plexus, inferior trunk, posterior division",
+    "name_es": "Plexo braquial, tronco inferior, división posterior",
+    "action_en": "Carries C8 fibers to the posterior cord for the arm extensors.",
+    "action_es": "Lleva fibras de C8 al fascículo posterior, para los extensores."
+  },
+  "Posterior division of mandibular nerve": {
+    "name_en": "Mandibular nerve, posterior division",
+    "name_es": "Nervio mandibular, división posterior",
+    "action_en": "Feels the lower teeth, tongue, chin and temple; moves the mylohyoid.",
+    "action_es": "Da sensibilidad a dientes inferiores, lengua, mentón y sien; mueve el milohioideo."
+  },
+  "Posterior division of middle trunk of brachial plexus": {
+    "name_en": "Brachial plexus, middle trunk, posterior division",
+    "name_es": "Plexo braquial, tronco medio, división posterior",
+    "action_en": "Carries C7 fibers to the posterior cord for the arm extensors.",
+    "action_es": "Lleva fibras de C7 al fascículo posterior, para los extensores."
+  },
+  "Posterior division of superior trunk of brachial plexus": {
+    "name_en": "Brachial plexus, superior trunk, posterior division",
+    "name_es": "Plexo braquial, tronco superior, división posterior",
+    "action_en": "Carries C5–C6 fibers to the posterior cord for shoulder and arm extensors.",
+    "action_es": "Lleva fibras de C5–C6 al fascículo posterior, para hombro y extensores."
+  },
+  "Posterior fasciculus proprius": {
+    "name_en": "Posterior fasciculus proprius",
+    "name_es": "Fascículo propio posterior",
+    "action_en": "Short fibers linking spinal cord segments for reflexes.",
+    "action_es": "Fibras cortas que unen segmentos medulares para los reflejos."
+  },
+  "Posterior femoral cutaneous nerve": {
+    "name_en": "Posterior femoral cutaneous nerve",
+    "name_es": "Nervio cutáneo femoral posterior",
+    "action_en": "Feels the skin of the back of the thigh and buttock fold.",
+    "action_es": "Da sensibilidad a la piel de la parte posterior del muslo y el pliegue glúteo."
+  },
+  "Posterior horn of spinal cord": {
+    "name_en": "Posterior horn of spinal cord",
+    "name_es": "Asta posterior de la médula espinal",
+    "action_en": "Receives and processes sensation coming into the spinal cord.",
+    "action_es": "Recibe y procesa la sensibilidad que entra a la médula."
+  },
+  "Posterior interosseous nerve of forearm": {
+    "name_en": "Posterior interosseous nerve",
+    "name_es": "Nervio interóseo posterior",
+    "action_en": "Moves the muscles that straighten the fingers and thumb.",
+    "action_es": "Mueve los músculos que extienden los dedos y el pulgar."
+  },
+  "Posterior quadrangular lobule": {
+    "name_en": "Posterior quadrangular lobule",
+    "name_es": "Lobulillo cuadrangular posterior",
+    "action_en": "Part of the cerebellar hemisphere; helps coordinate limb movement.",
+    "action_es": "Parte del hemisferio cerebeloso; ayuda a coordinar las extremidades."
+  },
+  "Posterior root of posterior femoral cutaneous nerve": {
+    "name_en": "Posterior femoral cutaneous nerve, posterior root",
+    "name_es": "Nervio cutáneo femoral posterior, raíz posterior",
+    "action_en": "Sacral fibers forming the nerve that feels the back of the thigh.",
+    "action_es": "Fibras sacras que forman el nervio que da sensibilidad a la parte posterior del muslo."
+  },
+  "Posterior root of spinal nerve": {
+    "name_en": "Posterior root of spinal nerve",
+    "name_es": "Raíz posterior del nervio espinal",
+    "action_en": "Carries sensation from the body into the spinal cord.",
+    "action_es": "Lleva la sensibilidad del cuerpo hacia la médula espinal."
+  },
+  "Posterior spinocerebellar tract": {
+    "name_en": "Posterior spinocerebellar tract",
+    "name_es": "Tracto espinocerebeloso posterior",
+    "action_en": "Carries leg and trunk position signals to the cerebellum.",
+    "action_es": "Lleva al cerebelo la posición de la pierna y el tronco."
+  },
+  "Posterior transverse collateral sulcus": {
+    "name_en": "Posterior transverse collateral sulcus",
+    "name_es": "Surco colateral transverso posterior",
+    "action_en": "Small groove on the underside of the occipital lobe between visual gyri.",
+    "action_es": "Surco pequeño en la cara inferior del lóbulo occipital entre giros visuales."
+  },
+  "Posterolateral tract": {
+    "name_en": "Posterolateral tract (Lissauer)",
+    "name_es": "Tracto posterolateral (de Lissauer)",
+    "action_en": "Carries incoming pain and temperature fibers a few segments up or down.",
+    "action_es": "Lleva fibras de dolor y temperatura unos segmentos arriba o abajo."
+  },
+  "Precentral gyrus": {
+    "name_en": "Precentral gyrus",
+    "name_es": "Giro precentral",
+    "action_en": "Primary motor area: starts voluntary movements.",
+    "action_es": "Área motora primaria: inicia los movimientos voluntarios."
+  },
+  "Precentral sulcus (Superior part)*": {
+    "name_en": "Precentral sulcus, superior part",
+    "name_es": "Surco precentral, parte superior",
+    "action_en": "Separates the precentral gyrus from the superior and middle frontal gyri.",
+    "action_es": "Separa el giro precentral de los giros frontales superior y medio."
+  },
+  "Precentral sulcus (inferior part)*": {
+    "name_en": "Precentral sulcus, inferior part",
+    "name_es": "Surco precentral, parte inferior",
+    "action_en": "Separates the precentral gyrus from the inferior frontal gyrus.",
+    "action_es": "Separa el giro precentral del giro frontal inferior."
+  },
+  "Precuneus": {
+    "name_en": "Precuneus",
+    "name_es": "Precúneo",
+    "action_en": "Supports body awareness, spatial imagery and memory.",
+    "action_es": "Apoya la conciencia del cuerpo, la imagen espacial y la memoria."
+  },
+  "Proper palmar digital branches of median nerve": {
+    "name_en": "Median nerve, proper palmar digital branches",
+    "name_es": "Nervio mediano, nervios digitales palmares propios",
+    "action_en": "Feel the sides and tips of thumb, index, middle and half ring finger.",
+    "action_es": "Dan sensibilidad a los lados y puntas del pulgar, índice, medio y mitad del anular."
+  },
+  "Proper palmar digital branches of ulnar nerve": {
+    "name_en": "Ulnar nerve, proper palmar digital branches",
+    "name_es": "Nervio cubital, nervios digitales palmares propios",
+    "action_en": "Feel the little finger and half the ring finger.",
+    "action_es": "Dan sensibilidad al meñique y la mitad del anular."
+  },
+  "Proper plantar digital branches of lateral plantar nerve": {
+    "name_en": "Lateral plantar nerve, proper plantar digital branches",
+    "name_es": "Nervio plantar lateral, nervios digitales plantares propios",
+    "action_en": "Feel the underside of the little toe and half the fourth toe.",
+    "action_es": "Dan sensibilidad a la cara plantar del quinto dedo y mitad del cuarto."
+  },
+  "Proper plantar digital branches of medial plantar nerve": {
+    "name_en": "Medial plantar nerve, proper plantar digital branches",
+    "name_es": "Nervio plantar medial, nervios digitales plantares propios",
+    "action_en": "Feel the underside of the big toe to half the fourth toe.",
+    "action_es": "Dan sensibilidad a la cara plantar del primer dedo a la mitad del cuarto."
+  },
+  "Pudendal nerve": {
+    "name_en": "Pudendal nerve",
+    "name_es": "Nervio pudendo",
+    "action_en": "Controls the pelvic floor and sphincters; feels the perineum and genitals.",
+    "action_es": "Controla el piso pélvico y los esfínteres; da sensibilidad al periné y genitales."
+  },
+  "Putamen": {
+    "name_en": "Putamen",
+    "name_es": "Putamen",
+    "action_en": "Part of the basal ganglia; regulates movement and motor learning.",
+    "action_es": "Parte de los ganglios basales; regula el movimiento y el aprendizaje motor."
+  },
+  "Pyramid of medulla oblongata": {
+    "name_en": "Pyramid of medulla",
+    "name_es": "Pirámide bulbar",
+    "action_en": "Carries the motor pathway before it crosses to the other side.",
+    "action_es": "Lleva la vía motora antes de cruzar al lado opuesto."
+  },
+  "Pyramis of vermis": {
+    "name_en": "Pyramis of vermis",
+    "name_es": "Pirámide del vermis",
+    "action_en": "Part of the cerebellar vermis; helps posture and balance.",
+    "action_es": "Parte del vermis del cerebelo; ayuda a la postura y el equilibrio."
+  },
+  "Radial nerve": {
+    "name_en": "Radial nerve",
+    "name_es": "Nervio radial",
+    "action_en": "Straightens elbow, wrist and fingers; feels the back of arm and hand.",
+    "action_es": "Extiende codo, muñeca y dedos; da sensibilidad al dorso del brazo y la mano."
+  },
+  "Red nucleus": {
+    "name_en": "Red nucleus",
+    "name_es": "Núcleo rojo",
+    "action_en": "Helps coordinate arm movements with the cerebellum.",
+    "action_es": "Ayuda a coordinar los movimientos del brazo con el cerebelo."
+  },
+  "Roots of brachial plexus": {
+    "name_en": "Brachial plexus, roots",
+    "name_es": "Plexo braquial, raíces",
+    "action_en": "C5 to T1 nerve roots that form the plexus for the whole arm.",
+    "action_es": "Raíces de C5 a T1 que forman el plexo de todo el miembro superior."
+  },
+  "Rubrospinal tract": {
+    "name_en": "Rubrospinal tract",
+    "name_es": "Tracto rubroespinal",
+    "action_en": "Carries signals that help control arm flexor muscles.",
+    "action_es": "Lleva señales que ayudan a controlar los flexores del brazo."
+  },
+  "Saphenous nerve": {
+    "name_en": "Saphenous nerve",
+    "name_es": "Nervio safeno",
+    "action_en": "Feels the skin of the inner knee, leg and foot.",
+    "action_es": "Da sensibilidad a la piel interna de la rodilla, la pierna y el pie."
+  },
+  "Sciatic nerve": {
+    "name_en": "Sciatic nerve",
+    "name_es": "Nervio ciático",
+    "action_en": "Moves the back of the thigh and the whole leg below the knee; feels the foot.",
+    "action_es": "Mueve la parte de atrás del muslo y toda la pierna bajo la rodilla; da sensibilidad al pie."
+  },
+  "Sensory root of trigeminal nerve": {
+    "name_en": "Trigeminal nerve, sensory root",
+    "name_es": "Nervio trigémino, raíz sensitiva",
+    "action_en": "Carries sensation from the face into the brainstem.",
+    "action_es": "Lleva la sensibilidad de la cara al tronco encefálico."
+  },
+  "Septal nuclei": {
+    "name_en": "Septal nuclei",
+    "name_es": "Núcleos septales",
+    "action_en": "Link emotion, reward and memory circuits.",
+    "action_es": "Integran circuitos de emoción, recompensa y memoria."
+  },
+  "Septum pellucidum": {
+    "name_en": "Septum pellucidum",
+    "name_es": "Septum pellucidum (septo pelúcido)",
+    "action_en": "Thin wall between the two lateral ventricles.",
+    "action_es": "Lámina delgada entre los dos ventrículos laterales."
+  },
+  "Spinal dura": {
+    "name_en": "Spinal dura mater",
+    "name_es": "Duramadre espinal",
+    "action_en": "Tough outer sheath protecting the spinal cord.",
+    "action_es": "Cubierta externa resistente que protege la médula espinal."
+  },
+  "Spinal ganglion": {
+    "name_en": "Spinal (dorsal root) ganglion",
+    "name_es": "Ganglio espinal (de la raíz posterior)",
+    "action_en": "Holds the sensory neurons of each spinal nerve.",
+    "action_es": "Contiene las neuronas sensitivas de cada nervio espinal."
+  },
+  "Spinal reticular process": {
+    "name_en": "Reticular formation of spinal cord",
+    "name_es": "Proceso reticular de la médula espinal",
+    "action_en": "Mixed gray and white matter that relays sensation and autonomic signals.",
+    "action_es": "Mezcla de sustancia gris y blanca que releva sensibilidad y señales autónomas."
+  },
+  "Straight gyrus (Gyrus rectus)": {
+    "name_en": "Straight gyrus",
+    "name_es": "Giro recto",
+    "action_en": "Underside of the frontal lobe; supports decisions and behavior.",
+    "action_es": "Cara inferior del lóbulo frontal; apoya decisiones y conducta."
+  },
+  "Stria medullaris thalami": {
+    "name_en": "Stria medullaris of thalamus",
+    "name_es": "Estría medular del tálamo",
+    "action_en": "Carries signals from limbic areas to the habenula.",
+    "action_es": "Lleva señales de áreas límbicas a la habénula."
+  },
+  "Stria terminalis": {
+    "name_en": "Stria terminalis",
+    "name_es": "Estría terminal",
+    "action_en": "Carries signals from the amygdala to the hypothalamus.",
+    "action_es": "Lleva señales de la amígdala al hipotálamo."
+  },
+  "Subclavian nerve": {
+    "name_en": "Nerve to subclavius",
+    "name_es": "Nervio subclavio",
+    "action_en": "Moves the subclavius, which steadies the collarbone.",
+    "action_es": "Mueve el subclavio, que estabiliza la clavícula."
+  },
+  "Subparietal sulcus": {
+    "name_en": "Subparietal sulcus",
+    "name_es": "Surco subparietal",
+    "action_en": "Separates the precuneus from the cingulate gyrus.",
+    "action_es": "Separa el precúneo del giro cingulado."
+  },
+  "Sulcus interm_prim-Jensen": {
+    "name_en": "Intermediate sulcus of Jensen",
+    "name_es": "Surco intermedio de Jensen",
+    "action_en": "Separates the supramarginal from the angular gyrus.",
+    "action_es": "Separa el giro supramarginal del giro angular."
+  },
+  "Superficial branch of radial nerve": {
+    "name_en": "Radial nerve, superficial branch",
+    "name_es": "Nervio radial, rama superficial",
+    "action_en": "Feels the back of the hand on the thumb side.",
+    "action_es": "Da sensibilidad al dorso de la mano del lado del pulgar."
+  },
+  "Superficial branch of ulnar nerve": {
+    "name_en": "Ulnar nerve, superficial branch",
+    "name_es": "Nervio cubital, rama superficial",
+    "action_en": "Moves the palmaris brevis; feels the little finger and half the ring finger.",
+    "action_es": "Mueve el palmar corto; da sensibilidad al meñique y la mitad del anular."
+  },
+  "Superficial fibular nerve": {
+    "name_en": "Superficial fibular nerve",
+    "name_es": "Nervio fibular superficial (peroneo superficial)",
+    "action_en": "Turns the foot out (fibular muscles); feels the lower leg and top of foot.",
+    "action_es": "Gira el pie hacia afuera (peroneos); da sensibilidad a la pierna baja y el dorso del pie."
+  },
+  "Superior cerebellar peduncle": {
+    "name_en": "Superior cerebellar peduncle",
+    "name_es": "Pedúnculo cerebeloso superior",
+    "action_en": "Carries the cerebellum's output to the midbrain and thalamus.",
+    "action_es": "Lleva la salida del cerebelo al mesencéfalo y el tálamo."
+  },
+  "Superior colliculus": {
+    "name_en": "Superior colliculus",
+    "name_es": "Colículo superior",
+    "action_en": "Turns the eyes and head toward what we see.",
+    "action_es": "Orienta los ojos y la cabeza hacia lo que vemos."
+  },
+  "Superior frontal gyrus": {
+    "name_en": "Superior frontal gyrus",
+    "name_es": "Giro frontal superior",
+    "action_en": "Helps plan movement, self-control and working memory.",
+    "action_es": "Ayuda a planear el movimiento, el autocontrol y la memoria de trabajo."
+  },
+  "Superior frontal sulcus": {
+    "name_en": "Superior frontal sulcus",
+    "name_es": "Surco frontal superior",
+    "action_en": "Separates the superior from the middle frontal gyrus.",
+    "action_es": "Separa el giro frontal superior del giro frontal medio."
+  },
+  "Superior gluteal nerve": {
+    "name_en": "Superior gluteal nerve",
+    "name_es": "Nervio glúteo superior",
+    "action_en": "Moves gluteus medius, minimus and tensor fasciae latae; keeps the pelvis level.",
+    "action_es": "Mueve glúteo medio, menor y tensor de la fascia lata; mantiene la pelvis nivelada."
+  },
+  "Superior lateral brachial cutaneous nerve": {
+    "name_en": "Superior lateral brachial cutaneous nerve",
+    "name_es": "Nervio cutáneo braquial lateral superior",
+    "action_en": "Feels the skin over the lower deltoid.",
+    "action_es": "Da sensibilidad a la piel sobre la parte baja del deltoides."
+  },
+  "Superior occipital gyri": {
+    "name_en": "Superior occipital gyrus",
+    "name_es": "Giro occipital superior",
+    "action_en": "Processes vision and spatial position.",
+    "action_es": "Procesa la visión y la posición en el espacio."
+  },
+  "Superior parietal lobule": {
+    "name_en": "Superior parietal lobule",
+    "name_es": "Lobulillo parietal superior",
+    "action_en": "Combines vision and touch to guide reaching and body awareness.",
+    "action_es": "Combina vista y tacto para guiar el alcance y la conciencia corporal."
+  },
+  "Superior semilunar lobule": {
+    "name_en": "Superior semilunar lobule",
+    "name_es": "Lobulillo semilunar superior",
+    "action_en": "Part of the cerebellar hemisphere; helps coordinate movement.",
+    "action_es": "Parte del hemisferio cerebeloso; ayuda a coordinar el movimiento."
+  },
+  "Superior subscapular nerve": {
+    "name_en": "Superior subscapular nerve",
+    "name_es": "Nervio subescapular superior",
+    "action_en": "Moves the upper subscapularis to turn the arm in.",
+    "action_es": "Mueve el subescapular superior: rotación interna del brazo."
+  },
+  "Superior temporal gyrus (Lateral part)": {
+    "name_en": "Superior temporal gyrus, lateral part",
+    "name_es": "Giro temporal superior, parte lateral",
+    "action_en": "Processes sounds and understands speech.",
+    "action_es": "Procesa los sonidos y comprende el lenguaje hablado."
+  },
+  "Superior temporal sulcus": {
+    "name_en": "Superior temporal sulcus",
+    "name_es": "Surco temporal superior",
+    "action_en": "Separates the superior from the middle temporal gyrus.",
+    "action_es": "Separa el giro temporal superior del giro temporal medio."
+  },
+  "Superior trunk of brachial plexus": {
+    "name_en": "Brachial plexus, superior trunk",
+    "name_es": "Plexo braquial, tronco superior",
+    "action_en": "C5–C6 fibers that supply the shoulder and elbow flexors.",
+    "action_es": "Fibras de C5–C6 para el hombro y los flexores del codo."
+  },
+  "Supramarginal gyrus": {
+    "name_en": "Supramarginal gyrus",
+    "name_es": "Giro supramarginal",
+    "action_en": "Links touch, body position and language; helps plan gestures.",
+    "action_es": "Integra tacto, posición del cuerpo y lenguaje; ayuda a planear gestos."
+  },
+  "Suprascapular nerve": {
+    "name_en": "Suprascapular nerve",
+    "name_es": "Nervio supraescapular",
+    "action_en": "Moves the supraspinatus and infraspinatus; feels the shoulder joint.",
+    "action_es": "Mueve el supraespinoso y el infraespinoso; da sensibilidad a la articulación del hombro."
+  },
+  "Sural communicating branch of common fibular nerve": {
+    "name_en": "Common fibular nerve, sural communicating branch",
+    "name_es": "Nervio fibular común, ramo comunicante sural",
+    "action_en": "Joins the sural nerve; feels the outer back of the calf.",
+    "action_es": "Se une al nervio sural; da sensibilidad a la parte posterior externa de la pantorrilla."
+  },
+  "Sural nerve": {
+    "name_en": "Sural nerve",
+    "name_es": "Nervio sural (safeno externo)",
+    "action_en": "Feels the outer ankle and outer side of the foot.",
+    "action_es": "Da sensibilidad al tobillo externo y al borde externo del pie."
+  },
+  "Sympathetic nerves": {
+    "name_en": "Sympathetic nerves",
+    "name_es": "Nervios simpáticos",
+    "action_en": "Carry automatic signals to vessels, glands and organs: fight-or-flight.",
+    "action_es": "Llevan señales automáticas a vasos, glándulas y órganos: respuesta de alerta."
+  },
+  "Sympathetic trunk": {
+    "name_en": "Sympathetic trunk",
+    "name_es": "Tronco simpático",
+    "action_en": "Chain beside the spine that relays automatic signals to the whole body.",
+    "action_es": "Cadena junto a la columna que distribuye señales automáticas a todo el cuerpo."
+  },
+  "Temporal plane": {
+    "name_en": "Planum temporale",
+    "name_es": "Plano temporal",
+    "action_en": "Auditory area that helps understand speech.",
+    "action_es": "Área auditiva que ayuda a comprender el lenguaje."
+  },
+  "Temporal pole": {
+    "name_en": "Temporal pole",
+    "name_es": "Polo temporal",
+    "action_en": "Links emotion, memory and recognizing people.",
+    "action_es": "Integra emoción, memoria y reconocimiento de personas."
+  },
+  "Tentorium cerebelli": {
+    "name_en": "Tentorium cerebelli",
+    "name_es": "Tienda del cerebelo",
+    "action_en": "Fold of dura mater separating the cerebrum from the cerebellum.",
+    "action_es": "Pliegue de duramadre que separa el cerebro del cerebelo."
+  },
+  "Thalamus": {
+    "name_en": "Thalamus",
+    "name_es": "Tálamo",
+    "action_en": "Relays sensation and movement signals to the cortex.",
+    "action_es": "Releva señales sensitivas y motoras a la corteza."
+  },
+  "Third ventricle": {
+    "name_en": "Third ventricle",
+    "name_es": "Tercer ventrículo",
+    "action_en": "Fluid space between the two thalami.",
+    "action_es": "Espacio con líquido entre los dos tálamos."
+  },
+  "Thoracodorsal nerve": {
+    "name_en": "Thoracodorsal nerve",
+    "name_es": "Nervio toracodorsal",
+    "action_en": "Moves the latissimus dorsi to pull the arm down and back.",
+    "action_es": "Mueve el dorsal ancho: lleva el brazo hacia abajo y atrás."
+  },
+  "Tibial nerve": {
+    "name_en": "Tibial nerve",
+    "name_es": "Nervio tibial",
+    "action_en": "Points the foot and curls the toes; feels the sole.",
+    "action_es": "Flexiona el pie hacia abajo y los dedos; da sensibilidad a la planta."
+  },
+  "Tonsil of cerebellum": {
+    "name_en": "Cerebellar tonsil",
+    "name_es": "Amígdala cerebelosa (tonsila)",
+    "action_en": "Part of the lower cerebellum; helps coordinate movement.",
+    "action_es": "Parte inferior del cerebelo; ayuda a coordinar el movimiento."
+  },
+  "Transverse frontopolar gyrus and sulcus*": {
+    "name_en": "Transverse frontopolar gyri and sulci",
+    "name_es": "Giros y surcos frontopolares transversos",
+    "action_en": "Front tip of the brain; supports complex planning.",
+    "action_es": "Extremo anterior del cerebro; apoya la planificación compleja."
+  },
+  "Transverse occipital sulcus": {
+    "name_en": "Transverse occipital sulcus",
+    "name_es": "Surco occipital transverso",
+    "action_en": "Separates the parietal lobules from the occipital gyri.",
+    "action_es": "Separa los lobulillos parietales de los giros occipitales."
+  },
+  "Transverse temporal gyri": {
+    "name_en": "Transverse temporal gyri (Heschl)",
+    "name_es": "Giros temporales transversos (de Heschl)",
+    "action_en": "Primary hearing area: first cortex to process sound.",
+    "action_es": "Área auditiva primaria: primera corteza que procesa el sonido."
+  },
+  "Triangular part of inferior frontal gyrus": {
+    "name_en": "Inferior frontal gyrus, triangular part",
+    "name_es": "Giro frontal inferior, porción triangular",
+    "action_en": "Part of Broca's area; helps produce and process language.",
+    "action_es": "Parte del área de Broca; ayuda a producir y procesar el lenguaje."
+  },
+  "Trigeminal nerve (V)": {
+    "name_en": "Trigeminal nerve (V)",
+    "name_es": "Nervio trigémino (V)",
+    "action_en": "Feels the face, teeth and mouth; moves the chewing muscles.",
+    "action_es": "Da sensibilidad a la cara, dientes y boca; mueve los músculos de la masticación."
+  },
+  "Trochlear nerve (IV)": {
+    "name_en": "Trochlear nerve (IV)",
+    "name_es": "Nervio troclear (IV) (patético)",
+    "action_en": "Moves the superior oblique, turning the eye down and in.",
+    "action_es": "Mueve el oblicuo superior: lleva el ojo hacia abajo y adentro."
+  },
+  "Tuber of vermis": {
+    "name_en": "Tuber of vermis",
+    "name_es": "Túber del vermis",
+    "action_en": "Part of the cerebellar vermis; helps coordinate eye movements.",
+    "action_es": "Parte del vermis del cerebelo; ayuda a coordinar los movimientos oculares."
+  },
+  "Ulnar nerve": {
+    "name_en": "Ulnar nerve",
+    "name_es": "Nervio cubital (ulnar)",
+    "action_en": "Moves most small hand muscles; feels the little finger and half the ring finger.",
+    "action_es": "Mueve casi todos los músculos pequeños de la mano; da sensibilidad al meñique y mitad del anular."
+  },
+  "Uvula of vermis": {
+    "name_en": "Uvula of vermis",
+    "name_es": "Úvula del vermis",
+    "action_en": "Part of the cerebellar vermis; helps balance and posture.",
+    "action_es": "Parte del vermis del cerebelo; ayuda al equilibrio y la postura."
+  },
+  "Vagus nerve (X)": {
+    "name_en": "Vagus nerve (X)",
+    "name_es": "Nervio vago (X)",
+    "action_en": "Controls the throat and voice; slows the heart and drives digestion.",
+    "action_es": "Controla la faringe y la voz; frena el corazón y activa la digestión."
+  },
+  "Vestibular nerve": {
+    "name_en": "Vestibular nerve",
+    "name_es": "Nervio vestibular",
+    "action_en": "Carries balance and head-motion signals from the inner ear.",
+    "action_es": "Lleva las señales de equilibrio y movimiento de la cabeza desde el oído interno."
+  },
+  "Vestibular nuclei": {
+    "name_en": "Vestibular nuclei",
+    "name_es": "Núcleos vestibulares",
+    "action_en": "Process balance signals and adjust posture and eye position.",
+    "action_es": "Procesan el equilibrio y ajustan la postura y la posición de los ojos."
+  },
+  "Vestibule": {
+    "name_en": "Vestibule of inner ear",
+    "name_es": "Vestíbulo del oído interno",
+    "action_en": "Senses head tilt and straight-line movement for balance.",
+    "action_es": "Detecta la inclinación de la cabeza y el movimiento lineal para el equilibrio."
+  },
+  "Vestibulocochlear nerve (VIII)": {
+    "name_en": "Vestibulocochlear nerve (VIII)",
+    "name_es": "Nervio vestibulococlear (VIII) (auditivo)",
+    "action_en": "Carries hearing and balance from the inner ear.",
+    "action_es": "Lleva la audición y el equilibrio desde el oído interno."
+  },
+  "White matter of spinal cord": {
+    "name_en": "White matter of spinal cord",
+    "name_es": "Sustancia blanca de la médula espinal",
+    "action_en": "Carries signals up and down between the brain and body.",
+    "action_es": "Lleva señales de subida y bajada entre el encéfalo y el cuerpo."
+  },
+  "White matter of telencephalon": {
+    "name_en": "Cerebral white matter",
+    "name_es": "Sustancia blanca del telencéfalo",
+    "action_en": "Connects cortical areas with each other and deeper centers.",
+    "action_es": "Conecta las áreas de la corteza entre sí y con centros profundos."
+  },
+  "Wing of central lobule": {
+    "name_en": "Wing of central lobule",
+    "name_es": "Ala del lóbulo central",
+    "action_en": "Side part of the central lobule; helps coordinate movement.",
+    "action_es": "Parte lateral del lóbulo central; ayuda a coordinar el movimiento."
+  }
+}

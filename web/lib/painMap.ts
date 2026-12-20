@@ -8,7 +8,7 @@
 // (`pain_maps`, migration 0038), so two dates can be compared.
 //
 
-import { pieceInfo } from "./anatomy";
+import { pieceInfo, resolveNode } from "./anatomy";
 
 export const PAIN_QUALITIES = {
   stabbing: "Punzante",
@@ -55,7 +55,8 @@ export function cleanMarks(value: unknown): PainMark[] | null {
 
 /** The same place in an earlier map: its worst pain there, null = it wasn't marked. */
 export function earlierIntensity(map: PainMap | undefined, node: string): number | null {
-  const same = map?.marks.filter((m) => m.node === node) ?? [];
+  const piece = resolveNode(node);
+  const same = map?.marks.filter((m) => resolveNode(m.node) === piece) ?? [];
   return same.length ? Math.max(...same.map((m) => m.intensity)) : null;
 }
 

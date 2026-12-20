@@ -44,22 +44,25 @@ enum BodyViewAngle: CaseIterable, Identifiable {
     }
 }
 
-/// Layers of muscles taken off from the outside in, to reach the deep ones. Same as the web's `PEELS`.
+/// Layers of muscles taken off from the outside in, to reach the deep ones; or the fascia and bursae over them.
+/// Same as the web's `PEELS`.
 enum BodyPeel: CaseIterable, Identifiable {
-    case all, middle, deep
+    case fascia, all, middle, deep
     var id: Self { self }
 
     var label: LocalizedStringKey {
         switch self {
+        case .fascia: "With fascia"
         case .all: "All muscles"
         case .middle: "Without superficial"
         case .deep: "Deep only"
         }
     }
 
-    /// Muscles at this depth or shallower are taken off.
+    /// Muscles at this depth or shallower are taken off (fascia and bursae are 0).
     var depth: Int {
         switch self {
+        case .fascia: -1
         case .all: 0
         case .middle: 1
         case .deep: 2
@@ -324,7 +327,8 @@ struct BodySceneView: UIViewRepresentable {
             return (position, direction, middle)
         }
 
-        func focus(on node: String) -> (BodyPoint, Set<String>)? {
+        func focus(on asked: String) -> (BodyPoint, Set<String>)? {
+            let node = BodyAnatomy.resolve(asked)
             guard let piece = pieces[node], let (position, direction, middle) = approach(node) else { return nil }
             var best = middle
             var least = Float.greatestFiniteMagnitude
@@ -374,23 +378,43 @@ struct BodySceneView: UIViewRepresentable {
             if let last = lastPaint, last.0 == layer, last.1 == hidden, last.2 == selected, last.3 == marks,
                last.4 == peel, last.5 == isolated { return }
             lastPaint = (layer, hidden, selected, marks, peel, isolated)
+            // Marks and choices saved before 20/12/26 name pieces by older keys.
+            let selected = selected.map(BodyAnatomy.resolve)
             var pain: [String: Int] = [:]
-            for mark in marks { pain[mark.node] = max(pain[mark.node] ?? 0, mark.intensity) }
-            let alone = isolated.flatMap { nodes[$0] == nil ? nil : $0 }
+            for mark in marks {
+                let piece = BodyAnatomy.resolve(mark.node)
+                pain[piece] = max(pain[piece] ?? 0, mark.intensity)
+            }
+            let alone = isolated.map(BodyAnatomy.resolve).flatMap { nodes[$0] == nil ? nil : $0 }
             for (name, node) in nodes {
                 guard let own = BodyAnatomy.layer(of: name), let material = solid[name] else { continue }
-                // Glass: the skin over the bones, or the muscles around an isolated one. Seen, never touched.
+                // Glass: seen, never touched. `ghost` for the skin over the bones, `faint` for an outline.
                 let glass: SCNMaterial?
                 if let alone {
-                    // The chosen muscle and the bones stay solid; the other muscles are an outline.
-                    node.isHidden = own == .skin
-                    glass = own == .muscle && name != alone ? faint : nil
-                } else {
-                    glass = layer == .bone && own == .skin ? ghost : nil
-                    // Peeled layers go, except the piece chosen: it stays in sight.
+                    // The chosen piece stays solid, the others of its layer turn into an outline; the bones stay,
+                    // except around a nerve, where they would hide it.
+                    let kind = BodyAnatomy.layer(of: alone)
+                    if name == alone {
+                        node.isHidden = false; glass = nil
+                    } else if own == kind {
+                        node.isHidden = kind == .muscle && BodyAnatomy.depth(of: name) == 0; glass = faint
+                    } else if own == .bone {
+                        node.isHidden = false; glass = kind == .nerve ? faint : nil
+                    } else {
+                        node.isHidden = true; glass = nil
+                    }
+                } else if own == layer {
+                    // Peeled muscle layers go (fascia and bursae unless asked for), except the piece chosen.
                     let peeled = own == .muscle && BodyAnatomy.depth(of: name) <= peel && name != selected
-                    node.isHidden = !(glass != nil
-                        || (!hidden.contains(name) && !peeled && (own == layer || (layer == .muscle && own == .bone))))
+                    node.isHidden = hidden.contains(name) || peeled
+                    glass = nil
+                } else if own == .bone {
+                    // Muscles and joints sit on the skeleton; nerves are seen through it (the brain inside the skull).
+                    node.isHidden = layer == .skin || ((layer == .muscle || layer == .joint) && hidden.contains(name))
+                    glass = layer == .nerve ? faint : nil
+                } else {
+                    node.isHidden = !(layer == .bone && own == .skin)
+                    glass = node.isHidden ? nil : ghost
                 }
                 node.geometry?.materials = [glass ?? material]
                 node.categoryBitMask = !node.isHidden && glass == nil ? Self.touchable : Self.untouchable
@@ -464,14 +488,20 @@ struct BodySceneView: UIViewRepresentable {
         private typealias RGB = (r: Double, g: Double, b: Double)
         private static let selectedRGB: RGB = (0.498, 0.914, 0.855) // #7fe9da
 
-        /// Grey clay. Neighbouring muscles are slightly lighter or darker, so their edges can be told apart.
+        /// Grey clay; ligaments in a pale shade of the app's teal and nerves in gold, as on the web. Neighbouring
+        /// muscles are slightly lighter or darker, so their edges can be told apart.
         private static func baseColor(_ node: String) -> UIColor {
             let parts = node.split(separator: ":").map(String.init)
             guard parts.count >= 2 else { return .gray }
             let layer = parts[0], key = parts[1]
-            if key == "iliotibialTract" || key == "achillesTendon" { return UIColor(red: 0.769, green: 0.753, blue: 0.722, alpha: 1) }
+            // Tendons, fascia and bursae are paler than the muscle around them.
+            if layer == "muscle" && (key == "iliotibialTract" || key.lowercased().contains("tendon") || BodyAnatomy.depth(of: node) == 0) {
+                return UIColor(red: 0.769, green: 0.753, blue: 0.722, alpha: 1)
+            }
             switch layer {
             case "bone": return UIColor(red: 0.812, green: 0.792, blue: 0.753, alpha: 1)
+            case "joint": return UIColor(red: 0.561, green: 0.780, blue: 0.741, alpha: 1) // #8fc7bd
+            case "nerve": return UIColor(red: 0.847, green: 0.769, blue: 0.514, alpha: 1) // #d8c483
             case "muscle":
                 let hash = key.unicodeScalars.reduce(7) { ($0 * 31 + Int($1.value)) % 997 }
                 var h: CGFloat = 0, s: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0

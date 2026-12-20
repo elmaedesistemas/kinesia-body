@@ -1,0 +1,992 @@
+{
+ "Oblique head of adductor pollicis": {
+  "name_en": "Adductor pollicis, oblique head",
+  "name_es": "Aductor del pulgar, cabeza oblicua",
+  "action_en": "Pulls the thumb toward the palm for a strong pinch.",
+  "action_es": "Lleva el pulgar hacia la palma para pinzar con fuerza."
+ },
+ "Oblique part of cricothyroid muscle": {
+  "name_en": "Cricothyroid, oblique part",
+  "name_es": "Cricotiroideo, porción oblicua",
+  "action_en": "Tightens the vocal cords to raise the pitch of the voice.",
+  "action_es": "Tensa las cuerdas vocales para hacer la voz más aguda."
+ },
+ "Obliquus inferior capitis muscle": {
+  "name_en": "Obliquus capitis inferior",
+  "name_es": "Oblicuo inferior de la cabeza",
+  "action_en": "Turns the head to the same side at the top of the neck.",
+  "action_es": "Gira la cabeza hacia el mismo lado en la parte alta del cuello."
+ },
+ "Obliquus superior capitis muscle": {
+  "name_en": "Obliquus capitis superior",
+  "name_es": "Oblicuo superior de la cabeza",
+  "action_en": "Tilts the head back and to the side.",
+  "action_es": "Inclina la cabeza hacia atrás y hacia el lado."
+ },
+ "Obturator externus": {
+  "name_en": "Obturator externus",
+  "name_es": "Obturador externo",
+  "action_en": "Turns the thigh outward and steadies the hip joint.",
+  "action_es": "Gira el muslo hacia afuera y estabiliza la cadera."
+ },
+ "Obturator internus": {
+  "name_en": "Obturator internus",
+  "name_es": "Obturador interno",
+  "action_en": "Turns the thigh outward and steadies the hip joint.",
+  "action_es": "Gira el muslo hacia afuera y estabiliza la cadera."
+ },
+ "Occipitalis muscle": {
+  "name_en": "Occipitalis",
+  "name_es": "Occipital",
+  "action_en": "Pulls the scalp backward.",
+  "action_es": "Tira del cuero cabelludo hacia atrás."
+ },
+ "Omohyoid muscle": {
+  "name_en": "Omohyoid",
+  "name_es": "Omohioideo",
+  "action_en": "Pulls the hyoid bone down after swallowing or speaking.",
+  "action_es": "Baja el hueso hioides después de tragar o hablar."
+ },
+ "Opponens digiti minimi muscle of hand": {
+  "name_en": "Opponens digiti minimi (hand)",
+  "name_es": "Oponente del meñique (mano)",
+  "action_en": "Brings the little finger toward the thumb, cupping the palm.",
+  "action_es": "Acerca el meñique al pulgar y ahueca la palma."
+ },
+ "Opponens pollicis muscle": {
+  "name_en": "Opponens pollicis",
+  "name_es": "Oponente del pulgar",
+  "action_en": "Turns the thumb across the palm to touch the other fingertips.",
+  "action_es": "Lleva el pulgar a través de la palma para tocar las otras yemas."
+ },
+ "Orbicularis oris muscle": {
+  "name_en": "Orbicularis oris",
+  "name_es": "Orbicular de los labios",
+  "action_en": "Closes and purses the lips.",
+  "action_es": "Cierra y frunce los labios."
+ },
+ "Orbital part of orbicularis oculi": {
+  "name_en": "Orbicularis oculi, orbital part",
+  "name_es": "Orbicular de los ojos, porción orbitaria",
+  "action_en": "Squeezes the eyes tightly shut.",
+  "action_es": "Cierra los ojos con fuerza."
+ },
+ "Palatopharyngeus muscle": {
+  "name_en": "Palatopharyngeus",
+  "name_es": "Palatofaríngeo",
+  "action_en": "Raises the throat and closes off the nose when swallowing.",
+  "action_es": "Eleva la faringe y cierra el paso a la nariz al tragar."
+ },
+ "Palmar aponeurosis": {
+  "name_en": "Palmar aponeurosis",
+  "name_es": "Aponeurosis palmar",
+  "action_en": "Tough sheet under the palm skin that protects tendons and helps grip.",
+  "action_es": "Lámina firme bajo la piel de la palma que protege tendones y ayuda al agarre."
+ },
+ "Palmar interossei muscles": {
+  "name_en": "Palmar interossei",
+  "name_es": "Interóseos palmares",
+  "action_en": "Bring the fingers together and help bend the knuckles.",
+  "action_es": "Juntan los dedos y ayudan a doblar los nudillos."
+ },
+ "Palmaris longus muscle": {
+  "name_en": "Palmaris longus",
+  "name_es": "Palmar largo",
+  "action_en": "Helps bend the wrist and tightens the palm.",
+  "action_es": "Ayuda a doblar la muñeca y tensa la palma."
+ },
+ "Palpebral part of orbicularis oculi": {
+  "name_en": "Orbicularis oculi, palpebral part",
+  "name_es": "Orbicular de los ojos, porción palpebral",
+  "action_en": "Closes the eyelids gently, as in blinking.",
+  "action_es": "Cierra los párpados suavemente, como al parpadear."
+ },
+ "Pectineus muscle": {
+  "name_en": "Pectineus",
+  "name_es": "Pectíneo",
+  "action_en": "Brings the thigh inward and helps lift it forward.",
+  "action_es": "Lleva el muslo hacia adentro y ayuda a elevarlo."
+ },
+ "Pectoral fascia": {
+  "name_en": "Pectoral fascia",
+  "name_es": "Fascia pectoral",
+  "action_en": "Thin layer that covers the chest muscle.",
+  "action_es": "Capa delgada que cubre el músculo del pecho."
+ },
+ "Pectoralis minor muscle": {
+  "name_en": "Pectoralis minor",
+  "name_es": "Pectoral menor",
+  "action_en": "Pulls the shoulder blade forward and down.",
+  "action_es": "Lleva la escápula hacia adelante y abajo."
+ },
+ "Piriformis fascia": {
+  "name_en": "Piriformis fascia",
+  "name_es": "Fascia del piriforme",
+  "action_en": "Thin layer that covers the piriformis muscle in the pelvis.",
+  "action_es": "Capa delgada que cubre el músculo piriforme en la pelvis."
+ },
+ "Piriformis muscle": {
+  "name_en": "Piriformis",
+  "name_es": "Piriforme",
+  "action_en": "Turns the thigh outward and steadies the hip.",
+  "action_es": "Gira el muslo hacia afuera y estabiliza la cadera."
+ },
+ "Plantar aponeurosis": {
+  "name_en": "Plantar aponeurosis",
+  "name_es": "Aponeurosis plantar (fascia plantar)",
+  "action_en": "Strong band under the sole that supports the arch of the foot.",
+  "action_es": "Banda fuerte bajo la planta que sostiene el arco del pie."
+ },
+ "Plantar interossei muscles": {
+  "name_en": "Plantar interossei",
+  "name_es": "Interóseos plantares",
+  "action_en": "Bring the toes together and help bend them.",
+  "action_es": "Juntan los dedos del pie y ayudan a doblarlos."
+ },
+ "Plantar tendon sheath of fibularis longus muscle": {
+  "name_en": "Plantar tendon sheath of fibularis longus",
+  "name_es": "Vaina tendinosa plantar del fibular largo (peroneo largo)",
+  "action_en": "Lets the fibularis longus tendon glide under the sole.",
+  "action_es": "Permite que el tendón del fibular largo se deslice bajo la planta."
+ },
+ "Plantaris muscle": {
+  "name_en": "Plantaris",
+  "name_es": "Plantar delgado",
+  "action_en": "Helps the calf point the foot and bend the knee.",
+  "action_es": "Ayuda a la pantorrilla a apuntar el pie y doblar la rodilla."
+ },
+ "Platysma": {
+  "name_en": "Platysma",
+  "name_es": "Platisma (cutáneo del cuello)",
+  "action_en": "Tightens the neck skin and pulls the mouth corners down.",
+  "action_es": "Tensa la piel del cuello y baja las comisuras de la boca."
+ },
+ "Popliteal fascia": {
+  "name_en": "Popliteal fascia",
+  "name_es": "Fascia poplítea",
+  "action_en": "Covers and protects the back of the knee.",
+  "action_es": "Cubre y protege la parte de atrás de la rodilla."
+ },
+ "Popliteus muscle": {
+  "name_en": "Popliteus",
+  "name_es": "Poplíteo",
+  "action_en": "Unlocks the straight knee so it can start to bend.",
+  "action_es": "Desbloquea la rodilla extendida para que empiece a doblarse."
+ },
+ "Posterior belly of digastric muscle": {
+  "name_en": "Digastric, posterior belly",
+  "name_es": "Digástrico, vientre posterior",
+  "action_en": "Lifts the hyoid bone and helps open the mouth.",
+  "action_es": "Eleva el hueso hioides y ayuda a abrir la boca."
+ },
+ "Posterior crico-arytenoid muscle": {
+  "name_en": "Posterior cricoarytenoid",
+  "name_es": "Cricoaritenoideo posterior",
+  "action_en": "Opens the vocal cords so air can pass when breathing.",
+  "action_es": "Abre las cuerdas vocales para dejar pasar el aire al respirar."
+ },
+ "Posterior intermuscular septum of leg": {
+  "name_en": "Posterior intermuscular septum of leg",
+  "name_es": "Tabique intermuscular posterior de la pierna",
+  "action_en": "Wall that separates the fibular muscles from the calf muscles.",
+  "action_es": "Pared que separa los músculos fibulares de los de la pantorrilla."
+ },
+ "Posterior layer of thoracolumbar fascia": {
+  "name_en": "Thoracolumbar fascia, posterior layer",
+  "name_es": "Fascia toracolumbar, hoja posterior",
+  "action_en": "Strong sheet over the low back muscles that helps stabilize the spine.",
+  "action_es": "Lámina fuerte sobre los músculos lumbares que ayuda a estabilizar la columna."
+ },
+ "Procerus muscle": {
+  "name_en": "Procerus",
+  "name_es": "Prócer",
+  "action_en": "Pulls the skin between the eyebrows down, wrinkling the nose bridge.",
+  "action_es": "Baja la piel entre las cejas y arruga la raíz de la nariz."
+ },
+ "Pronator quadratus": {
+  "name_en": "Pronator quadratus",
+  "name_es": "Pronador cuadrado",
+  "action_en": "Turns the palm to face down.",
+  "action_es": "Gira la palma hacia abajo."
+ },
+ "Psoas major": {
+  "name_en": "Psoas major",
+  "name_es": "Psoas mayor",
+  "action_en": "Lifts the thigh toward the trunk and helps bend the trunk forward.",
+  "action_es": "Eleva el muslo hacia el tronco y ayuda a flexionar el tronco."
+ },
+ "Pubo-analis muscle": {
+  "name_en": "Puboanalis",
+  "name_es": "Puboanal",
+  "action_en": "Part of the pelvic floor that supports and closes the anus.",
+  "action_es": "Parte del suelo pélvico que sostiene y ayuda a cerrar el ano."
+ },
+ "Pubococcygeus muscle": {
+  "name_en": "Pubococcygeus",
+  "name_es": "Pubococcígeo",
+  "action_en": "Supports the pelvic organs and helps control urine and stool.",
+  "action_es": "Sostiene los órganos pélvicos y ayuda a controlar orina y heces."
+ },
+ "Pyramidalis muscle": {
+  "name_en": "Pyramidalis",
+  "name_es": "Piramidal del abdomen",
+  "action_en": "Tightens the midline of the lower belly.",
+  "action_es": "Tensa la línea media de la parte baja del abdomen."
+ },
+ "Quadratus femoris muscle": {
+  "name_en": "Quadratus femoris",
+  "name_es": "Cuadrado femoral",
+  "action_en": "Turns the thigh outward.",
+  "action_es": "Gira el muslo hacia afuera."
+ },
+ "Quadratus lumborum muscle": {
+  "name_en": "Quadratus lumborum",
+  "name_es": "Cuadrado lumbar",
+  "action_en": "Bends the trunk to the side and steadies the low back.",
+  "action_es": "Inclina el tronco hacia el lado y estabiliza la zona lumbar."
+ },
+ "Quadratus plantae muscle": {
+  "name_en": "Quadratus plantae",
+  "name_es": "Cuadrado plantar",
+  "action_en": "Helps the long toe flexor curl the toes straight.",
+  "action_es": "Ayuda al flexor largo a doblar los dedos del pie en línea recta."
+ },
+ "Radial head of flexor digitorum superficialis": {
+  "name_en": "Flexor digitorum superficialis, radial head",
+  "name_es": "Flexor superficial de los dedos, cabeza radial",
+  "action_en": "Bends the middle joints of the fingers and the wrist.",
+  "action_es": "Dobla las articulaciones medias de los dedos y la muñeca."
+ },
+ "Rectus abdominis muscle": {
+  "name_en": "Rectus abdominis",
+  "name_es": "Recto del abdomen",
+  "action_en": "Bends the trunk forward, as in a sit-up.",
+  "action_es": "Flexiona el tronco hacia adelante, como en un abdominal."
+ },
+ "Rectus anterior capitis muscle": {
+  "name_en": "Rectus capitis anterior",
+  "name_es": "Recto anterior de la cabeza",
+  "action_en": "Nods the head forward.",
+  "action_es": "Inclina la cabeza hacia adelante."
+ },
+ "Rectus femoris muscle": {
+  "name_en": "Rectus femoris",
+  "name_es": "Recto femoral (recto anterior)",
+  "action_en": "Straightens the knee and helps lift the thigh.",
+  "action_es": "Extiende la rodilla y ayuda a elevar el muslo."
+ },
+ "Rectus lateralis capitis muscle": {
+  "name_en": "Rectus capitis lateralis",
+  "name_es": "Recto lateral de la cabeza",
+  "action_en": "Tilts the head to the same side.",
+  "action_es": "Inclina la cabeza hacia el mismo lado."
+ },
+ "Rectus posterior major capitis muscle": {
+  "name_en": "Rectus capitis posterior major",
+  "name_es": "Recto posterior mayor de la cabeza",
+  "action_en": "Tilts the head back and turns it to the same side.",
+  "action_es": "Lleva la cabeza hacia atrás y la gira hacia el mismo lado."
+ },
+ "Rectus posterior minor capitis muscle": {
+  "name_en": "Rectus capitis posterior minor",
+  "name_es": "Recto posterior menor de la cabeza",
+  "action_en": "Tilts the head back.",
+  "action_es": "Lleva la cabeza hacia atrás."
+ },
+ "Rhomboid major muscle": {
+  "name_en": "Rhomboid major",
+  "name_es": "Romboides mayor",
+  "action_en": "Pulls the shoulder blade toward the spine.",
+  "action_es": "Acerca la escápula a la columna."
+ },
+ "Rhomboid minor muscle": {
+  "name_en": "Rhomboid minor",
+  "name_es": "Romboides menor",
+  "action_en": "Pulls the shoulder blade toward the spine.",
+  "action_es": "Acerca la escápula a la columna."
+ },
+ "Risorius muscle": {
+  "name_en": "Risorius",
+  "name_es": "Risorio",
+  "action_en": "Pulls the corners of the mouth sideways.",
+  "action_es": "Tira de las comisuras de la boca hacia los lados."
+ },
+ "Rotatores": {
+  "name_en": "Rotatores",
+  "name_es": "Rotadores",
+  "action_en": "Small deep back muscles that steady and twist the vertebrae.",
+  "action_es": "Pequeños músculos profundos que estabilizan y rotan las vértebras."
+ },
+ "Sartorius muscle": {
+  "name_en": "Sartorius",
+  "name_es": "Sartorio",
+  "action_en": "Bends the hip and knee and turns the thigh outward.",
+  "action_es": "Flexiona cadera y rodilla y gira el muslo hacia afuera."
+ },
+ "Scalenus anterior muscle": {
+  "name_en": "Scalenus anterior",
+  "name_es": "Escaleno anterior",
+  "action_en": "Bends the neck to the side and lifts the first rib when breathing.",
+  "action_es": "Inclina el cuello y eleva la primera costilla al respirar."
+ },
+ "Scalenus medius muscle": {
+  "name_en": "Scalenus medius",
+  "name_es": "Escaleno medio",
+  "action_en": "Bends the neck to the side and lifts the first rib when breathing.",
+  "action_es": "Inclina el cuello y eleva la primera costilla al respirar."
+ },
+ "Scalenus posterior muscle": {
+  "name_en": "Scalenus posterior",
+  "name_es": "Escaleno posterior",
+  "action_en": "Bends the neck to the side and lifts the second rib.",
+  "action_es": "Inclina el cuello y eleva la segunda costilla."
+ },
+ "Scapular spinal part of deltoid muscle": {
+  "name_en": "Deltoid, spinal (posterior) part",
+  "name_es": "Deltoides, porción espinal (posterior)",
+  "action_en": "Moves the arm backward and turns it outward.",
+  "action_es": "Lleva el brazo hacia atrás y lo gira hacia afuera."
+ },
+ "Sciatic bursa of gluteus maximus muscle": {
+  "name_en": "Sciatic bursa of gluteus maximus",
+  "name_es": "Bursa isquiática del glúteo mayor",
+  "action_en": "Cushions the gluteus maximus over the sit bone.",
+  "action_es": "Amortigua el glúteo mayor sobre el isquion."
+ },
+ "Sciatic bursa of obturator internus": {
+  "name_en": "Sciatic bursa of obturator internus",
+  "name_es": "Bursa isquiática del obturador interno",
+  "action_en": "Cushions the obturator internus tendon where it bends around the pelvis.",
+  "action_es": "Amortigua el tendón del obturador interno donde rodea la pelvis."
+ },
+ "Semimembranosus bursa": {
+  "name_en": "Semimembranosus bursa",
+  "name_es": "Bursa del semimembranoso",
+  "action_en": "Cushions the semimembranosus tendon at the back of the knee.",
+  "action_es": "Amortigua el tendón del semimembranoso detrás de la rodilla."
+ },
+ "Semimembranosus muscle": {
+  "name_en": "Semimembranosus",
+  "name_es": "Semimembranoso",
+  "action_en": "Bends the knee and extends the hip.",
+  "action_es": "Flexiona la rodilla y extiende la cadera."
+ },
+ "Semispinalis colli muscle": {
+  "name_en": "Semispinalis cervicis",
+  "name_es": "Semiespinoso del cuello",
+  "action_en": "Extends the neck and turns it to the opposite side.",
+  "action_es": "Extiende el cuello y lo gira hacia el lado contrario."
+ },
+ "Semispinalis thoracis muscle": {
+  "name_en": "Semispinalis thoracis",
+  "name_es": "Semiespinoso del tórax",
+  "action_en": "Extends the upper back and turns it to the opposite side.",
+  "action_es": "Extiende la parte alta de la espalda y la gira al lado contrario."
+ },
+ "Semitendinosus muscle": {
+  "name_en": "Semitendinosus",
+  "name_es": "Semitendinoso",
+  "action_en": "Bends the knee and extends the hip.",
+  "action_es": "Flexiona la rodilla y extiende la cadera."
+ },
+ "Serratus anterior muscle": {
+  "name_en": "Serratus anterior",
+  "name_es": "Serrato anterior",
+  "action_en": "Pulls the shoulder blade forward and helps raise the arm overhead.",
+  "action_es": "Lleva la escápula hacia adelante y ayuda a subir el brazo."
+ },
+ "Serratus posterior inferior muscle": {
+  "name_en": "Serratus posterior inferior",
+  "name_es": "Serrato posterior inferior",
+  "action_en": "Pulls the lower ribs down and back.",
+  "action_es": "Tira de las costillas inferiores hacia abajo y atrás."
+ },
+ "Serratus posterior superior muscle": {
+  "name_en": "Serratus posterior superior",
+  "name_es": "Serrato posterior superior",
+  "action_en": "Lifts the upper ribs.",
+  "action_es": "Eleva las costillas superiores."
+ },
+ "Short head of biceps brachii": {
+  "name_en": "Biceps brachii, short head",
+  "name_es": "Bíceps braquial, cabeza corta",
+  "action_en": "Bends the elbow and turns the palm up.",
+  "action_es": "Flexiona el codo y gira la palma hacia arriba."
+ },
+ "Short head of biceps femoris": {
+  "name_en": "Biceps femoris, short head",
+  "name_es": "Bíceps femoral, cabeza corta",
+  "action_en": "Bends the knee.",
+  "action_es": "Flexiona la rodilla."
+ },
+ "Soleus muscle": {
+  "name_en": "Soleus",
+  "name_es": "Sóleo",
+  "action_en": "Points the foot down and steadies you when standing.",
+  "action_es": "Apunta el pie hacia abajo y te estabiliza de pie."
+ },
+ "Spinalis capitis muscle": {
+  "name_en": "Spinalis capitis",
+  "name_es": "Espinoso de la cabeza",
+  "action_en": "Extends the head and neck.",
+  "action_es": "Extiende la cabeza y el cuello."
+ },
+ "Spinalis colli muscle": {
+  "name_en": "Spinalis cervicis",
+  "name_es": "Espinoso del cuello",
+  "action_en": "Extends the neck.",
+  "action_es": "Extiende el cuello."
+ },
+ "Spinalis thoracis muscle": {
+  "name_en": "Spinalis thoracis",
+  "name_es": "Espinoso del tórax",
+  "action_en": "Extends the upper back.",
+  "action_es": "Extiende la parte alta de la espalda."
+ },
+ "Splenius capitis muscle": {
+  "name_en": "Splenius capitis",
+  "name_es": "Esplenio de la cabeza",
+  "action_en": "Extends the head and turns it to the same side.",
+  "action_es": "Extiende la cabeza y la gira hacia el mismo lado."
+ },
+ "Splenius colli muscle": {
+  "name_en": "Splenius cervicis",
+  "name_es": "Esplenio del cuello",
+  "action_en": "Extends the neck and turns it to the same side.",
+  "action_es": "Extiende el cuello y lo gira hacia el mismo lado."
+ },
+ "Sternocleidomastoid muscle": {
+  "name_en": "Sternocleidomastoid",
+  "name_es": "Esternocleidomastoideo",
+  "action_en": "Turns the head to the opposite side and bends the neck.",
+  "action_es": "Gira la cabeza al lado contrario y flexiona el cuello."
+ },
+ "Sternocostal head of pectoralis major muscle": {
+  "name_en": "Pectoralis major, sternocostal head",
+  "name_es": "Pectoral mayor, porción esternocostal",
+  "action_en": "Brings the arm down and across the chest.",
+  "action_es": "Baja el brazo y lo cruza sobre el pecho."
+ },
+ "Sternohyoid muscle": {
+  "name_en": "Sternohyoid",
+  "name_es": "Esternohioideo",
+  "action_en": "Pulls the hyoid bone down after swallowing.",
+  "action_es": "Baja el hueso hioides después de tragar."
+ },
+ "Sternothyroid muscle": {
+  "name_en": "Sternothyroid",
+  "name_es": "Esternotiroideo",
+  "action_en": "Pulls the larynx down.",
+  "action_es": "Baja la laringe."
+ },
+ "Straight part of cricothyroid muscle": {
+  "name_en": "Cricothyroid, straight part",
+  "name_es": "Cricotiroideo, porción recta",
+  "action_en": "Tightens the vocal cords to raise the pitch of the voice.",
+  "action_es": "Tensa las cuerdas vocales para hacer la voz más aguda."
+ },
+ "Stylohyoid muscle": {
+  "name_en": "Stylohyoid",
+  "name_es": "Estilohioideo",
+  "action_en": "Pulls the hyoid bone up and back when swallowing.",
+  "action_es": "Lleva el hueso hioides hacia arriba y atrás al tragar."
+ },
+ "Stylopharyngeus muscle": {
+  "name_en": "Stylopharyngeus",
+  "name_es": "Estilofaríngeo",
+  "action_en": "Lifts and widens the throat when swallowing.",
+  "action_es": "Eleva y ensancha la faringe al tragar."
+ },
+ "Subacromial bursa": {
+  "name_en": "Subacromial bursa",
+  "name_es": "Bursa subacromial",
+  "action_en": "Cushions the shoulder tendons under the acromion.",
+  "action_es": "Amortigua los tendones del hombro bajo el acromion."
+ },
+ "Subclavius muscle": {
+  "name_en": "Subclavius",
+  "name_es": "Subclavio",
+  "action_en": "Holds the collarbone down and steady.",
+  "action_es": "Mantiene la clavícula abajo y estable."
+ },
+ "Subcutaneous acromial bursa": {
+  "name_en": "Subcutaneous acromial bursa",
+  "name_es": "Bursa subcutánea acromial",
+  "action_en": "Cushions the skin over the tip of the shoulder.",
+  "action_es": "Amortigua la piel sobre la punta del hombro."
+ },
+ "Subcutaneous bursa of lateral malleolus": {
+  "name_en": "Subcutaneous bursa of lateral malleolus",
+  "name_es": "Bursa subcutánea del maléolo lateral",
+  "action_en": "Cushions the skin over the outer ankle bone.",
+  "action_es": "Amortigua la piel sobre el tobillo externo."
+ },
+ "Subcutaneous bursa of medial malleolus": {
+  "name_en": "Subcutaneous bursa of medial malleolus",
+  "name_es": "Bursa subcutánea del maléolo medial",
+  "action_en": "Cushions the skin over the inner ankle bone.",
+  "action_es": "Amortigua la piel sobre el tobillo interno."
+ },
+ "Subcutaneous bursa of tuberosity of tibia": {
+  "name_en": "Subcutaneous bursa of tibial tuberosity",
+  "name_es": "Bursa subcutánea de la tuberosidad tibial",
+  "action_en": "Cushions the skin over the bump below the kneecap, as when kneeling.",
+  "action_es": "Amortigua la piel sobre la tuberosidad bajo la rótula, como al arrodillarse."
+ },
+ "Subcutaneous calcaneal bursa": {
+  "name_en": "Subcutaneous calcaneal bursa",
+  "name_es": "Bursa subcutánea calcánea",
+  "action_en": "Cushions the skin over the Achilles tendon at the heel.",
+  "action_es": "Amortigua la piel sobre el tendón de Aquiles en el talón."
+ },
+ "Subcutaneous infrapatellar bursa": {
+  "name_en": "Subcutaneous infrapatellar bursa",
+  "name_es": "Bursa infrarrotuliana subcutánea",
+  "action_en": "Cushions the skin below the kneecap.",
+  "action_es": "Amortigua la piel debajo de la rótula."
+ },
+ "Subcutaneous prepatellar bursa": {
+  "name_en": "Subcutaneous prepatellar bursa",
+  "name_es": "Bursa prerrotuliana subcutánea",
+  "action_en": "Cushions the skin over the kneecap.",
+  "action_es": "Amortigua la piel sobre la rótula."
+ },
+ "Subcutaneous trochanteric bursa": {
+  "name_en": "Subcutaneous trochanteric bursa",
+  "name_es": "Bursa trocantérea subcutánea",
+  "action_en": "Cushions the skin over the bony point of the outer hip.",
+  "action_es": "Amortigua la piel sobre el trocánter, en el lado de la cadera."
+ },
+ "Subdeltoid bursa": {
+  "name_en": "Subdeltoid bursa",
+  "name_es": "Bursa subdeltoidea",
+  "action_en": "Lets the deltoid glide over the shoulder tendons.",
+  "action_es": "Permite que el deltoides se deslice sobre los tendones del hombro."
+ },
+ "Subfacial prepatellar bursa": {
+  "name_en": "Subfascial prepatellar bursa",
+  "name_es": "Bursa prerrotuliana subfascial",
+  "action_en": "Cushions the front of the kneecap beneath the fascia.",
+  "action_es": "Amortigua el frente de la rótula bajo la fascia."
+ },
+ "Subscapularis muscle": {
+  "name_en": "Subscapularis",
+  "name_es": "Subescapular",
+  "action_en": "Turns the arm inward and steadies the shoulder joint.",
+  "action_es": "Gira el brazo hacia adentro y estabiliza el hombro."
+ },
+ "Subtendinous bursa of iliacus muscle": {
+  "name_en": "Subtendinous bursa of iliacus",
+  "name_es": "Bursa subtendinosa del ilíaco",
+  "action_en": "Lets the iliopsoas tendon glide over the front of the hip.",
+  "action_es": "Permite que el tendón del iliopsoas se deslice sobre la cadera."
+ },
+ "Subtendinous bursa of infraspinatus muscle": {
+  "name_en": "Subtendinous bursa of infraspinatus",
+  "name_es": "Bursa subtendinosa del infraespinoso",
+  "action_en": "Cushions the infraspinatus tendon over the shoulder joint.",
+  "action_es": "Amortigua el tendón del infraespinoso sobre el hombro."
+ },
+ "Subtendinous bursa of obturator internus": {
+  "name_en": "Subtendinous bursa of obturator internus",
+  "name_es": "Bursa subtendinosa del obturador interno",
+  "action_en": "Cushions the obturator internus tendon over the hip.",
+  "action_es": "Amortigua el tendón del obturador interno sobre la cadera."
+ },
+ "Subtendinous bursa of sartorius muscle": {
+  "name_en": "Subtendinous bursa of sartorius",
+  "name_es": "Bursa subtendinosa del sartorio",
+  "action_en": "Cushions the sartorius tendon on the inner knee.",
+  "action_es": "Amortigua el tendón del sartorio en la cara interna de la rodilla."
+ },
+ "Subtendinous bursa of teres major muscle": {
+  "name_en": "Subtendinous bursa of teres major",
+  "name_es": "Bursa subtendinosa del redondo mayor",
+  "action_en": "Cushions the teres major tendon on the upper arm bone.",
+  "action_es": "Amortigua el tendón del redondo mayor sobre el húmero."
+ },
+ "Subtendinous bursa of tibialis anterior": {
+  "name_en": "Subtendinous bursa of tibialis anterior",
+  "name_es": "Bursa subtendinosa del tibial anterior",
+  "action_en": "Cushions the tibialis anterior tendon at the inner foot.",
+  "action_es": "Amortigua el tendón del tibial anterior en el borde interno del pie."
+ },
+ "Subtendinous bursa of trapezius muscle": {
+  "name_en": "Subtendinous bursa of trapezius",
+  "name_es": "Bursa subtendinosa del trapecio",
+  "action_en": "Lets the trapezius glide over the spine of the shoulder blade.",
+  "action_es": "Permite que el trapecio se deslice sobre la espina de la escápula."
+ },
+ "Subtendinous bursa of triceps brachii muscle": {
+  "name_en": "Subtendinous bursa of triceps brachii",
+  "name_es": "Bursa subtendinosa del tríceps braquial",
+  "action_en": "Cushions the triceps tendon at the elbow.",
+  "action_es": "Amortigua el tendón del tríceps en el codo."
+ },
+ "Subtendinous calcaneal bursa": {
+  "name_en": "Retrocalcaneal bursa",
+  "name_es": "Bursa retrocalcánea (subtendinosa calcánea)",
+  "action_en": "Cushions the Achilles tendon against the heel bone.",
+  "action_es": "Amortigua el tendón de Aquiles contra el calcáneo."
+ },
+ "Subtendinous prepatellar bursa": {
+  "name_en": "Subtendinous prepatellar bursa",
+  "name_es": "Bursa prerrotuliana subtendinosa",
+  "action_en": "Cushions the kneecap beneath the quadriceps tendon fibers.",
+  "action_es": "Amortigua la rótula bajo las fibras del tendón del cuádriceps."
+ },
+ "Superficial head of flexor pollicis brevis": {
+  "name_en": "Flexor pollicis brevis, superficial head",
+  "name_es": "Flexor corto del pulgar, cabeza superficial",
+  "action_en": "Bends the base of the thumb.",
+  "action_es": "Dobla la base del pulgar."
+ },
+ "Superficial head of pronator teres": {
+  "name_en": "Pronator teres, superficial head",
+  "name_es": "Pronador redondo, cabeza superficial",
+  "action_en": "Turns the palm down and helps bend the elbow.",
+  "action_es": "Gira la palma hacia abajo y ayuda a doblar el codo."
+ },
+ "Superficial investing cervical fascia": {
+  "name_en": "Investing layer of cervical fascia",
+  "name_es": "Fascia cervical, hoja superficial",
+  "action_en": "Sleeve that wraps the neck muscles.",
+  "action_es": "Funda que envuelve los músculos del cuello."
+ },
+ "Superficial layer of temporal fascia": {
+  "name_en": "Temporal fascia, superficial layer",
+  "name_es": "Fascia temporal, hoja superficial",
+  "action_en": "Covers the temporalis muscle on the side of the head.",
+  "action_es": "Cubre el músculo temporal al lado de la cabeza."
+ },
+ "Superficial part of masseter": {
+  "name_en": "Masseter, superficial part",
+  "name_es": "Masetero, porción superficial",
+  "action_en": "Closes the jaw for chewing.",
+  "action_es": "Cierra la mandíbula para masticar."
+ },
+ "Superficial transverse metacarpal ligament": {
+  "name_en": "Superficial transverse metacarpal ligament",
+  "name_es": "Ligamento metacarpiano transverso superficial",
+  "action_en": "Fibers across the base of the fingers that support the palm skin.",
+  "action_es": "Fibras en la base de los dedos que sostienen la piel de la palma."
+ },
+ "Superficial transverse metatarsal ligament": {
+  "name_en": "Superficial transverse metatarsal ligament",
+  "name_es": "Ligamento metatarsiano transverso superficial",
+  "action_en": "Fibers across the base of the toes that support the sole skin.",
+  "action_es": "Fibras en la base de los dedos del pie que sostienen la piel de la planta."
+ },
+ "Superior bursa of biceps femoris muscle": {
+  "name_en": "Superior bursa of biceps femoris",
+  "name_es": "Bursa superior del bíceps femoral",
+  "action_en": "Cushions the biceps femoris tendon near the sit bone.",
+  "action_es": "Amortigua el tendón del bíceps femoral cerca del isquion."
+ },
+ "Superior extensor retinaculum of ankle": {
+  "name_en": "Superior extensor retinaculum",
+  "name_es": "Retináculo superior de los extensores",
+  "action_en": "Band above the ankle that holds the toe-lifting tendons in place.",
+  "action_es": "Banda sobre el tobillo que sujeta los tendones que suben los dedos."
+ },
+ "Superior fibular retinaculum": {
+  "name_en": "Superior fibular retinaculum",
+  "name_es": "Retináculo superior de los fibulares (peroneos)",
+  "action_en": "Holds the fibular tendons behind the outer ankle bone.",
+  "action_es": "Sujeta los tendones fibulares detrás del tobillo externo."
+ },
+ "Superior gemellus muscle": {
+  "name_en": "Superior gemellus",
+  "name_es": "Gemelo superior (de la cadera)",
+  "action_en": "Turns the thigh outward.",
+  "action_es": "Gira el muslo hacia afuera."
+ },
+ "Superior head of lateral pterygoid muscle": {
+  "name_en": "Lateral pterygoid, superior head",
+  "name_es": "Pterigoideo lateral, cabeza superior",
+  "action_en": "Steadies the jaw joint disc when closing the mouth.",
+  "action_es": "Estabiliza el disco de la articulación de la mandíbula al cerrar la boca."
+ },
+ "Superior oblique muscle": {
+  "name_en": "Superior oblique (eye)",
+  "name_es": "Oblicuo superior del ojo",
+  "action_en": "Turns the eye down and inward.",
+  "action_es": "Gira el ojo hacia abajo y adentro."
+ },
+ "Superior pharyngeal constrictor": {
+  "name_en": "Superior pharyngeal constrictor",
+  "name_es": "Constrictor superior de la faringe",
+  "action_en": "Squeezes the upper throat to push food down.",
+  "action_es": "Contrae la parte alta de la faringe para empujar el alimento."
+ },
+ "Superior rectus muscle": {
+  "name_en": "Superior rectus (eye)",
+  "name_es": "Recto superior del ojo",
+  "action_en": "Turns the eye upward.",
+  "action_es": "Gira el ojo hacia arriba."
+ },
+ "Superior tarsus": {
+  "name_en": "Superior tarsal plate",
+  "name_es": "Tarso superior",
+  "action_en": "Firm plate that gives the upper eyelid its shape.",
+  "action_es": "Placa firme que da forma al párpado superior."
+ },
+ "Supinator": {
+  "name_en": "Supinator",
+  "name_es": "Supinador",
+  "action_en": "Turns the palm to face up.",
+  "action_es": "Gira la palma hacia arriba."
+ },
+ "Suprapatellar bursa": {
+  "name_en": "Suprapatellar bursa",
+  "name_es": "Bursa suprarrotuliana",
+  "action_en": "Lets the quadriceps tendon glide over the thigh bone above the kneecap.",
+  "action_es": "Permite que el tendón del cuádriceps se deslice sobre el fémur por encima de la rótula."
+ },
+ "Supraspinatus muscle": {
+  "name_en": "Supraspinatus",
+  "name_es": "Supraespinoso",
+  "action_en": "Starts lifting the arm out to the side and steadies the shoulder.",
+  "action_es": "Inicia la elevación lateral del brazo y estabiliza el hombro."
+ },
+ "Synovial sheaths of digits of hand": {
+  "name_en": "Synovial sheaths of fingers",
+  "name_es": "Vainas sinoviales de los dedos de la mano",
+  "action_en": "Let the finger flexor tendons glide smoothly.",
+  "action_es": "Permiten que los tendones flexores de los dedos se deslicen."
+ },
+ "Temporalis muscle": {
+  "name_en": "Temporalis",
+  "name_es": "Temporal",
+  "action_en": "Closes the jaw and pulls it back.",
+  "action_es": "Cierra la mandíbula y la lleva hacia atrás."
+ },
+ "Temporoparietalis muscle": {
+  "name_en": "Temporoparietalis",
+  "name_es": "Temporoparietal",
+  "action_en": "Tightens the scalp and lifts the ears slightly.",
+  "action_es": "Tensa el cuero cabelludo y eleva un poco las orejas."
+ },
+ "Tendinous arch of levator ani": {
+  "name_en": "Tendinous arch of levator ani",
+  "name_es": "Arco tendinoso del elevador del ano",
+  "action_en": "Fibrous band on the pelvic wall where the pelvic floor attaches.",
+  "action_es": "Banda fibrosa en la pared pélvica donde se fija el suelo pélvico."
+ },
+ "Tendon of extensor digitorum longus": {
+  "name_en": "Extensor digitorum longus tendon",
+  "name_es": "Tendón del extensor largo de los dedos",
+  "action_en": "Carries the pull that lifts the toes.",
+  "action_es": "Transmite la fuerza que sube los dedos del pie."
+ },
+ "Tendon sheath - abd. pollicis longus - ext. pollicis brevis": {
+  "name_en": "Tendon sheath of abductor pollicis longus and extensor pollicis brevis",
+  "name_es": "Vaina tendinosa del abductor largo y extensor corto del pulgar",
+  "action_en": "Lets two thumb tendons glide at the wrist; inflamed in De Quervain's.",
+  "action_es": "Permite el deslizamiento de dos tendones del pulgar en la muñeca; se inflama en De Quervain."
+ },
+ "Tendon sheath of extensor digitorum and extensor indicis": {
+  "name_en": "Tendon sheath of extensor digitorum and extensor indicis",
+  "name_es": "Vaina tendinosa del extensor de los dedos y del índice",
+  "action_en": "Lets the finger extensor tendons glide on the back of the wrist.",
+  "action_es": "Permite que los tendones extensores de los dedos se deslicen en el dorso de la muñeca."
+ },
+ "Tendon sheath of extensor digitorum longus": {
+  "name_en": "Tendon sheath of extensor digitorum longus",
+  "name_es": "Vaina tendinosa del extensor largo de los dedos",
+  "action_en": "Lets the toe-lifting tendons glide at the front of the ankle.",
+  "action_es": "Permite que los tendones que suben los dedos se deslicen al frente del tobillo."
+ },
+ "Tendon sheath of extensors carpi radialis": {
+  "name_en": "Tendon sheath of extensor carpi radialis muscles",
+  "name_es": "Vaina tendinosa de los extensores radiales del carpo",
+  "action_en": "Lets the wrist extensor tendons glide on the back of the wrist.",
+  "action_es": "Permite que los tendones extensores de la muñeca se deslicen en su dorso."
+ },
+ "Tendon sheath of flexor digitorum longus": {
+  "name_en": "Tendon sheath of flexor digitorum longus",
+  "name_es": "Vaina tendinosa del flexor largo de los dedos",
+  "action_en": "Lets the toe-curling tendon glide behind the inner ankle.",
+  "action_es": "Permite que el tendón que dobla los dedos se deslice tras el tobillo interno."
+ },
+ "Tendon sheath of flexor hallucis longus": {
+  "name_en": "Tendon sheath of flexor hallucis longus",
+  "name_es": "Vaina tendinosa del flexor largo del dedo gordo",
+  "action_en": "Lets the big-toe flexor tendon glide behind the inner ankle.",
+  "action_es": "Permite que el tendón flexor del dedo gordo se deslice tras el tobillo interno."
+ },
+ "Tendon sheath of tibialis anterior": {
+  "name_en": "Tendon sheath of tibialis anterior",
+  "name_es": "Vaina tendinosa del tibial anterior",
+  "action_en": "Lets the tibialis anterior tendon glide at the front of the ankle.",
+  "action_es": "Permite que el tendón del tibial anterior se deslice al frente del tobillo."
+ },
+ "Tendon sheath of tibialis posterior muscle": {
+  "name_en": "Tendon sheath of tibialis posterior",
+  "name_es": "Vaina tendinosa del tibial posterior",
+  "action_en": "Lets the tibialis posterior tendon glide behind the inner ankle.",
+  "action_es": "Permite que el tendón del tibial posterior se deslice tras el tobillo interno."
+ },
+ "Tensor fasciae latae": {
+  "name_en": "Tensor fasciae latae",
+  "name_es": "Tensor de la fascia lata",
+  "action_en": "Lifts the thigh out to the side and steadies the hip and knee.",
+  "action_es": "Separa el muslo y estabiliza la cadera y la rodilla."
+ },
+ "Teres major muscle": {
+  "name_en": "Teres major",
+  "name_es": "Redondo mayor",
+  "action_en": "Pulls the arm down and back and turns it inward.",
+  "action_es": "Baja el brazo, lo lleva atrás y lo gira hacia adentro."
+ },
+ "Teres minor muscle": {
+  "name_en": "Teres minor",
+  "name_es": "Redondo menor",
+  "action_en": "Turns the arm outward and steadies the shoulder.",
+  "action_es": "Gira el brazo hacia afuera y estabiliza el hombro."
+ },
+ "Thyro-epiglottic part of thyro-arytenoid muscle": {
+  "name_en": "Thyroarytenoid, thyroepiglottic part",
+  "name_es": "Tiroaritenoideo, porción tiroepiglótica",
+  "action_en": "Helps close the entrance of the larynx when swallowing.",
+  "action_es": "Ayuda a cerrar la entrada de la laringe al tragar."
+ },
+ "Thyrohyoid muscle": {
+  "name_en": "Thyrohyoid",
+  "name_es": "Tirohioideo",
+  "action_en": "Pulls the hyoid down or lifts the larynx.",
+  "action_es": "Baja el hioides o eleva la laringe."
+ },
+ "Tibialis anterior muscle": {
+  "name_en": "Tibialis anterior",
+  "name_es": "Tibial anterior",
+  "action_en": "Lifts the front of the foot and turns the sole inward.",
+  "action_es": "Sube la punta del pie y gira la planta hacia adentro."
+ },
+ "Tibialis posterior muscle": {
+  "name_en": "Tibialis posterior",
+  "name_es": "Tibial posterior",
+  "action_en": "Supports the arch and turns the sole inward.",
+  "action_es": "Sostiene el arco y gira la planta hacia adentro."
+ },
+ "Transversalis fascia": {
+  "name_en": "Transversalis fascia",
+  "name_es": "Fascia transversal",
+  "action_en": "Thin layer lining the inside of the abdominal wall.",
+  "action_es": "Capa delgada que recubre el interior de la pared abdominal."
+ },
+ "Transverse arytenoid muscle": {
+  "name_en": "Transverse arytenoid",
+  "name_es": "Aritenoideo transverso",
+  "action_en": "Closes the back of the vocal cords for speaking.",
+  "action_es": "Cierra la parte posterior de las cuerdas vocales para hablar."
+ },
+ "Transverse head of adductor hallucis": {
+  "name_en": "Adductor hallucis, transverse head",
+  "name_es": "Aductor del dedo gordo, cabeza transversa",
+  "action_en": "Pulls the big toe toward the other toes and supports the forefoot.",
+  "action_es": "Acerca el dedo gordo a los otros y sostiene el antepié."
+ },
+ "Transverse head of adductor pollicis": {
+  "name_en": "Adductor pollicis, transverse head",
+  "name_es": "Aductor del pulgar, cabeza transversa",
+  "action_en": "Pulls the thumb toward the palm for a strong pinch.",
+  "action_es": "Lleva el pulgar hacia la palma para pinzar con fuerza."
+ },
+ "Transverse intermuscular septum of leg": {
+  "name_en": "Transverse intermuscular septum of leg",
+  "name_es": "Tabique intermuscular transverso de la pierna",
+  "action_en": "Separates the deep and superficial calf muscles.",
+  "action_es": "Separa los músculos profundos y superficiales de la pantorrilla."
+ },
+ "Transverse part of trapezius muscle": {
+  "name_en": "Trapezius, transverse (middle) part",
+  "name_es": "Trapecio, porción transversa (media)",
+  "action_en": "Pulls the shoulder blades together.",
+  "action_es": "Junta las escápulas."
+ },
+ "Transversus abdominis muscle": {
+  "name_en": "Transversus abdominis",
+  "name_es": "Transverso del abdomen",
+  "action_en": "Draws the belly in and supports the lower back.",
+  "action_es": "Mete el abdomen y da soporte a la zona lumbar."
+ },
+ "Transversus thoracis muscle": {
+  "name_en": "Transversus thoracis",
+  "name_es": "Transverso del tórax",
+  "action_en": "Pulls the front ribs down when breathing out.",
+  "action_es": "Baja las costillas anteriores al espirar."
+ },
+ "Trochanteric bursa of gluteus maximus muscle": {
+  "name_en": "Trochanteric bursa of gluteus maximus",
+  "name_es": "Bursa trocantérea del glúteo mayor",
+  "action_en": "Cushions the gluteus maximus over the outer hip bone.",
+  "action_es": "Amortigua el glúteo mayor sobre el trocánter mayor."
+ },
+ "Trochanteric bursa of gluteus medius muscle": {
+  "name_en": "Trochanteric bursa of gluteus medius",
+  "name_es": "Bursa trocantérea del glúteo medio",
+  "action_en": "Cushions the gluteus medius tendon at the outer hip.",
+  "action_es": "Amortigua el tendón del glúteo medio en el lado de la cadera."
+ },
+ "Trochanteric bursa of gluteus minimus muscle": {
+  "name_en": "Trochanteric bursa of gluteus minimus",
+  "name_es": "Bursa trocantérea del glúteo menor",
+  "action_en": "Cushions the gluteus minimus tendon at the front of the outer hip.",
+  "action_es": "Amortigua el tendón del glúteo menor en el trocánter mayor."
+ },
+ "Trochlea of superior oblique muscle": {
+  "name_en": "Trochlea of superior oblique",
+  "name_es": "Tróclea del oblicuo superior",
+  "action_en": "Pulley in the eye socket that redirects the superior oblique tendon.",
+  "action_es": "Polea en la órbita que redirige el tendón del oblicuo superior."
+ },
+ "Ulnar head of extensor carpi ulnaris": {
+  "name_en": "Extensor carpi ulnaris, ulnar head",
+  "name_es": "Extensor cubital del carpo, cabeza cubital",
+  "action_en": "Extends the wrist and tilts the hand toward the little finger.",
+  "action_es": "Extiende la muñeca y lleva la mano hacia el meñique."
+ },
+ "Ulnar head of flexor carpi ulnaris": {
+  "name_en": "Flexor carpi ulnaris, ulnar head",
+  "name_es": "Flexor cubital del carpo, cabeza cubital",
+  "action_en": "Bends the wrist and tilts the hand toward the little finger.",
+  "action_es": "Flexiona la muñeca y lleva la mano hacia el meñique."
+ },
+ "Vastus intermedius muscle": {
+  "name_en": "Vastus intermedius",
+  "name_es": "Vasto intermedio",
+  "action_en": "Straightens the knee.",
+  "action_es": "Extiende la rodilla."
+ },
+ "Vastus lateralis muscle": {
+  "name_en": "Vastus lateralis",
+  "name_es": "Vasto lateral (vasto externo)",
+  "action_en": "Straightens the knee.",
+  "action_es": "Extiende la rodilla."
+ },
+ "Vastus medialis muscle": {
+  "name_en": "Vastus medialis",
+  "name_es": "Vasto medial (vasto interno)",
+  "action_en": "Straightens the knee and helps keep the kneecap on track.",
+  "action_es": "Extiende la rodilla y ayuda a guiar la rótula."
+ },
+ "Ventral parts of lateral intertransversarii lumborum muscles": {
+  "name_en": "Lateral lumbar intertransversarii, ventral parts",
+  "name_es": "Intertransversos laterales lumbares, porciones ventrales",
+  "action_en": "Bend the low back to the side and steady the vertebrae.",
+  "action_es": "Inclinan la zona lumbar al lado y estabilizan las vértebras."
+ },
+ "Zygomaticus major muscle": {
+  "name_en": "Zygomaticus major",
+  "name_es": "Cigomático mayor",
+  "action_en": "Pulls the mouth corners up and out to smile.",
+  "action_es": "Lleva las comisuras hacia arriba y afuera para sonreír."
+ },
+ "Zygomaticus minor muscle": {
+  "name_en": "Zygomaticus minor",
+  "name_es": "Cigomático menor",
+  "action_en": "Lifts the upper lip.",
+  "action_es": "Eleva el labio superior."
+ }
+}

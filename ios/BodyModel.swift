@@ -5,15 +5,17 @@
 //  Created by Deiby Mejia Ruiz on 19/12/26.
 //
 //  The 3D body of the pain map, drawn by the phone itself: Resources/Anatomy/body.kbody (exported from the
-//  web's body.glb by kinesia-web/scripts/export-native-body.mjs) and the names of its pieces in en and es
-//  (anatomy.json). Model: BodyParts3D, © The Database Center for Life Science, CC BY 4.0, modified.
+//  web's body.glb by kinesia-web/scripts/export-native-body.mjs) and what each piece is, in en and es
+//  (anatomy.json, from kinesia-web/scripts/zanatomy). Since 20/12/26 the whole body but the skin is Z-Anatomy
+//  (CC BY-SA 4.0): muscles, fascia, bones, ligaments, nerves and brain. Skin zones: BodyParts3D, © The Database
+//  Center for Life Science, CC BY 4.0, modified. Marks saved before then name pieces by older keys: `resolve`.
 //
 
 import Foundation
 import SceneKit
 
 nonisolated enum BodyLayer: String, CaseIterable, Identifiable {
-    case skin, muscle, bone
+    case skin, muscle, joint, nerve, bone
     var id: Self { self }
 }
 
@@ -31,26 +33,44 @@ nonisolated enum BodyAnatomy {
         struct Text: Decodable { let name: String; let side: String?; let action: String? }
         let en: Text
         let es: Text
-        /// Muscles only: 1 superficial, 2 middle, 3 deep.
+        /// Muscles only: 0 fascia or bursa, 1 superficial, 2 middle, 3 deep.
         let depth: Int?
     }
 
-    private static let entries: [String: Entry] = {
+    private struct File: Decodable {
+        let pieces: [String: Entry]
+        /// Old `<layer>:<key>` → the one that took its place, e.g. `muscle:biceps` → `muscle:longHeadOfBicepsBrachii`.
+        let aliases: [String: String]
+    }
+
+    private static let file: File = {
         guard let url = Bundle.main.url(forResource: "anatomy", withExtension: "json"),
-              let data = try? Data(contentsOf: url) else { return [:] }
-        return (try? JSONDecoder().decode([String: Entry].self, from: data)) ?? [:]
+              let data = try? Data(contentsOf: url),
+              let file = try? JSONDecoder().decode(File.self, from: data) else { return File(pieces: [:], aliases: [:]) }
+        return file
     }()
+    private static var entries: [String: Entry] { file.pieces }
+
+    /// The piece a node names today: itself, or for a mark saved before 20/12/26 the piece that took its place.
+    static func resolve(_ node: String) -> String {
+        if entries[node] != nil { return node }
+        let parts = node.split(separator: ":", omittingEmptySubsequences: false)
+        guard parts.count == 3, let to = file.aliases["\(parts[0]):\(parts[1])"] else { return node }
+        return "\(to):\(parts[2])"
+    }
 
     private static var spanish: Bool { Locale.current.language.languageCode?.identifier == "es" }
 
     static func info(_ node: String) -> BodyPieceInfo? {
-        guard let entry = entries[node] else { return nil }
+        guard let entry = entries[resolve(node)] else { return nil }
         let text = spanish ? entry.es : entry.en
         return BodyPieceInfo(name: text.name, side: text.side, action: text.action)
     }
 
-    /// How deep a muscle lies, from the skin in: 1 superficial, 2 middle, 3 deep. 0 for anything that isn't a muscle.
+    /// How deep a muscle lies, from the skin in: 1 superficial, 2 middle, 3 deep. 0 for fascia, bursae and anything
+    /// that isn't a muscle.
     static func depth(of node: String) -> Int {
+        let node = resolve(node)
         guard layer(of: node) == .muscle else { return 0 }
         return entries[node]?.depth ?? 1
     }
@@ -78,7 +98,7 @@ nonisolated struct BodyPiece {
 }
 
 nonisolated enum BodyModel {
-    /// Read once and kept: 345 pieces, about 110,000 vertices.
+    /// Read once and kept: 1,677 pieces, about 500,000 vertices.
     static let pieces: [BodyPiece] = load()
 
     private static func load() -> [BodyPiece] {

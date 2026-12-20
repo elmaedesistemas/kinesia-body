@@ -13,10 +13,9 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { ArrowLeft, EyeOff, Focus, Minus, Plus, RotateCcw, Trash2, X } from "lucide-react";
 import { savePainMap, deletePainMap } from "@/app/(panel)/pain-actions";
-import { ANATOMY_CREDIT, ANATOMY_CREDIT_URL, LAYERS, PEELS, peelDepth, pieceInfo, ZANATOMY_CREDIT, ZANATOMY_CREDIT_URL, type Layer, type Peel } from "@/lib/anatomy";
+import { ANATOMY_CREDIT, ANATOMY_CREDIT_URL, BODY_PIECES, LAYERS, PEELS, peelDepth, pieceInfo, ZANATOMY_CREDIT, ZANATOMY_CREDIT_URL, type Layer, type Peel } from "@/lib/anatomy";
 import { formatDateTime, formatShortDate } from "@/lib/format";
 import { MAX_MARKS, PAIN_QUALITIES, earlierIntensity, painColor, type PainMap, type PainMark, type PainQuality } from "@/lib/painMap";
-import { BODY_PIECES } from "@/lib/bodyPieces";
 import { DateLine, Segmented, Views, chip, mainButton, textButton } from "../studio/ui";
 import type { BodyPoint, BodyView } from "./BodyViewer";
 
@@ -215,7 +214,7 @@ export function PainMapEditor({
                   Marcar dolor aquí
                 </button>
               )}
-              {info.layer === "muscle" && (
+              {(info.layer === "muscle" || info.layer === "nerve" || info.layer === "joint") && (
                 <button type="button" className={textButton} aria-pressed={isolated === point.node} onClick={() => isolate(isolated === point.node ? null : point.node)}>
                   <Focus className="size-4" /> {isolated === point.node ? "Ver todo" : "Aislar"}
                 </button>
@@ -301,7 +300,7 @@ export function PainMapEditor({
       </div>
 
       {/* Over the body: what is seen and from where. Only the controls take touches: the rest goes to the body. */}
-      <div className="pointer-events-none absolute top-3 right-3 z-20 flex flex-col items-end gap-2 *:pointer-events-auto sm:top-6 sm:right-6">
+      <div className="pointer-events-none absolute top-3 right-3 left-3 z-20 flex flex-col items-end gap-2 *:pointer-events-auto sm:top-6 sm:right-6 sm:left-auto">
         <Segmented label="Capa" options={LAYERS} value={layer} onChange={changeLayer} />
         {layer === "muscle" && !isolated && <Segmented label="Músculos que se ven" options={PEELS} value={peel} onChange={setPeel} />}
         {isolated && (

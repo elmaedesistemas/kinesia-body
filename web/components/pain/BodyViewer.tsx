@@ -11,7 +11,7 @@ import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
-import { muscleDepth, type Layer } from "@/lib/anatomy";
+import { muscleDepth, resolveNode, type Layer } from "@/lib/anatomy";
 import { painColor, type PainMark } from "@/lib/painMap";
 import { openStudio, xrayMaterial } from "../studio/scene";
 
@@ -21,14 +21,16 @@ export type BodyPoint = { node: string; x: number; y: number; z: number };
 const CENTER = new THREE.Vector3(0, 0.79, 0.09);
 const DISTANCE = 3.75;
 const DIRECTIONS: Record<BodyView, [number, number, number]> = { front: [0, 0, 1], back: [0, 0, -1], right: [-1, 0, 0], left: [1, 0, 0] };
-const CLAY: Record<Layer, string> = { skin: "#a8a6a2", muscle: "#a3a19d", bone: "#cfcac0" };
-const TENDONS = new Set(["iliotibialTract", "achillesTendon"]);
+/** Clay; ligaments in a pale shade of the app's teal and nerves in gold, so the layers read apart. */
+const CLAY: Record<Layer, string> = { skin: "#a8a6a2", muscle: "#a3a19d", bone: "#cfcac0", joint: "#8fc7bd", nerve: "#d8c483" };
+const TENDON = "#c4c0b8";
 const SELECTED = new THREE.Color("#7fe9da");
 
 /** Grey clay. Neighbouring muscles are slightly lighter or darker, so their edges can be told apart. */
 function baseColor(node: string): THREE.Color {
   const [layer, key] = node.split(":") as [Layer, string];
-  if (TENDONS.has(key)) return new THREE.Color("#c4c0b8");
+  // Tendons, fascia and bursae are paler than the muscle around them.
+  if (layer === "muscle" && (key === "iliotibialTract" || /[Tt]endon/.test(key) || muscleDepth(node) === 0)) return new THREE.Color(TENDON);
   const color = new THREE.Color(CLAY[layer]);
   if (layer === "muscle") {
     const hash = [...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 997, 7);
@@ -139,7 +141,8 @@ export function BodyViewer({
     const group = new THREE.Group();
     scene.add(group);
 
-    const focus = (node: string): BodyPoint | null => {
+    const focus = (asked: string): BodyPoint | null => {
+      const node = resolveNode(asked);
       const mesh = pieces.get(node);
       if (!mesh) return null;
       const box = new THREE.Box3().setFromObject(mesh);
@@ -177,28 +180,42 @@ export function BodyViewer({
     scene.add(glow);
 
     /** What is shown and in which color. */
-    const paint = ({ layer, hidden, selected, marks, peel, isolated }: Look) => {
+    const paint = ({ layer, hidden, selected: chosenNode, marks, peel, isolated: isolatedNode }: Look) => {
+      // Marks and links saved before 20/12/26 name pieces by older keys.
+      const selected = chosenNode && resolveNode(chosenNode);
+      const isolated = isolatedNode && resolveNode(isolatedNode);
       const pain = new Map<string, number>();
-      for (const m of marks) pain.set(m.node, Math.max(pain.get(m.node) ?? 0, m.intensity));
+      for (const m of marks) {
+        const node = resolveNode(m.node);
+        pain.set(node, Math.max(pain.get(node) ?? 0, m.intensity));
+      }
       const alone = isolated && pieces.has(isolated) ? isolated : null;
       for (const [node, mesh] of pieces) {
         const own = node.split(":")[0] as Layer;
+        // What is drawn: solid (touchable), as glass (seen, not touched) or not at all.
+        let look: "solid" | "glass" | "faint" | "none";
         if (alone) {
-          // The chosen muscle and the bones stay solid; the other muscles are an outline you can't touch.
-          const outline = own === "muscle" && node !== alone;
-          mesh.visible = own !== "skin";
-          mesh.material = outline ? faint : solid.get(node)!;
-          mesh.userData.touchable = mesh.visible && !outline;
-          if (outline || !mesh.visible) continue;
-        } else {
-          const xray = layer === "bone" && own === "skin";
-          // Peeled layers go, except the piece chosen: it stays in sight.
+          // The chosen piece stays solid, the others of its layer turn into an outline; the bones stay, except
+          // around a nerve, where they would hide it.
+          const kind = alone.split(":")[0];
+          look = node === alone ? "solid"
+            : own === kind ? (kind === "muscle" && muscleDepth(node) === 0 ? "none" : "faint")
+            : own === "bone" ? (kind === "nerve" ? "faint" : "solid")
+            : "none";
+        } else if (own === layer) {
+          // Peeled muscle layers go (fascia and bursae unless asked for), except the piece chosen.
           const peeled = own === "muscle" && muscleDepth(node) <= peel && node !== selected;
-          mesh.visible = xray || (!hidden.has(node) && !peeled && (own === layer || (layer === "muscle" && own === "bone")));
-          mesh.material = xray ? ghost : solid.get(node)!;
-          mesh.userData.touchable = mesh.visible && !xray;
-          if (xray) continue;
+          look = hidden.has(node) || peeled ? "none" : "solid";
+        } else if (own === "bone") {
+          // Muscles and joints sit on the skeleton; nerves are seen through it (the brain inside the skull).
+          look = layer === "muscle" || layer === "joint" ? (hidden.has(node) ? "none" : "solid") : layer === "nerve" ? "faint" : "none";
+        } else {
+          look = layer === "bone" && own === "skin" ? "glass" : "none";
         }
+        mesh.visible = look !== "none";
+        mesh.material = look === "glass" ? ghost : look === "faint" ? faint : solid.get(node)!;
+        mesh.userData.touchable = look === "solid";
+        if (look !== "solid") continue;
         const color = baseColor(node);
         // Skin zones are large: there only the point is colored, not the whole abdomen.
         const intensity = pain.get(node);

@@ -15,11 +15,12 @@ export const textButton = `inline-flex items-center gap-1.5 rounded-full py-2 te
 /** One choice among a few, as a pill. */
 export function Segmented<T extends string>({ label, options, value, onChange }: { label: string; options: { key: T; label: string }[]; value: T; onChange: (key: T) => void }) {
   return (
-    <div className="flex rounded-full bg-white/[0.07] p-1 backdrop-blur-md" role="group" aria-label={label}>
+    // On a phone the row may be wider than the screen: it scrolls sideways instead of being cut.
+    <div className="flex max-w-full overflow-x-auto rounded-full bg-white/[0.07] p-1 [scrollbar-width:none] backdrop-blur-md" role="group" aria-label={label}>
       {options.map((o) => (
         <button
           key={o.key} type="button" aria-pressed={value === o.key} onClick={() => onChange(o.key)}
-          className={`rounded-full px-3.5 py-1.5 text-sm font-medium transition ${focus} ${value === o.key ? "bg-primary text-white" : "text-white/75 hover:text-white"}`}
+          className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] font-medium whitespace-nowrap transition sm:px-3.5 sm:text-sm ${focus} ${value === o.key ? "bg-primary text-white" : "text-white/75 hover:text-white"}`}
         >
           {o.label}
         </button>
