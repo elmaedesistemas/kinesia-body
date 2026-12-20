@@ -15,9 +15,9 @@ here, and the code that draws it, are shared under the same licence. The rest of
 | `model/body.glb` | The body as glTF (meshopt compression, quantized positions). 360 pieces named `<layer>:<key>:<side>`, layers `skin`, `muscle`, `bone`, sides `left`, `right`, `center`. Meters: x to the patient's left, y up, z to the front. |
 | `model/body.kbody` | The same body in a plain binary the phones read without a glTF library (format in `web/scripts/export-native-body.mjs`). |
 | `model/anatomy.json` | Name, side and main action of every piece, in English and Spanish. |
-| `model/face.kface` | The face for the phones: the ICT-FaceKit head and its movements, with Z-Anatomy's face muscles, facial and trigeminal nerves and skull bones tied to the skin, so they move with it (format in `ios/FaceModel.swift`). Centimeters, same axes. |
+| `model/face.kface` | The face for the web and the phones: the ICT-FaceKit head and its movements, with Z-Anatomy's face muscles, facial and trigeminal nerves and skull bones tied to the skin, so they move with it (format in `ios/FaceModel.swift` and `web/lib/faceModel.ts`; the web serves it gzipped). Centimeters, same axes. |
 | `model/faceAnatomy.json` | What each piece of the face is and does, and which work in each movement, in English and Spanish. |
-| `web/` | The viewer in three.js and the pain map screen (Next.js / React). |
+| `web/` | The viewers in three.js, the pain map screen and the face screen (Next.js / React). |
 | `web/scripts/` | How the model is built: BodyParts3D → `build-anatomy.mjs`; muscles BodyParts3D lacks, from Z-Anatomy, placed on its skeleton → `zanatomy-muscles.py` (Blender) and `add-zanatomy-muscles.mjs`; native export → `export-native-body.mjs`; the face → `face/`. |
 | `ios/` | The native viewers in SceneKit and the pain map and face screens (SwiftUI). |
 
