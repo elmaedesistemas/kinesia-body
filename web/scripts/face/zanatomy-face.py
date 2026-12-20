@@ -4,21 +4,22 @@
 #
 # Created by Deiby Mejia Ruiz on 19/12/26.
 #
-# Exports Z-Anatomy's face muscles, nerves and skull bones, aligned by ICP on the skull to Kinesia's
-# body (BodyParts3D). Runs inside Blender with Z-Anatomy's Startup.blend.
+# Exports every piece of Z-Anatomy's head and neck (muscles, bones, teeth and cartilages, the jaw joint and
+# ligaments, and the cranial nerves as curves), aligned by ICP on the skull to the skull of Kinesia's earlier body
+# (BodyParts3D), where the ICT-FaceKit head was fitted. Since 20/12/26 every piece is exported on its own, as in the
+# full body (scripts/zanatomy), not merged. Runs inside Blender with Z-Anatomy's Startup.blend.
 #
-# The native 3D face (iOS face.kface), in three steps:
+# The native 3D face (face.kface), in three steps:
 #   1. node scripts/face/dump-hair.mjs . /tmp/hair.json  (the web's brows and lashes, with how they move)
 #   2. Blender -b --disable-autoexec --factory-startup Z-Anatomy/Startup.blend --python scripts/face/zanatomy-face.py --
-#        <body.kbody> <body fit .A.npy from zanatomy-muscles.py> /tmp/zface   (Z-Anatomy's face muscles, nerves and bones, aligned to our skull)
+#        <earlier body.kbody, before 20/12/26> <body fit .A.npy from zanatomy-muscles.py> /tmp/zface
 #   3. Blender -b --factory-startup --python-expr "import sys; sys.argv=['x', 'scripts/face', 'public/anatomy/head.bin',
 #        '/tmp/zface.json', '/tmp/hair.json', 'face.kface']; exec(open('scripts/face/build-face.py').read())"
+# Then python3 scripts/face/make-face-anatomy.py /tmp/zface.json src/lib/faceAnatomy.json (names, actions, nerves).
 # Z-Anatomy is CC BY-SA 4.0 (versions before 2027): the result is shared in the public kinesia-body repo.
 #
 
-# Aligns Z-Anatomy's head to Kinesia's body skull (BodyParts3D) and exports the face muscles and nerve curves,
-# in the body's coordinates (meters, y up, z front, x to the person's left).
-import bpy, bmesh, sys, json, struct
+import bpy, bmesh, sys, json, struct, re
 import numpy as np
 from mathutils.kdtree import KDTree
 from mathutils import Vector
@@ -85,20 +86,25 @@ for it in range(60):
 
 def place(p): return p @ A[:3, :3].T + A[:3, 3]
 
-MUSCLES = {
-    "frontalis": ["Frontalis muscle"], "corrugator": ["Corrugator supercilii"], "procerus": ["Procerus muscle"],
-    "orbicularisOculi": ["Orbital part of orbicularis oculi", "Palpebral part of orbicularis oculi"],
-    "nasalis": ["Nasalis muscle", "Depressor septi nasi"], "levatorLabii": ["Levator labii superioris"],
-    "zygomaticusMinor": ["Zygomaticus minor muscle"], "zygomaticusMajor": ["Zygomaticus major muscle"],
-    "levatorAnguli": ["Levator anguli oris"], "risorius": ["Risorius muscle"], "orbicularisOris": ["Orbicularis oris muscle"],
-    "depressorAnguli": ["Depressor anguli oris"], "depressorLabii": ["Depressor labii inferioris"], "mentalis": ["Mentalis muscle"],
-    "platysma": ["Platysma"], "masseter": ["Superficial part of masseter", "Deep part of masseter"], "temporalis": ["Temporalis muscle"], "sternocleidomastoid": ["Sternocleidomastoid muscle"],
-}
-TARGET = {"platysma": 1800, "temporalis": 1600, "frontalis": 1600}
+parents = {ch.name: p.name for p in bpy.data.collections for ch in p.children}
+def system(o):
+    """The first character of its top collection: 1 skeleton, 3 joints, 4 muscles, 7 nervous system."""
+    c = o.users_collection[0] if o.users_collection else None
+    while c is not None and c.name in parents: c = bpy.data.collections[parents[c.name]]
+    return c.name[:1] if c else ""
+
+# Left out: fascia (they would hide the muscles), air spaces, the inner ear and the eyeball, and the brain.
+SKIP = re.compile(r"fascia|Fascia|aponeurosis|Common tendinous ring|Trochlea of|Sinus of|cells of ethmoid|Incus|Malleus|Stapes|"
+                  r"Cochle|Vestibul|Central canal|root of trigeminal|eyeball|Cornea|Iris|Lens|Retina|Sclera|Vitreous|lacrimal gland|"
+                  r"Ciliary|Suspensory|Tympanic|Auditory")
+# Above the shoulders: the face model is cut at the root of the neck.
+LOW = 1.40
+KEEP_LOW = {"Platysma", "Sternocleidomastoid muscle"}
 
 def mesh_of(o, target):
     dg = bpy.context.evaluated_depsgraph_get()
     bm = bmesh.new(); bm.from_object(o, dg); bm.transform(o.matrix_world)
+    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5)
     bmesh.ops.triangulate(bm, faces=bm.faces[:])
     if len(bm.verts) > target:
         me = bpy.data.meshes.new("tmp"); bm.to_mesh(me); bm.free()
@@ -112,38 +118,6 @@ def mesh_of(o, target):
     bm.free()
     return place(to_body(v)), f
 
-result = {"muscles": {}, "nerves": {}}
-for key, names in MUSCLES.items():
-    for suffix, side in ((".l", "left"), (".r", "right")):
-        vs, fs, off = [], [], 0
-        for n in names:
-            o = bpy.data.objects.get(n + suffix)
-            if not o: print("missing", n + suffix); continue
-            v, f = mesh_of(o, TARGET.get(key, 1200))
-            vs.append(v); fs += [[a + off for a in t] for t in f]; off += len(v)
-        result["muscles"][f"{key}:{side}"] = {"positions": np.concatenate(vs).round(6).tolist(), "faces": fs}
-
-BONES = {
-    "frontalBone": ["Frontal bone"], "parietalBone": ["Parietal bone.l", "Parietal bone.r"], "occipitalBone": ["Occipital bone"],
-    "temporalBone": ["Temporal bone.l", "Temporal bone.r"], "sphenoidBone": ["Sphenoid bone"], "zygomaticBone": ["Zygomatic bone.l", "Zygomatic bone.r"],
-    "maxilla": ["Maxilla.l", "Maxilla.r"], "nasalBone": ["Nasal bone.l", "Nasal bone.r"], "lacrimalBone": ["Lacrimal bone.l", "Lacrimal bone.r"],
-    "mandible": ["Mandible"], "hyoid": ["Hyoid bone"], "atlas": ["Atlas (C1)"], "axis": ["Axis (C2)"], "c3": ["Vertebra C3"],
-}
-BONE_TARGET = {"frontalBone": 1800, "parietalBone": 1100, "occipitalBone": 1500, "temporalBone": 1500, "sphenoidBone": 1600, "maxilla": 1300,
-               "mandible": 3000, "zygomaticBone": 500, "nasalBone": 150, "lacrimalBone": 120, "hyoid": 400, "atlas": 600, "axis": 600, "c3": 600}
-result["bones"] = {}
-for key, names in BONES.items():
-    vs, fs, off = [], [], 0
-    for n in names:
-        o = bpy.data.objects.get(n)
-        if not o: print("missing", n); continue
-        v, f = mesh_of(o, BONE_TARGET[key] // len(names))
-        vs.append(v); fs += [[a + off for a in t] for t in f]; off += len(v)
-    result["bones"][key] = {"positions": np.concatenate(vs).round(6).tolist(), "faces": fs}
-for n in ["Sternocleidomastoid muscle", "Masseter muscle"]:
-    for suffix in (".l", ".r"):
-        print("has", n + suffix, bool(bpy.data.objects.get(n + suffix)))
-
 def spline_points(o, s):
     m = o.matrix_world
     if s.type == "BEZIER":
@@ -154,17 +128,33 @@ def spline_points(o, s):
         return pts
     return [tuple(m @ Vector(p.co[:3])) for p in s.points]
 
-for n in ["Facial nerve (VII)", "Ophthalmic nerve", "Maxillary nerve", "Mental nerve", "Buccal nerve", "Trigeminal nerve (V)",
-          "Anterior division of mandibular nerve", "Posterior division of mandibular nerve"]:
-    for suffix, side in ((".l", "left"), (".r", "right")):
-        o = bpy.data.objects.get(n + suffix)
-        if not o: print("missing", n + suffix); continue
-        lines = []
-        for s in o.data.splines:
-            p = spline_points(o, s)
-            if len(p) >= 2: lines.append(place(to_body(np.array(p))).round(6).tolist())
-        result["nerves"][f"{n}:{side}"] = lines
+def budget(name, system, count):
+    """Vertices kept: big expression and jaw muscles and skull bones finer, teeth and small cartilages coarse."""
+    if system == "4": return 1800 if re.search(r"Platysma|Temporalis|Frontalis|Sternocleido|Occipitalis", name) else 1200 if count > 800 else 600
+    if re.search(r"tooth|incisor|canine|premolar|cartilage", name): return 160
+    if re.search(r"Mandible|Frontal bone|Occipital bone|Sphenoid|Temporal bone|Maxilla", name): return 1800
+    return 700
+
+result = {"pieces": []}
+for o in bpy.data.objects:
+    n = o.name; s = system(o)
+    if s not in ("1", "3", "4", "7") or o.type not in ("MESH", "CURVE"): continue
+    if n.startswith("(") or re.search(r"\.[ijtg]$", n) or re.search(r"\.\d{3}$", n) or SKIP.search(n): continue
+    side = "left" if n.endswith(".l") else "right" if n.endswith(".r") else None
+    base = n[:-2] if side else n
+    if o.type == "CURVE":
+        if s != "7": continue
+        lines = [place(to_body(np.array(p))) for sp in o.data.splines if len(p := spline_points(o, sp)) >= 2]
+        if not lines or np.concatenate(lines)[:, 1].mean() < LOW: continue
+        result["pieces"].append({"name": base, "system": s, "side": side, "lines": [l.round(6).tolist() for l in lines]})
+        continue
+    if s == "7" or len(o.data.vertices) <= 30: continue
+    v = world(o) @ A[:3, :3].T + A[:3, 3]
+    if v[:, 1].mean() < LOW and base not in KEEP_LOW: continue
+    p, f = mesh_of(o, budget(base, s, len(o.data.vertices)))
+    result["pieces"].append({"name": base, "system": s, "side": side, "positions": p.round(6).tolist(), "faces": f})
 
 np.save(out + ".A.npy", A)
 json.dump(result, open(out + ".json", "w"))
-print("muscles", len(result["muscles"]), "nerves", {k: len(v) for k, v in result["nerves"].items()})
+import collections
+print("EXPORTED", collections.Counter((q["system"], "lines" in q) for q in result["pieces"]))

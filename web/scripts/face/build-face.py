@@ -4,7 +4,8 @@
 #
 # Created by Deiby Mejia Ruiz on 19/12/26.
 #
-# Builds face.kface: the ICT-FaceKit head and its movements, the brows, and the Z-Anatomy pieces tied
+# Builds face.kface: the ICT-FaceKit head and its movements, the brows, and every Z-Anatomy piece of the head
+# (muscles, bones, teeth, cartilages, the jaw joint, ligaments, cranial nerves; since 20/12/26 each on its own) tied
 # to the skin so they move with each movement. Runs with Blender's Python (numpy, mathutils).
 #
 # The native 3D face (iOS face.kface), in three steps:
@@ -21,6 +22,7 @@ sys.path.insert(0, sys.argv[1])
 import numpy as np
 from mathutils.kdtree import KDTree
 from facefit_common import read_head, head_matrix, vertex_normals
+from face_pieces import key_of, layer_of, follow_of, label_points, RADIUS
 
 HEAD_BIN, ZFACE, HAIR, OUT = sys.argv[2:6]
 h, rest, tris, move_idx, move_by = read_head(HEAD_BIN)
@@ -101,19 +103,12 @@ add("head", "skin", None, rest, tris, head_moves, parts=parts, measured=h["measu
 hair_rest = np.array(hair["rest"]).reshape(-1, 3)
 add("hair", "skin", None, hair_rest, hair["faces"], [(m["id"], m["side"], np.array(m["index"], dtype=np.int64), np.array(m["by"]).reshape(-1, 3)) for m in hair["moves"]])
 
-# --- muscles
-FOLLOW = {"masseter": 0.25, "temporalis": 0.2, "sternocleidomastoid": 0.3}
-for key, m in sorted(z["muscles"].items()):
-    name, side = key.split(":")
-    p = H(np.array(m["positions"])); f = m["faces"]
-    if name in ("platysma", "sternocleidomastoid"): p, f = crop(p, f, -17.6)
-    tuck(p)
-    ids, ws = bind(p, FOLLOW.get(name, 1.0))
-    add(name, "muscle", side, p, f, moves_of(ids, ws))
+# --- every Z-Anatomy piece of the head, on its own (face_pieces.py says what each one is)
+CROP = -17.6  # the root of the neck, where the head model ends
+pieces = {}
 
-# --- bones: pushed under the skin where they would show through, as in the web
-for key, m in sorted(z["bones"].items()):
-    p = H(np.array(m["positions"]))
+def bone_under_skin(p):
+    """Bones pushed under the skin where they would show through, as in the web."""
     for k, q in enumerate(p):
         if q[1] < -9: continue
         d, i = depth_of(q)
@@ -122,31 +117,7 @@ for key, m in sorted(z["bones"].items()):
         temple = e((abs(s[0]) - 5.6) / 1.2) * e((s[1] - 0.5) / 2) * e((10.5 - s[1]) / 3)
         over = d + 0.5 + temple * 0.45
         if over > 0: p[k] = q - normals[i] * over
-    add(key, "bone", None, p, m["faces"])
 
-# --- nerves: Z-Anatomy's curves, sorted into the branches the app names, made into tubes
-def facial_branch(end):
-    x, y, zz = abs(end[0]), end[1], end[2]
-    if zz < 3.2 and y > -1.5: return "facialTrunk"
-    if y > 3.5: return "temporal"
-    if y > 0.5: return "zygomatic"
-    if y > -4: return "buccal"
-    return "marginal" if zz > 5 else "cervical"
-
-def label_points(nerve, j, line):
-    end = line[-1]
-    if nerve == "Facial nerve (VII)":
-        b = facial_branch(end)
-        return ["facialTrunk" if (q[2] < 3.2 and q[1] > -1.5) else b for q in line]
-    if nerve == "Ophthalmic nerve":
-        return ["supraorbital" if (j > 0 or q[2] > 8.8) else "trigeminal" for q in line]
-    if nerve == "Maxillary nerve":
-        return ["infraorbital" if (j > 0 or q[2] > 8.0) else "trigeminal" for q in line]
-    if nerve == "Mental nerve": return ["mental"] * len(line)
-    return ["trigeminal"] * len(line)
-
-# Thick enough to tell apart on a phone: real nerves are 1–3 mm, these are drawn a little wider.
-RADIUS = {"facialTrunk": 0.22, "trigeminal": 0.16, "temporal": 0.13, "zygomatic": 0.13, "buccal": 0.13, "marginal": 0.13, "cervical": 0.13}
 def tube(line, r, sides=8):
     # Even steps, then a ring around each point, carried along without twisting.
     seg = np.linalg.norm(np.diff(line, axis=0), axis=1); s = np.concatenate([[0], np.cumsum(seg)])
@@ -171,28 +142,43 @@ def tube(line, r, sides=8):
                 faces += [[i0 + a, i0 + b, i1 + b], [i0 + a, i1 + b, i1 + a]]
     return np.array(verts), faces
 
-pieces = {}
-for key, lines in z["nerves"].items():
-    nerve, side = key.split(":")
-    for j, line in enumerate(lines):
-        line = H(np.array(line))
-        labels = label_points(nerve, j, line)
-        start = 0
-        for k in range(1, len(line) + 1):
-            if k == len(line) or labels[k] != labels[start]:
-                run = line[start:min(k + 1, len(line))]
-                lab = labels[start]
-                r = RADIUS.get(lab, 0.1) * (1 if len(run) > 20 else 0.75)
-                v, f = tube(run, r)
-                if v is not None:
-                    acc = pieces.setdefault((lab, side), ([], []))
-                    off = sum(len(x) for x in acc[0]); acc[0].append(v); acc[1].extend([[a + off for a in t] for t in f])
-                start = k
-for (lab, side), (vs, fs) in sorted(pieces.items()):
+nerve_runs = {}
+for piece in sorted(z["pieces"], key=lambda q: (q["system"], q["name"], q["side"] or "")):
+    name, system, side = piece["name"], piece["system"], piece["side"]
+    if "lines" in piece:
+        for j, line in enumerate(piece["lines"]):
+            line = H(np.array(line))
+            keep = line[:, 1] > CROP
+            if keep.sum() < 2: continue
+            line = line[keep]
+            labels = label_points(name, j, line)
+            start = 0
+            for k in range(1, len(line) + 1):
+                if k == len(line) or labels[k] != labels[start]:
+                    run = line[start:min(k + 1, len(line))]
+                    lab = labels[start]
+                    v, f = tube(run, RADIUS.get(lab, 0.12) * (1 if len(run) > 20 else 0.75))
+                    if v is not None:
+                        acc = nerve_runs.setdefault((lab, side), ([], []))
+                        off = sum(len(x) for x in acc[0]); acc[0].append(v); acc[1].extend([[a + off for a in t] for t in f])
+                    start = k
+        continue
+    key = key_of(name, system); layer = layer_of(system)
+    p, f = crop(H(np.array(piece["positions"])), piece["faces"], CROP)
+    if len(f) < 4: continue
+    if layer == "muscle":
+        tuck(p)
+        follow = follow_of(key)
+        add(key, "muscle", side, p, f, moves_of(*bind(p, follow)) if follow else ())
+    else:
+        bone_under_skin(p)
+        add(key, "bone", side, p, f, **({"joint": True} if system == "3" else {}))
+
+for (lab, side), (vs, fs) in sorted(nerve_runs.items(), key=lambda kv: (kv[0][0], kv[0][1] or "")):
     p = np.concatenate(vs)
     tuck(p, 0.08)
-    ids, ws = bind(p, 1.0)
-    add(lab, "nerve", side, p, fs, moves_of(ids, ws))
+    follow = follow_of(lab)
+    add(lab, "nerve", side, p, fs, moves_of(*bind(p, follow)) if follow else ())
 
 # --- write: "KFC1", u32 header length, JSON header, then each group's arrays, every one on a 4-byte boundary
 blob = bytearray()

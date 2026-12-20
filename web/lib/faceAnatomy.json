@@ -1,216 +1,245 @@
 {
  "pieces": {
-  "frontalis": {
-   "layer": "muscle",
-   "nerve": "temporal",
-   "es": {
-    "name": "Frontal",
-    "action": "Levanta la ceja y arruga la frente."
-   },
+  "abducensNerve": {
+   "layer": "nerve",
    "en": {
-    "name": "Frontalis",
-    "action": "Raises the eyebrow and wrinkles the forehead."
+    "name": "Abducens nerve (VI)",
+    "action": "Turns the eye outward."
+   },
+   "es": {
+    "name": "Nervio abducens (VI) (motor ocular externo)",
+    "action": "Mueve el ojo hacia afuera."
    }
   },
-  "corrugator": {
+  "accessoryNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Accessory nerve (XI)",
+    "action": "Moves the sternocleidomastoid and trapezius: turns the head and lifts the shoulder."
+   },
+   "es": {
+    "name": "Nervio accesorio (XI) (espinal)",
+    "action": "Mueve el esternocleidomastoideo y el trapecio: gira la cabeza y eleva el hombro."
+   }
+  },
+  "anteriorBellyOfDigastric": {
+   "layer": "muscle",
+   "nerve": "nerveToMylohyoid",
+   "en": {
+    "name": "Digastric, anterior belly",
+    "action": "Opens the mouth and lifts the hyoid bone."
+   },
+   "es": {
+    "name": "Digástrico, vientre anterior",
+    "action": "Abre la boca y eleva el hueso hioides."
+   }
+  },
+  "anteriorDivisionOfMandibularNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Mandibular nerve, anterior division",
+    "action": "Moves the chewing muscles; feels the cheek."
+   },
+   "es": {
+    "name": "Nervio mandibular, división anterior",
+    "action": "Mueve los músculos de la masticación; da sensibilidad a la mejilla."
+   }
+  },
+  "articularCapsuleOfTemporomandibularJoint": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Temporomandibular joint capsule",
+    "action": "Encloses the jaw joint in front of the ear."
+   },
+   "es": {
+    "name": "Cápsula articular temporomandibular",
+    "action": "Envuelve la articulación de la mandíbula, delante del oído."
+   }
+  },
+  "articularDiscOfTemporomandibularJoint": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Temporomandibular joint disc",
+    "action": "Cushions the jaw joint and guides it when the mouth opens."
+   },
+   "es": {
+    "name": "Disco articular temporomandibular",
+    "action": "Amortigua la articulación de la mandíbula y la guía al abrir la boca."
+   }
+  },
+  "aryEpiglotticPartOfObliqueArytenoid": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
+   "en": {
+    "name": "Aryepiglottic muscle",
+    "action": "Narrows the entrance of the larynx when swallowing."
+   },
+   "es": {
+    "name": "Músculo ariepiglótico",
+    "action": "Estrecha la entrada de la laringe al tragar."
+   }
+  },
+  "arytenoidCartilage": {
+   "layer": "bone",
+   "en": {
+    "name": "Arytenoid cartilage",
+    "action": ""
+   },
+   "es": {
+    "name": "Cartílago aritenoides",
+    "action": ""
+   }
+  },
+  "descendingPartOfTrapezius": {
+   "layer": "muscle",
+   "nerve": "accessoryNerve",
+   "en": {
+    "name": "Trapezius, upper part",
+    "action": "Lifts the shoulders and helps tilt the head."
+   },
+   "es": {
+    "name": "Trapecio, porción superior (descendente)",
+    "action": "Eleva los hombros y ayuda a inclinar la cabeza."
+   }
+  },
+  "atlas": {
+   "layer": "bone",
+   "en": {
+    "name": "Atlas (C1)",
+    "action": ""
+   },
+   "es": {
+    "name": "Atlas (C1)",
+    "action": ""
+   }
+  },
+  "axis": {
+   "layer": "bone",
+   "en": {
+    "name": "Axis (C2)",
+    "action": ""
+   },
+   "es": {
+    "name": "Axis (C2)",
+    "action": ""
+   }
+  },
+  "buccalNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Buccal nerve",
+    "action": "Feels the skin and lining of the cheek."
+   },
+   "es": {
+    "name": "Nervio bucal",
+    "action": "Da sensibilidad a la piel y la mucosa de la mejilla."
+   }
+  },
+  "buccinator": {
+   "layer": "muscle",
+   "nerve": "buccal",
+   "en": {
+    "name": "Buccinator",
+    "action": "Presses the cheek against the teeth when chewing or blowing."
+   },
+   "es": {
+    "name": "Buccinador",
+    "action": "Aprieta la mejilla contra los dientes al masticar o soplar."
+   }
+  },
+  "chordaTympani": {
+   "layer": "nerve",
+   "en": {
+    "name": "Chorda tympani",
+    "action": "Carries taste from the front of the tongue; drives two salivary glands."
+   },
+   "es": {
+    "name": "Cuerda del tímpano",
+    "action": "Lleva el gusto de la parte anterior de la lengua y activa dos glándulas salivales."
+   }
+  },
+  "corniculateCartilage": {
+   "layer": "bone",
+   "en": {
+    "name": "Corniculate cartilage",
+    "action": ""
+   },
+   "es": {
+    "name": "Cartílago corniculado",
+    "action": ""
+   }
+  },
+  "corrugatorSupercilii": {
    "layer": "muscle",
    "nerve": "temporal",
-   "es": {
-    "name": "Corrugador de la ceja",
-    "action": "Junta las cejas y las baja, como al fruncir el ceño."
-   },
    "en": {
     "name": "Corrugator supercilii",
-    "action": "Draws the eyebrows together and down, as in a frown."
-   }
-  },
-  "procerus": {
-   "layer": "muscle",
-   "nerve": "temporal",
-   "es": {
-    "name": "Prócer",
-    "action": "Baja el espacio entre las cejas."
+    "action": "Pulls the eyebrows together, as when frowning."
    },
-   "en": {
-    "name": "Procerus",
-    "action": "Pulls down the skin between the eyebrows."
-   }
-  },
-  "orbicularisOculi": {
-   "layer": "muscle",
-   "nerve": "zygomatic",
    "es": {
-    "name": "Orbicular del ojo",
-    "action": "Cierra el ojo y protege la córnea."
-   },
-   "en": {
-    "name": "Orbicularis oculi",
-    "action": "Closes the eye and protects the cornea."
+    "name": "Corrugador superciliar",
+    "action": "Junta las cejas, como al fruncir el ceño."
    }
   },
-  "nasalis": {
+  "deepPartOfMasseter": {
    "layer": "muscle",
-   "nerve": "buccal",
-   "es": {
-    "name": "Nasal",
-    "action": "Estrecha y abre la nariz."
-   },
+   "nerve": "anteriorDivisionOfMandibularNerve",
    "en": {
-    "name": "Nasalis",
-    "action": "Narrows and flares the nostrils."
+    "name": "Masseter, deep part",
+    "action": "Closes the jaw for chewing."
+   },
+   "es": {
+    "name": "Masetero, porción profunda",
+    "action": "Cierra la mandíbula para masticar."
    }
   },
-  "levatorLabii": {
-   "layer": "muscle",
-   "nerve": "buccal",
-   "es": {
-    "name": "Elevador del labio superior",
-    "action": "Sube el labio superior."
-   },
-   "en": {
-    "name": "Levator labii superioris",
-    "action": "Raises the upper lip."
-   }
-  },
-  "zygomaticusMinor": {
-   "layer": "muscle",
-   "nerve": "buccal",
-   "es": {
-    "name": "Cigomático menor",
-    "action": "Sube el labio superior hacia afuera."
-   },
-   "en": {
-    "name": "Zygomaticus minor",
-    "action": "Raises the upper lip outwards."
-   }
-  },
-  "zygomaticusMajor": {
-   "layer": "muscle",
-   "nerve": "zygomatic",
-   "es": {
-    "name": "Cigomático mayor",
-    "action": "Lleva la comisura de la boca arriba y afuera: es el músculo de la sonrisa."
-   },
-   "en": {
-    "name": "Zygomaticus major",
-    "action": "Draws the corner of the mouth up and out: the smiling muscle."
-   }
-  },
-  "levatorAnguli": {
-   "layer": "muscle",
-   "nerve": "buccal",
-   "es": {
-    "name": "Elevador del ángulo de la boca",
-    "action": "Sube la comisura de la boca."
-   },
-   "en": {
-    "name": "Levator anguli oris",
-    "action": "Raises the corner of the mouth."
-   }
-  },
-  "risorius": {
-   "layer": "muscle",
-   "nerve": "buccal",
-   "es": {
-    "name": "Risorio",
-    "action": "Lleva la comisura de la boca hacia afuera."
-   },
-   "en": {
-    "name": "Risorius",
-    "action": "Draws the corner of the mouth outwards."
-   }
-  },
-  "orbicularisOris": {
-   "layer": "muscle",
-   "nerve": "buccal",
-   "es": {
-    "name": "Orbicular de la boca",
-    "action": "Cierra y frunce los labios."
-   },
-   "en": {
-    "name": "Orbicularis oris",
-    "action": "Closes and puckers the lips."
-   }
-  },
-  "depressorAnguli": {
+  "depressorAnguliOris": {
    "layer": "muscle",
    "nerve": "marginal",
-   "es": {
-    "name": "Depresor del ángulo de la boca",
-    "action": "Baja la comisura de la boca."
-   },
    "en": {
     "name": "Depressor anguli oris",
-    "action": "Pulls the corner of the mouth down."
+    "action": "Pulls the corners of the mouth down."
+   },
+   "es": {
+    "name": "Depresor del ángulo de la boca",
+    "action": "Baja las comisuras de la boca."
    }
   },
-  "depressorLabii": {
+  "depressorLabiiInferioris": {
    "layer": "muscle",
    "nerve": "marginal",
-   "es": {
-    "name": "Depresor del labio inferior",
-    "action": "Baja el labio inferior."
-   },
    "en": {
     "name": "Depressor labii inferioris",
     "action": "Pulls the lower lip down."
+   },
+   "es": {
+    "name": "Depresor del labio inferior",
+    "action": "Baja el labio inferior."
    }
   },
-  "mentalis": {
+  "depressorSeptiNasi": {
    "layer": "muscle",
-   "nerve": "marginal",
-   "es": {
-    "name": "Mentoniano",
-    "action": "Sube el mentón y empuja el labio inferior."
-   },
+   "nerve": "buccal",
    "en": {
-    "name": "Mentalis",
-    "action": "Raises the chin and pushes the lower lip out."
+    "name": "Depressor septi nasi",
+    "action": "Pulls the tip of the nose down."
+   },
+   "es": {
+    "name": "Depresor del tabique nasal",
+    "action": "Baja la punta de la nariz."
    }
   },
-  "platysma": {
-   "layer": "muscle",
-   "nerve": "cervical",
-   "es": {
-    "name": "Platisma",
-    "action": "Tensa la piel del cuello y ayuda a bajar el labio."
-   },
+  "ethmoidBone": {
+   "layer": "bone",
    "en": {
-    "name": "Platysma",
-    "action": "Tightens the skin of the neck and helps pull the lip down."
-   }
-  },
-  "masseter": {
-   "layer": "muscle",
-   "es": {
-    "name": "Masetero",
-    "action": "Cierra la mandíbula. Es de la masticación: lo mueve el nervio trigémino, no el facial, así que trabaja aunque haya parálisis facial."
+    "name": "Ethmoid bone",
+    "action": ""
    },
-   "en": {
-    "name": "Masseter",
-    "action": "Closes the jaw. It is a chewing muscle: the trigeminal nerve moves it, not the facial nerve, so it works even with facial palsy."
-   }
-  },
-  "temporalis": {
-   "layer": "muscle",
    "es": {
-    "name": "Temporal",
-    "action": "Cierra la mandíbula. También es de la masticación y lo mueve el trigémino."
-   },
-   "en": {
-    "name": "Temporalis",
-    "action": "Closes the jaw. It is also a chewing muscle, moved by the trigeminal nerve."
-   }
-  },
-  "sternocleidomastoid": {
-   "layer": "muscle",
-   "es": {
-    "name": "Esternocleidomastoideo",
-    "action": "Gira y dobla el cuello. Lo mueve el nervio accesorio, no el facial."
-   },
-   "en": {
-    "name": "Sternocleidomastoid",
-    "action": "Turns and bends the neck. The accessory nerve moves it, not the facial nerve."
+    "name": "Etmoides",
+    "action": ""
    }
   },
   "facialTrunk": {
@@ -224,6 +253,19 @@
     "name": "Facial nerve trunk",
     "action": "Leaves the skull behind the ear, enters the parotid gland and splits into five branches.",
     "weak": "In Bell's palsy the nerve is affected before it splits, so all the branches on that side usually fail."
+   }
+  },
+  "cervical": {
+   "layer": "nerve",
+   "es": {
+    "name": "Rama cervical",
+    "action": "Mueve el platisma, el músculo delgado que tensa la piel del cuello.",
+    "weak": "El cuello no se tensa de ese lado."
+   },
+   "en": {
+    "name": "Cervical branch",
+    "action": "Moves the platysma, the thin muscle that tightens the skin of the neck.",
+    "weak": "The neck doesn't tighten on that side."
    }
   },
   "temporal": {
@@ -252,19 +294,6 @@
     "weak": "The eye doesn't close fully: the cornea needs care."
    }
   },
-  "buccal": {
-   "layer": "nerve",
-   "es": {
-    "name": "Rama bucal",
-    "action": "Mueve la nariz, la mejilla, el labio superior y la comisura.",
-    "weak": "La boca se va hacia el otro lado al sonreír y la comida se queda en la mejilla."
-   },
-   "en": {
-    "name": "Buccal branch",
-    "action": "Moves the nose, the cheek, the upper lip and the corner of the mouth.",
-    "weak": "The mouth pulls to the other side when smiling and food stays in the cheek."
-   }
-  },
   "marginal": {
    "layer": "nerve",
    "es": {
@@ -278,39 +307,519 @@
     "weak": "The lower lip doesn't go down on that side."
    }
   },
-  "cervical": {
+  "buccal": {
    "layer": "nerve",
    "es": {
-    "name": "Rama cervical",
-    "action": "Mueve el platisma, el músculo delgado que tensa la piel del cuello.",
-    "weak": "El cuello no se tensa de ese lado."
+    "name": "Rama bucal",
+    "action": "Mueve la nariz, la mejilla, el labio superior y la comisura.",
+    "weak": "La boca se va hacia el otro lado al sonreír y la comida se queda en la mejilla."
    },
    "en": {
-    "name": "Cervical branch",
-    "action": "Moves the platysma, the thin muscle that tightens the skin of the neck.",
-    "weak": "The neck doesn't tighten on that side."
+    "name": "Buccal branch",
+    "action": "Moves the nose, the cheek, the upper lip and the corner of the mouth.",
+    "weak": "The mouth pulls to the other side when smiling and food stays in the cheek."
    }
   },
-  "trigeminal": {
-   "layer": "nerve",
-   "es": {
-    "name": "Nervio trigémino",
-    "action": "Da la sensación de la cara y mueve los músculos de la masticación. No mueve los gestos."
-   },
+  "frontalBone": {
+   "layer": "bone",
    "en": {
-    "name": "Trigeminal nerve",
-    "action": "Gives the face its feeling and moves the chewing muscles. It doesn't move the expressions."
+    "name": "Frontal bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso frontal",
+    "action": ""
    }
   },
-  "supraorbital": {
-   "layer": "nerve",
-   "es": {
-    "name": "Nervio supraorbitario",
-    "action": "Da la sensación de la frente. Es del trigémino: no mueve músculos."
-   },
+  "frontalis": {
+   "layer": "muscle",
+   "nerve": "temporal",
    "en": {
-    "name": "Supraorbital nerve",
-    "action": "Gives the forehead its feeling. It belongs to the trigeminal nerve: it moves no muscles."
+    "name": "Frontalis",
+    "action": "Raises the eyebrows and wrinkles the forehead."
+   },
+   "es": {
+    "name": "Frontal",
+    "action": "Eleva las cejas y arruga la frente."
+   }
+  },
+  "genioglossus": {
+   "layer": "muscle",
+   "nerve": "hypoglossalNerve",
+   "en": {
+    "name": "Genioglossus",
+    "action": "Pushes the tongue forward and out."
+   },
+   "es": {
+    "name": "Geniogloso",
+    "action": "Lleva la lengua hacia adelante y afuera."
+   }
+  },
+  "geniohyoid": {
+   "layer": "muscle",
+   "nerve": "hypoglossalNerve",
+   "en": {
+    "name": "Geniohyoid",
+    "action": "Pulls the hyoid bone forward and helps open the mouth."
+   },
+   "es": {
+    "name": "Geniohioideo",
+    "action": "Lleva el hioides hacia adelante y ayuda a abrir la boca."
+   }
+  },
+  "glossopharyngealNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Glossopharyngeal nerve (IX)",
+    "action": "Feels and tastes the back of the tongue and throat; helps swallowing."
+   },
+   "es": {
+    "name": "Nervio glosofaríngeo (IX)",
+    "action": "Da sensibilidad y gusto a la parte posterior de la lengua y la faringe; ayuda a tragar."
+   }
+  },
+  "hyoglossus": {
+   "layer": "muscle",
+   "nerve": "hypoglossalNerve",
+   "en": {
+    "name": "Hyoglossus",
+    "action": "Pulls the tongue down and back."
+   },
+   "es": {
+    "name": "Hiogloso",
+    "action": "Baja y retrae la lengua."
+   }
+  },
+  "hyoid": {
+   "layer": "bone",
+   "en": {
+    "name": "Hyoid bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso hioides",
+    "action": ""
+   }
+  },
+  "hypoglossalNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Hypoglossal nerve (XII)",
+    "action": "Moves the tongue."
+   },
+   "es": {
+    "name": "Nervio hipogloso (XII)",
+    "action": "Mueve la lengua."
+   }
+  },
+  "inferiorAlveolarNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Inferior alveolar nerve",
+    "action": "Feels the lower teeth; moves the mylohyoid muscle."
+   },
+   "es": {
+    "name": "Nervio alveolar inferior (dentario inferior)",
+    "action": "Da sensibilidad a los dientes inferiores; mueve el milohioideo."
+   }
+  },
+  "inferiorHeadOfLateralPterygoid": {
+   "layer": "muscle",
+   "nerve": "anteriorDivisionOfMandibularNerve",
+   "en": {
+    "name": "Lateral pterygoid, inferior head",
+    "action": "Pulls the jaw forward and helps open the mouth."
+   },
+   "es": {
+    "name": "Pterigoideo lateral, cabeza inferior",
+    "action": "Lleva la mandíbula hacia adelante y ayuda a abrir la boca."
+   }
+  },
+  "inferiorNasalConchaBone": {
+   "layer": "bone",
+   "en": {
+    "name": "Inferior nasal concha",
+    "action": ""
+   },
+   "es": {
+    "name": "Cornete nasal inferior",
+    "action": ""
+   }
+  },
+  "inferiorOblique": {
+   "layer": "muscle",
+   "nerve": "oculomotorNerve",
+   "en": {
+    "name": "Inferior oblique",
+    "action": "Turns the eye up and outward."
+   },
+   "es": {
+    "name": "Oblicuo inferior del ojo",
+    "action": "Gira el ojo hacia arriba y afuera."
+   }
+  },
+  "inferiorPharyngealConstrictor": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
+   "en": {
+    "name": "Inferior pharyngeal constrictor",
+    "action": "Squeezes the lower throat to push food down when swallowing."
+   },
+   "es": {
+    "name": "Constrictor inferior de la faringe",
+    "action": "Aprieta la parte baja de la faringe para empujar el alimento al tragar."
+   }
+  },
+  "inferiorRectus": {
+   "layer": "muscle",
+   "nerve": "oculomotorNerve",
+   "en": {
+    "name": "Inferior rectus",
+    "action": "Turns the eye downward."
+   },
+   "es": {
+    "name": "Recto inferior del ojo",
+    "action": "Gira el ojo hacia abajo."
+   }
+  },
+  "inferiorTarsus": {
+   "layer": "muscle",
+   "en": {
+    "name": "Lower tarsal plate",
+    "action": "Firm plate that gives the lower eyelid its shape."
+   },
+   "es": {
+    "name": "Tarso inferior",
+    "action": "Lámina firme que da forma al párpado inferior."
+   }
+  },
+  "intermediateTendonOfDigastric": {
+   "layer": "muscle",
+   "en": {
+    "name": "Digastric, intermediate tendon",
+    "action": "Links the two bellies of the digastric at the hyoid bone."
+   },
+   "es": {
+    "name": "Digástrico, tendón intermedio",
+    "action": "Une los dos vientres del digástrico a nivel del hioides."
+   }
+  },
+  "interspinalesColli": {
+   "layer": "muscle",
+   "en": {
+    "name": "Interspinales cervicis",
+    "action": "Help straighten the neck and steady the vertebrae."
+   },
+   "es": {
+    "name": "Interespinosos cervicales",
+    "action": "Ayudan a extender el cuello y estabilizan las vértebras."
+   }
+  },
+  "discC2C3": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Disc C2–C3",
+    "action": "Cushions and joins vertebrae C2 and C3."
+   },
+   "es": {
+    "name": "Disco C2–C3",
+    "action": "Amortigua y une las vértebras C2 y C3."
+   }
+  },
+  "discC3C4": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Disc C3–C4",
+    "action": "Cushions and joins vertebrae C3 and C4."
+   },
+   "es": {
+    "name": "Disco C3–C4",
+    "action": "Amortigua y une las vértebras C3 y C4."
+   }
+  },
+  "discC4C5": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Disc C4–C5",
+    "action": "Cushions and joins vertebrae C4 and C5."
+   },
+   "es": {
+    "name": "Disco C4–C5",
+    "action": "Amortigua y une las vértebras C4 y C5."
+   }
+  },
+  "lacrimalBone": {
+   "layer": "bone",
+   "en": {
+    "name": "Lacrimal bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso lagrimal",
+    "action": ""
+   }
+  },
+  "lateralCricoArytenoid": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
+   "en": {
+    "name": "Lateral cricoarytenoid",
+    "action": "Closes the vocal cords for speaking."
+   },
+   "es": {
+    "name": "Cricoaritenoideo lateral",
+    "action": "Cierra las cuerdas vocales para hablar."
+   }
+  },
+  "lateralProcessOfNasalSeptalCartilage": {
+   "layer": "bone",
+   "en": {
+    "name": "Upper lateral nasal cartilage",
+    "action": ""
+   },
+   "es": {
+    "name": "Cartílago lateral superior de la nariz",
+    "action": ""
+   }
+  },
+  "lateralRectus": {
+   "layer": "muscle",
+   "nerve": "abducensNerve",
+   "en": {
+    "name": "Lateral rectus",
+    "action": "Turns the eye outward."
+   },
+   "es": {
+    "name": "Recto lateral del ojo",
+    "action": "Gira el ojo hacia afuera."
+   }
+  },
+  "lateralThyrohyoidLigament": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Lateral thyrohyoid ligament",
+    "action": "Links the thyroid cartilage to the hyoid bone at the sides."
+   },
+   "es": {
+    "name": "Ligamento tirohioideo lateral",
+    "action": "Une el cartílago tiroides al hioides por los lados."
+   }
+  },
+  "levatorAnguliOris": {
+   "layer": "muscle",
+   "nerve": "buccal",
+   "en": {
+    "name": "Levator anguli oris",
+    "action": "Lifts the corners of the mouth."
+   },
+   "es": {
+    "name": "Elevador del ángulo de la boca",
+    "action": "Eleva las comisuras de la boca."
+   }
+  },
+  "levatorLabiiSuperioris": {
+   "layer": "muscle",
+   "nerve": "buccal",
+   "en": {
+    "name": "Levator labii superioris",
+    "action": "Lifts the upper lip."
+   },
+   "es": {
+    "name": "Elevador del labio superior",
+    "action": "Eleva el labio superior."
+   }
+  },
+  "levatorNasolabialis": {
+   "layer": "muscle",
+   "nerve": "buccal",
+   "en": {
+    "name": "Levator labii superioris alaeque nasi",
+    "action": "Lifts the upper lip and widens the nostril."
+   },
+   "es": {
+    "name": "Elevador del labio superior y del ala de la nariz",
+    "action": "Eleva el labio superior y abre la fosa nasal."
+   }
+  },
+  "levatorPalpebraeSuperioris": {
+   "layer": "muscle",
+   "nerve": "oculomotorNerve",
+   "en": {
+    "name": "Levator palpebrae superioris",
+    "action": "Raises the upper eyelid."
+   },
+   "es": {
+    "name": "Elevador del párpado superior",
+    "action": "Eleva el párpado superior."
+   }
+  },
+  "lingualNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Lingual nerve",
+    "action": "Feels the front two-thirds of the tongue and floor of the mouth."
+   },
+   "es": {
+    "name": "Nervio lingual",
+    "action": "Da sensibilidad a los dos tercios anteriores de la lengua y al piso de la boca."
+   }
+  },
+  "longissimusCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Longissimus capitis",
+    "action": "Tilts the head back and to the side."
+   },
+   "es": {
+    "name": "Longísimo de la cabeza",
+    "action": "Inclina la cabeza hacia atrás y hacia el lado."
+   }
+  },
+  "longusCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Longus capitis",
+    "action": "Bends the head forward."
+   },
+   "es": {
+    "name": "Largo de la cabeza",
+    "action": "Flexiona la cabeza hacia adelante."
+   }
+  },
+  "longusColli": {
+   "layer": "muscle",
+   "en": {
+    "name": "Longus colli",
+    "action": "Bends the neck forward and steadies it."
+   },
+   "es": {
+    "name": "Largo del cuello",
+    "action": "Flexiona el cuello hacia adelante y lo estabiliza."
+   }
+  },
+  "lowerCanine": {
+   "layer": "bone",
+   "en": {
+    "name": "Lower canine",
+    "action": ""
+   },
+   "es": {
+    "name": "Canino inferior",
+    "action": ""
+   }
+  },
+  "lowerFirstMolarTooth": {
+   "layer": "bone",
+   "en": {
+    "name": "Lower first molar",
+    "action": ""
+   },
+   "es": {
+    "name": "Primer molar inferior",
+    "action": ""
+   }
+  },
+  "lowerFirstPremolar": {
+   "layer": "bone",
+   "en": {
+    "name": "Lower first premolar",
+    "action": ""
+   },
+   "es": {
+    "name": "Primer premolar inferior",
+    "action": ""
+   }
+  },
+  "lowerLateralIncisor": {
+   "layer": "bone",
+   "en": {
+    "name": "Lower lateral incisor",
+    "action": ""
+   },
+   "es": {
+    "name": "Incisivo lateral inferior",
+    "action": ""
+   }
+  },
+  "lowerMedialIncisor": {
+   "layer": "bone",
+   "en": {
+    "name": "Lower central incisor",
+    "action": ""
+   },
+   "es": {
+    "name": "Incisivo central inferior",
+    "action": ""
+   }
+  },
+  "lowerSecondMolarTooth": {
+   "layer": "bone",
+   "en": {
+    "name": "Lower second molar",
+    "action": ""
+   },
+   "es": {
+    "name": "Segundo molar inferior",
+    "action": ""
+   }
+  },
+  "lowerSecondPremolar": {
+   "layer": "bone",
+   "en": {
+    "name": "Lower second premolar",
+    "action": ""
+   },
+   "es": {
+    "name": "Segundo premolar inferior",
+    "action": ""
+   }
+  },
+  "majorAlarCartilage": {
+   "layer": "bone",
+   "en": {
+    "name": "Major alar cartilage",
+    "action": ""
+   },
+   "es": {
+    "name": "Cartílago alar mayor",
+    "action": ""
+   }
+  },
+  "mandible": {
+   "layer": "bone",
+   "en": {
+    "name": "Mandible",
+    "action": ""
+   },
+   "es": {
+    "name": "Mandíbula",
+    "action": ""
+   }
+  },
+  "maxilla": {
+   "layer": "bone",
+   "en": {
+    "name": "Maxilla",
+    "action": ""
+   },
+   "es": {
+    "name": "Maxilar",
+    "action": ""
+   }
+  },
+  "maxillaryNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Maxillary nerve (V2)",
+    "action": "Feels the mid face, upper teeth, upper lip and nose."
+   },
+   "es": {
+    "name": "Nervio maxilar (V2)",
+    "action": "Da sensibilidad a la parte media de la cara, dientes superiores, labio superior y nariz."
    }
   },
   "infraorbital": {
@@ -324,6 +833,53 @@
     "action": "Gives feeling to the cheek, the side of the nose and the upper lip. It belongs to the trigeminal nerve: it moves no muscles."
    }
   },
+  "medialPterygoid": {
+   "layer": "muscle",
+   "nerve": "trigeminal",
+   "en": {
+    "name": "Medial pterygoid",
+    "action": "Closes the jaw and helps grind food side to side."
+   },
+   "es": {
+    "name": "Pterigoideo medial",
+    "action": "Cierra la mandíbula y ayuda a triturar de lado a lado."
+   }
+  },
+  "medialRectus": {
+   "layer": "muscle",
+   "nerve": "oculomotorNerve",
+   "en": {
+    "name": "Medial rectus",
+    "action": "Turns the eye inward, toward the nose."
+   },
+   "es": {
+    "name": "Recto medial del ojo",
+    "action": "Gira el ojo hacia adentro, hacia la nariz."
+   }
+  },
+  "medianThyrohyoidLigament": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Median thyrohyoid ligament",
+    "action": "Links the thyroid cartilage to the hyoid bone in the midline."
+   },
+   "es": {
+    "name": "Ligamento tirohioideo medio",
+    "action": "Une el cartílago tiroides al hioides en la línea media."
+   }
+  },
+  "meningealBranchOfMaxillaryNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Maxillary nerve, meningeal branch",
+    "action": "Feels the dura mater of the middle cranial fossa."
+   },
+   "es": {
+    "name": "Nervio maxilar, ramo meníngeo",
+    "action": "Da sensibilidad a la duramadre de la fosa craneal media."
+   }
+  },
   "mental": {
    "layer": "nerve",
    "es": {
@@ -335,158 +891,853 @@
     "action": "Gives feeling to the chin and the lower lip. It belongs to the trigeminal nerve: it moves no muscles."
    }
   },
-  "frontalBone": {
-   "layer": "bone",
-   "es": {
-    "name": "Hueso frontal",
-    "action": "La frente y el techo de las órbitas."
-   },
+  "mentalis": {
+   "layer": "muscle",
+   "nerve": "marginal",
    "en": {
-    "name": "Frontal bone",
-    "action": "The forehead and the roof of the eye sockets."
+    "name": "Mentalis",
+    "action": "Wrinkles the chin and pushes the lower lip out."
+   },
+   "es": {
+    "name": "Mentoniano (borla del mentón)",
+    "action": "Arruga el mentón y proyecta el labio inferior."
    }
   },
-  "parietalBone": {
-   "layer": "bone",
-   "es": {
-    "name": "Huesos parietales",
-    "action": "Los lados y el techo del cráneo."
-   },
+  "middlePharyngealConstrictor": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
    "en": {
-    "name": "Parietal bones",
-    "action": "The sides and roof of the skull."
+    "name": "Middle pharyngeal constrictor",
+    "action": "Squeezes the throat to push food down when swallowing."
+   },
+   "es": {
+    "name": "Constrictor medio de la faringe",
+    "action": "Aprieta la faringe para empujar el alimento al tragar."
    }
   },
-  "occipitalBone": {
-   "layer": "bone",
-   "es": {
-    "name": "Hueso occipital",
-    "action": "La nuca del cráneo, donde se apoya en la columna."
-   },
+  "multifidusColli": {
+   "layer": "muscle",
    "en": {
-    "name": "Occipital bone",
-    "action": "The back of the skull, where it rests on the spine."
+    "name": "Multifidus cervicis",
+    "action": "Steadies and turns the neck vertebrae."
+   },
+   "es": {
+    "name": "Multífido cervical",
+    "action": "Estabiliza y rota las vértebras del cuello."
    }
   },
-  "temporalBone": {
-   "layer": "bone",
-   "es": {
-    "name": "Huesos temporales",
-    "action": "A los lados, alrededor del oído. El nervio facial los cruza por un canal estrecho y sale por detrás de la oreja: ahí se inflama en la parálisis de Bell."
-   },
+  "mylohyoid": {
+   "layer": "muscle",
+   "nerve": "nerveToMylohyoid",
    "en": {
-    "name": "Temporal bones",
-    "action": "On the sides, around the ear. The facial nerve crosses them through a narrow canal and leaves behind the ear: that is where it swells in Bell's palsy."
-   }
-  },
-  "sphenoidBone": {
-   "layer": "bone",
-   "es": {
-    "name": "Esfenoides",
-    "action": "La base del cráneo, detrás de las órbitas."
+    "name": "Mylohyoid",
+    "action": "Forms the floor of the mouth and lifts it when swallowing."
    },
-   "en": {
-    "name": "Sphenoid bone",
-    "action": "The base of the skull, behind the eye sockets."
-   }
-  },
-  "zygomaticBone": {
-   "layer": "bone",
    "es": {
-    "name": "Pómulos",
-    "action": "Dan forma a la mejilla. De aquí salen los cigomáticos."
-   },
-   "en": {
-    "name": "Zygomatic bones",
-    "action": "Shape the cheek. The zygomaticus muscles start here."
-   }
-  },
-  "maxilla": {
-   "layer": "bone",
-   "es": {
-    "name": "Maxilar",
-    "action": "La mandíbula de arriba: sostiene los dientes superiores y el piso de las órbitas."
-   },
-   "en": {
-    "name": "Maxilla",
-    "action": "The upper jaw: holds the upper teeth and the floor of the eye sockets."
+    "name": "Milohioideo",
+    "action": "Forma el piso de la boca y lo eleva al tragar."
    }
   },
   "nasalBone": {
    "layer": "bone",
-   "es": {
-    "name": "Huesos nasales",
-    "action": "El puente de la nariz."
-   },
    "en": {
-    "name": "Nasal bones",
-    "action": "The bridge of the nose."
+    "name": "Nasal bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso nasal",
+    "action": ""
    }
   },
-  "lacrimalBone": {
+  "nasalSeptalCartilage": {
    "layer": "bone",
-   "es": {
-    "name": "Huesos lagrimales",
-    "action": "En la pared de la órbita, junto al conducto de las lágrimas."
-   },
    "en": {
-    "name": "Lacrimal bones",
-    "action": "In the wall of the eye socket, beside the tear duct."
+    "name": "Nasal septal cartilage",
+    "action": ""
+   },
+   "es": {
+    "name": "Cartílago del tabique nasal",
+    "action": ""
    }
   },
-  "mandible": {
-   "layer": "bone",
-   "es": {
-    "name": "Mandíbula",
-    "action": "Abre y cierra la boca. La mueven los músculos de la masticación, no el nervio facial."
-   },
+  "nasalis": {
+   "layer": "muscle",
+   "nerve": "buccal",
    "en": {
-    "name": "Mandible",
-    "action": "Opens and closes the mouth. The chewing muscles move it, not the facial nerve."
+    "name": "Nasalis",
+    "action": "Narrows or flares the nostrils."
+   },
+   "es": {
+    "name": "Nasal",
+    "action": "Cierra o abre las fosas nasales."
    }
   },
-  "hyoid": {
-   "layer": "bone",
-   "es": {
-    "name": "Hioides",
-    "action": "Un hueso suelto en el cuello que sostiene la lengua."
-   },
+  "nerveToMylohyoid": {
+   "layer": "nerve",
    "en": {
-    "name": "Hyoid bone",
-    "action": "A loose bone in the neck that holds the tongue."
+    "name": "Nerve to mylohyoid",
+    "action": "Moves the mylohyoid and anterior digastric, raising the mouth floor."
+   },
+   "es": {
+    "name": "Nervio milohioideo",
+    "action": "Mueve el milohioideo y el vientre anterior del digástrico; eleva el piso de la boca."
    }
   },
-  "atlas": {
+  "nuchalLigament": {
    "layer": "bone",
-   "es": {
-    "name": "Atlas (C1)",
-    "action": "La primera vértebra: sostiene el cráneo."
-   },
+   "joint": true,
    "en": {
-    "name": "Atlas (C1)",
-    "action": "The first vertebra: it holds the skull."
+    "name": "Nuchal ligament",
+    "action": "Limits neck flexion and anchors neck muscles."
+   },
+   "es": {
+    "name": "Ligamento nucal",
+    "action": "Limita la flexión del cuello y sirve de anclaje a sus músculos."
    }
   },
-  "axis": {
+  "nucleusPulposusC2C3": {
    "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Nucleus pulposus C2–C3",
+    "action": "Gel core of the C2–C3 disc that absorbs pressure."
+   },
    "es": {
-    "name": "Axis (C2)",
-    "action": "La segunda vértebra: sobre ella gira la cabeza."
+    "name": "Núcleo pulposo C2–C3",
+    "action": "Centro gelatinoso del disco C2–C3 que absorbe la presión."
+   }
+  },
+  "nucleusPulposusC3C4": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Nucleus pulposus C3–C4",
+    "action": "Gel core of the C3–C4 disc that absorbs pressure."
+   },
+   "es": {
+    "name": "Núcleo pulposo C3–C4",
+    "action": "Centro gelatinoso del disco C3–C4 que absorbe la presión."
+   }
+  },
+  "nucleusPulposusC4C5": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Nucleus pulposus C4–C5",
+    "action": "Gel core of the C4–C5 disc that absorbs pressure."
+   },
+   "es": {
+    "name": "Núcleo pulposo C4–C5",
+    "action": "Centro gelatinoso del disco C4–C5 que absorbe la presión."
+   }
+  },
+  "obliquusInferiorCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Obliquus capitis inferior",
+    "action": "Turns the head to the same side at the top of the neck."
+   },
+   "es": {
+    "name": "Oblicuo inferior de la cabeza",
+    "action": "Gira la cabeza hacia el mismo lado en la parte alta del cuello."
+   }
+  },
+  "obliquusSuperiorCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Obliquus capitis superior",
+    "action": "Tilts the head back and to the side."
+   },
+   "es": {
+    "name": "Oblicuo superior de la cabeza",
+    "action": "Inclina la cabeza hacia atrás y hacia el lado."
+   }
+  },
+  "occipitalBone": {
+   "layer": "bone",
+   "en": {
+    "name": "Occipital bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso occipital",
+    "action": ""
+   }
+  },
+  "occipitalis": {
+   "layer": "muscle",
+   "nerve": "facialTrunk",
+   "en": {
+    "name": "Occipitalis",
+    "action": "Pulls the scalp backward."
+   },
+   "es": {
+    "name": "Occipital",
+    "action": "Tira del cuero cabelludo hacia atrás."
+   }
+  },
+  "oculomotorNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Oculomotor nerve (III)",
+    "action": "Moves most eye muscles, lifts the eyelid and narrows the pupil."
+   },
+   "es": {
+    "name": "Nervio oculomotor (III) (motor ocular común)",
+    "action": "Mueve la mayoría de los músculos del ojo, eleva el párpado y contrae la pupila."
+   }
+  },
+  "olfactoryNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Olfactory nerve (I)",
+    "action": "Carries the sense of smell."
+   },
+   "es": {
+    "name": "Nervio olfatorio (I)",
+    "action": "Lleva el sentido del olfato."
+   }
+  },
+  "supraorbital": {
+   "layer": "nerve",
+   "es": {
+    "name": "Nervio supraorbitario",
+    "action": "Da la sensación de la frente. Es del trigémino: no mueve músculos."
    },
    "en": {
-    "name": "Axis (C2)",
-    "action": "The second vertebra: the head turns on it."
+    "name": "Supraorbital nerve",
+    "action": "Gives the forehead its feeling. It belongs to the trigeminal nerve: it moves no muscles."
+   }
+  },
+  "ophthalmicNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Ophthalmic nerve (V1)",
+    "action": "Feels the forehead, scalp front, upper eyelid, eye and nose."
+   },
+   "es": {
+    "name": "Nervio oftálmico (V1)",
+    "action": "Da sensibilidad a la frente, cuero cabelludo anterior, párpado superior, ojo y nariz."
+   }
+  },
+  "opticNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Optic nerve (II)",
+    "action": "Carries vision from the eye to the brain."
+   },
+   "es": {
+    "name": "Nervio óptico (II)",
+    "action": "Lleva la visión del ojo al cerebro."
+   }
+  },
+  "orbicularisOris": {
+   "layer": "muscle",
+   "nerve": "buccal",
+   "en": {
+    "name": "Orbicularis oris",
+    "action": "Closes and purses the lips."
+   },
+   "es": {
+    "name": "Orbicular de los labios",
+    "action": "Cierra y frunce los labios."
+   }
+  },
+  "palatineBone": {
+   "layer": "bone",
+   "en": {
+    "name": "Palatine bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso palatino",
+    "action": ""
+   }
+  },
+  "palatopharyngeus": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
+   "en": {
+    "name": "Palatopharyngeus",
+    "action": "Raises the throat and closes off the nose when swallowing."
+   },
+   "es": {
+    "name": "Palatofaríngeo",
+    "action": "Eleva la faringe y cierra el paso a la nariz al tragar."
+   }
+  },
+  "parietalBone": {
+   "layer": "bone",
+   "en": {
+    "name": "Parietal bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso parietal",
+    "action": ""
+   }
+  },
+  "posteriorDivisionOfMandibularNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Mandibular nerve, posterior division",
+    "action": "Feels the lower teeth, tongue, chin and temple; moves the mylohyoid."
+   },
+   "es": {
+    "name": "Nervio mandibular, división posterior",
+    "action": "Da sensibilidad a dientes inferiores, lengua, mentón y sien; mueve el milohioideo."
+   }
+  },
+  "procerus": {
+   "layer": "muscle",
+   "nerve": "temporal",
+   "en": {
+    "name": "Procerus",
+    "action": "Pulls the skin between the eyebrows down, wrinkling the nose bridge."
+   },
+   "es": {
+    "name": "Prócer",
+    "action": "Baja la piel entre las cejas y arruga la raíz de la nariz."
+   }
+  },
+  "quadrangularMembrane": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Quadrangular membrane",
+    "action": "Supports the upper wall of the larynx above the vocal folds."
+   },
+   "es": {
+    "name": "Membrana cuadrangular",
+    "action": "Sostiene la pared de la laringe por encima de las cuerdas vocales."
+   }
+  },
+  "rectusPosteriorMajorCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Rectus capitis posterior major",
+    "action": "Tilts the head back and turns it to the same side."
+   },
+   "es": {
+    "name": "Recto posterior mayor de la cabeza",
+    "action": "Lleva la cabeza hacia atrás y la gira hacia el mismo lado."
+   }
+  },
+  "rectusPosteriorMinorCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Rectus capitis posterior minor",
+    "action": "Tilts the head back."
+   },
+   "es": {
+    "name": "Recto posterior menor de la cabeza",
+    "action": "Lleva la cabeza hacia atrás."
+   }
+  },
+  "risorius": {
+   "layer": "muscle",
+   "nerve": "buccal",
+   "en": {
+    "name": "Risorius",
+    "action": "Pulls the corners of the mouth sideways."
+   },
+   "es": {
+    "name": "Risorio",
+    "action": "Tira de las comisuras de la boca hacia los lados."
+   }
+  },
+  "sphenoidBone": {
+   "layer": "bone",
+   "en": {
+    "name": "Sphenoid bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Esfenoides",
+    "action": ""
+   }
+  },
+  "externalPartOfThyroArytenoid": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
+   "en": {
+    "name": "Thyroarytenoid, external part",
+    "action": "Relaxes and shortens the vocal cords, lowering the voice."
+   },
+   "es": {
+    "name": "Tiroaritenoideo, porción externa",
+    "action": "Relaja y acorta las cuerdas vocales, haciendo la voz más grave."
+   }
+  },
+  "orbitalPartOfOrbicularisOculi": {
+   "layer": "muscle",
+   "nerve": "zygomatic",
+   "en": {
+    "name": "Orbicularis oculi, orbital part",
+    "action": "Squeezes the eyes tightly shut."
+   },
+   "es": {
+    "name": "Orbicular de los ojos, porción orbitaria",
+    "action": "Cierra los ojos con fuerza."
+   }
+  },
+  "palpebralPartOfOrbicularisOculi": {
+   "layer": "muscle",
+   "nerve": "zygomatic",
+   "en": {
+    "name": "Orbicularis oculi, palpebral part",
+    "action": "Closes the eyelids gently, as in blinking."
+   },
+   "es": {
+    "name": "Orbicular de los ojos, porción palpebral",
+    "action": "Cierra los párpados suavemente, como al parpadear."
+   }
+  },
+  "platysma": {
+   "layer": "muscle",
+   "nerve": "cervical",
+   "en": {
+    "name": "Platysma",
+    "action": "Tightens the neck skin and pulls the mouth corners down."
+   },
+   "es": {
+    "name": "Platisma (cutáneo del cuello)",
+    "action": "Tensa la piel del cuello y baja las comisuras de la boca."
+   }
+  },
+  "posteriorBellyOfDigastric": {
+   "layer": "muscle",
+   "nerve": "facialTrunk",
+   "en": {
+    "name": "Digastric, posterior belly",
+    "action": "Lifts the hyoid bone and helps open the mouth."
+   },
+   "es": {
+    "name": "Digástrico, vientre posterior",
+    "action": "Eleva el hueso hioides y ayuda a abrir la boca."
+   }
+  },
+  "rectusAnteriorCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Rectus capitis anterior",
+    "action": "Nods the head forward."
+   },
+   "es": {
+    "name": "Recto anterior de la cabeza",
+    "action": "Inclina la cabeza hacia adelante."
+   }
+  },
+  "rectusLateralisCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Rectus capitis lateralis",
+    "action": "Tilts the head to the same side."
+   },
+   "es": {
+    "name": "Recto lateral de la cabeza",
+    "action": "Inclina la cabeza hacia el mismo lado."
+   }
+  },
+  "spinalisCapitis": {
+   "layer": "muscle",
+   "en": {
+    "name": "Spinalis capitis",
+    "action": "Extends the head and neck."
+   },
+   "es": {
+    "name": "Espinoso de la cabeza",
+    "action": "Extiende la cabeza y el cuello."
+   }
+  },
+  "sternocleidomastoid": {
+   "layer": "muscle",
+   "nerve": "accessoryNerve",
+   "en": {
+    "name": "Sternocleidomastoid",
+    "action": "Turns the head to the opposite side and bends the neck."
+   },
+   "es": {
+    "name": "Esternocleidomastoideo",
+    "action": "Gira la cabeza al lado contrario y flexiona el cuello."
+   }
+  },
+  "stylohyoidLigament": {
+   "layer": "bone",
+   "joint": true,
+   "en": {
+    "name": "Stylohyoid ligament",
+    "action": "Suspends the hyoid bone from the skull."
+   },
+   "es": {
+    "name": "Ligamento estilohioideo",
+    "action": "Suspende el hueso hioides del cráneo."
+   }
+  },
+  "stylohyoid": {
+   "layer": "muscle",
+   "nerve": "facialTrunk",
+   "en": {
+    "name": "Stylohyoid",
+    "action": "Pulls the hyoid bone up and back when swallowing."
+   },
+   "es": {
+    "name": "Estilohioideo",
+    "action": "Lleva el hueso hioides hacia arriba y atrás al tragar."
+   }
+  },
+  "stylopharyngeus": {
+   "layer": "muscle",
+   "nerve": "glossopharyngealNerve",
+   "en": {
+    "name": "Stylopharyngeus",
+    "action": "Lifts and widens the throat when swallowing."
+   },
+   "es": {
+    "name": "Estilofaríngeo",
+    "action": "Eleva y ensancha la faringe al tragar."
+   }
+  },
+  "superficialPartOfMasseter": {
+   "layer": "muscle",
+   "nerve": "anteriorDivisionOfMandibularNerve",
+   "en": {
+    "name": "Masseter, superficial part",
+    "action": "Closes the jaw for chewing."
+   },
+   "es": {
+    "name": "Masetero, porción superficial",
+    "action": "Cierra la mandíbula para masticar."
+   }
+  },
+  "superiorHeadOfLateralPterygoid": {
+   "layer": "muscle",
+   "nerve": "anteriorDivisionOfMandibularNerve",
+   "en": {
+    "name": "Lateral pterygoid, superior head",
+    "action": "Steadies the jaw joint disc when closing the mouth."
+   },
+   "es": {
+    "name": "Pterigoideo lateral, cabeza superior",
+    "action": "Estabiliza el disco de la articulación de la mandíbula al cerrar la boca."
+   }
+  },
+  "superiorOblique": {
+   "layer": "muscle",
+   "nerve": "trochlearNerve",
+   "en": {
+    "name": "Superior oblique (eye)",
+    "action": "Turns the eye down and inward."
+   },
+   "es": {
+    "name": "Oblicuo superior del ojo",
+    "action": "Gira el ojo hacia abajo y adentro."
+   }
+  },
+  "superiorPharyngealConstrictor": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
+   "en": {
+    "name": "Superior pharyngeal constrictor",
+    "action": "Squeezes the upper throat to push food down."
+   },
+   "es": {
+    "name": "Constrictor superior de la faringe",
+    "action": "Contrae la parte alta de la faringe para empujar el alimento."
+   }
+  },
+  "superiorRectus": {
+   "layer": "muscle",
+   "nerve": "oculomotorNerve",
+   "en": {
+    "name": "Superior rectus (eye)",
+    "action": "Turns the eye upward."
+   },
+   "es": {
+    "name": "Recto superior del ojo",
+    "action": "Gira el ojo hacia arriba."
+   }
+  },
+  "superiorTarsus": {
+   "layer": "muscle",
+   "en": {
+    "name": "Superior tarsal plate",
+    "action": "Firm plate that gives the upper eyelid its shape."
+   },
+   "es": {
+    "name": "Tarso superior",
+    "action": "Placa firme que da forma al párpado superior."
+   }
+  },
+  "temporalBone": {
+   "layer": "bone",
+   "en": {
+    "name": "Temporal bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso temporal",
+    "action": ""
+   }
+  },
+  "temporalis": {
+   "layer": "muscle",
+   "nerve": "anteriorDivisionOfMandibularNerve",
+   "en": {
+    "name": "Temporalis",
+    "action": "Closes the jaw and pulls it back."
+   },
+   "es": {
+    "name": "Temporal",
+    "action": "Cierra la mandíbula y la lleva hacia atrás."
+   }
+  },
+  "temporoparietalis": {
+   "layer": "muscle",
+   "nerve": "temporal",
+   "en": {
+    "name": "Temporoparietalis",
+    "action": "Tightens the scalp and lifts the ears slightly."
+   },
+   "es": {
+    "name": "Temporoparietal",
+    "action": "Tensa el cuero cabelludo y eleva un poco las orejas."
+   }
+  },
+  "thyroEpiglotticPartOfThyroArytenoid": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
+   "en": {
+    "name": "Thyroarytenoid, thyroepiglottic part",
+    "action": "Helps close the entrance of the larynx when swallowing."
+   },
+   "es": {
+    "name": "Tiroaritenoideo, porción tiroepiglótica",
+    "action": "Ayuda a cerrar la entrada de la laringe al tragar."
+   }
+  },
+  "thyrohyoid": {
+   "layer": "muscle",
+   "nerve": "hypoglossalNerve",
+   "en": {
+    "name": "Thyrohyoid",
+    "action": "Pulls the hyoid down or lifts the larynx."
+   },
+   "es": {
+    "name": "Tirohioideo",
+    "action": "Baja el hioides o eleva la laringe."
+   }
+  },
+  "thyroidCartilage": {
+   "layer": "bone",
+   "en": {
+    "name": "Thyroid cartilage",
+    "action": ""
+   },
+   "es": {
+    "name": "Cartílago tiroides",
+    "action": ""
+   }
+  },
+  "transverseArytenoid": {
+   "layer": "muscle",
+   "nerve": "vagusNerve",
+   "en": {
+    "name": "Transverse arytenoid",
+    "action": "Closes the back of the vocal cords for speaking."
+   },
+   "es": {
+    "name": "Aritenoideo transverso",
+    "action": "Cierra la parte posterior de las cuerdas vocales para hablar."
+   }
+  },
+  "trigeminal": {
+   "layer": "nerve",
+   "es": {
+    "name": "Nervio trigémino",
+    "action": "Da la sensación de la cara y mueve los músculos de la masticación. No mueve los gestos."
+   },
+   "en": {
+    "name": "Trigeminal nerve",
+    "action": "Gives the face its feeling and moves the chewing muscles. It doesn't move the expressions."
+   }
+  },
+  "trochlearNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Trochlear nerve (IV)",
+    "action": "Moves the superior oblique, turning the eye down and in."
+   },
+   "es": {
+    "name": "Nervio troclear (IV) (patético)",
+    "action": "Mueve el oblicuo superior: lleva el ojo hacia abajo y adentro."
+   }
+  },
+  "upperCanine": {
+   "layer": "bone",
+   "en": {
+    "name": "Upper canine",
+    "action": ""
+   },
+   "es": {
+    "name": "Canino superior",
+    "action": ""
+   }
+  },
+  "upperFirstMolarTooth": {
+   "layer": "bone",
+   "en": {
+    "name": "Upper first molar",
+    "action": ""
+   },
+   "es": {
+    "name": "Primer molar superior",
+    "action": ""
+   }
+  },
+  "upperFirstPremolar": {
+   "layer": "bone",
+   "en": {
+    "name": "Upper first premolar",
+    "action": ""
+   },
+   "es": {
+    "name": "Primer premolar superior",
+    "action": ""
+   }
+  },
+  "upperLateralIncisor": {
+   "layer": "bone",
+   "en": {
+    "name": "Upper lateral incisor",
+    "action": ""
+   },
+   "es": {
+    "name": "Incisivo lateral superior",
+    "action": ""
+   }
+  },
+  "upperMedialIncisor": {
+   "layer": "bone",
+   "en": {
+    "name": "Upper central incisor",
+    "action": ""
+   },
+   "es": {
+    "name": "Incisivo central superior",
+    "action": ""
+   }
+  },
+  "upperSecondMolarTooth": {
+   "layer": "bone",
+   "en": {
+    "name": "Upper second molar",
+    "action": ""
+   },
+   "es": {
+    "name": "Segundo molar superior",
+    "action": ""
+   }
+  },
+  "upperSecondPremolar": {
+   "layer": "bone",
+   "en": {
+    "name": "Upper second premolar",
+    "action": ""
+   },
+   "es": {
+    "name": "Segundo premolar superior",
+    "action": ""
+   }
+  },
+  "vagusNerve": {
+   "layer": "nerve",
+   "en": {
+    "name": "Vagus nerve (X)",
+    "action": "Controls the throat and voice; slows the heart and drives digestion."
+   },
+   "es": {
+    "name": "Nervio vago (X)",
+    "action": "Controla la faringe y la voz; frena el corazón y activa la digestión."
    }
   },
   "c3": {
    "layer": "bone",
+   "en": {
+    "name": "Vertebra C3",
+    "action": ""
+   },
    "es": {
     "name": "Vértebra C3",
-    "action": "Tercera vértebra del cuello."
-   },
+    "action": ""
+   }
+  },
+  "c4": {
+   "layer": "bone",
    "en": {
-    "name": "C3 vertebra",
-    "action": "Third vertebra of the neck."
+    "name": "Vertebra C4",
+    "action": ""
+   },
+   "es": {
+    "name": "Vértebra C4",
+    "action": ""
+   }
+  },
+  "c5": {
+   "layer": "bone",
+   "en": {
+    "name": "Vertebra C5",
+    "action": ""
+   },
+   "es": {
+    "name": "Vértebra C5",
+    "action": ""
+   }
+  },
+  "vomer": {
+   "layer": "bone",
+   "en": {
+    "name": "Vomer",
+    "action": ""
+   },
+   "es": {
+    "name": "Vómer",
+    "action": ""
+   }
+  },
+  "zygomaticBone": {
+   "layer": "bone",
+   "en": {
+    "name": "Zygomatic bone",
+    "action": ""
+   },
+   "es": {
+    "name": "Hueso cigomático",
+    "action": ""
+   }
+  },
+  "zygomaticusMajor": {
+   "layer": "muscle",
+   "nerve": "zygomatic",
+   "en": {
+    "name": "Zygomaticus major",
+    "action": "Pulls the mouth corners up and out to smile."
+   },
+   "es": {
+    "name": "Cigomático mayor",
+    "action": "Lleva las comisuras hacia arriba y afuera para sonreír."
+   }
+  },
+  "zygomaticusMinor": {
+   "layer": "muscle",
+   "nerve": "buccal",
+   "en": {
+    "name": "Zygomaticus minor",
+    "action": "Lifts the upper lip."
+   },
+   "es": {
+    "name": "Cigomático menor",
+    "action": "Eleva el labio superior."
    }
   }
  },
@@ -501,7 +1752,7 @@
   },
   "face.browDown": {
    "muscles": [
-    "corrugator",
+    "corrugatorSupercilii",
     "procerus"
    ],
    "nerves": [
@@ -510,7 +1761,8 @@
   },
   "face.eyeClosure": {
    "muscles": [
-    "orbicularisOculi"
+    "orbitalPartOfOrbicularisOculi",
+    "palpebralPartOfOrbicularisOculi"
    ],
    "nerves": [
     "zygomatic",
@@ -520,7 +1772,8 @@
   "face.noseWrinkle": {
    "muscles": [
     "nasalis",
-    "levatorLabii"
+    "levatorNasolabialis",
+    "procerus"
    ],
    "nerves": [
     "buccal"
@@ -530,7 +1783,7 @@
    "muscles": [
     "zygomaticusMajor",
     "zygomaticusMinor",
-    "levatorAnguli",
+    "levatorAnguliOris",
     "risorius"
    ],
    "nerves": [
@@ -550,7 +1803,8 @@
   },
   "face.upperLipRaise": {
    "muscles": [
-    "levatorLabii",
+    "levatorLabiiSuperioris",
+    "levatorNasolabialis",
     "zygomaticusMinor"
    ],
    "nerves": [
@@ -559,7 +1813,7 @@
   },
   "face.lowerLipDown": {
    "muscles": [
-    "depressorLabii",
+    "depressorLabiiInferioris",
     "platysma"
    ],
    "nerves": [
@@ -570,7 +1824,7 @@
   "face.pout": {
    "muscles": [
     "mentalis",
-    "depressorAnguli"
+    "depressorAnguliOris"
    ],
    "nerves": [
     "marginal"

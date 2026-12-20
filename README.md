@@ -16,7 +16,7 @@ here, and the code that draws it, are shared under the same licence. The rest of
 | `model/body.glb` | The body as glTF (meshopt compression, quantized positions). 1,677 pieces named `<layer>:<key>:<side>`: 55 skin zones, 655 muscles (with fascia, bursae, tendon sheaths and retinacula), 277 bones, 177 ligaments, discs, menisci and capsules (`joint`), 513 nerves and parts of the brain and spinal cord (`nerve`); sides `left`, `right`, `center`. Meters: x to the patient's left, y up, z to the front. |
 | `model/body.kbody` | The same body in a plain binary the phones read without a glTF library (format in `web/scripts/export-native-body.mjs`). |
 | `model/anatomy.json` | `pieces`: name, side and main action of every piece, in English and Spanish, and how deep each muscle lies (0 fascia or bursa, 1 superficial, 2 middle, 3 deep). `aliases`: the keys of the earlier body (until 20/12/26) → the piece that took their place. |
-| `model/face.kface` | The face for the web and the phones: the ICT-FaceKit head and its movements, with Z-Anatomy's face muscles, facial and trigeminal nerves and skull bones tied to the skin, so they move with it (format in `ios/FaceModel.swift` and `web/lib/faceModel.ts`; the web serves it gzipped). Centimeters, same axes. |
+| `model/face.kface` | The face for the web and the phones: the ICT-FaceKit head and its movements, with every Z-Anatomy piece of the head and neck (muscles, bones, teeth and cartilages, the jaw joint and its ligaments, the cranial nerves) tied to the skin, so the face's own pieces move with it (format in `ios/FaceModel.swift` and `web/lib/faceModel.ts`; the web serves it gzipped). Centimeters, same axes. |
 | `model/faceAnatomy.json` | What each piece of the face is and does, and which work in each movement, in English and Spanish. |
 | `web/` | The viewers in three.js, the pain map screen and the face screen (Next.js / React). |
 | `web/scripts/` | How the model is built: the whole Z-Anatomy body, fitted segment by segment onto the earlier skeleton so it sits inside the skin zones → `zanatomy/` (steps in its README) and `build-full-body.mjs`; native export → `export-native-body.mjs`; the face → `face/`. The earlier body: `build-anatomy.mjs` (BodyParts3D, where the skin zones come from), `zanatomy-muscles.py` and `add-zanatomy-muscles.mjs`. |
@@ -38,8 +38,10 @@ are not here.
   segment by segment onto the BodyParts3D skeleton, simplified, nerves made into tubes, names and actions written
   in English and Spanish.
 
-- Face: Z-Anatomy's facial muscles, facial nerve (VII) and its branches, trigeminal nerve (V) and skull bones.
-  Modified: aligned to the BodyParts3D skull, simplified, nerves made into tubes and grouped by branch, everything
+- Face: every Z-Anatomy piece of the head and neck: the muscles of expression, chewing, the eye, the tongue, the
+  palate, the pharynx, the larynx and the neck; each bone, the teeth and the cartilages; the jaw joint and its
+  ligaments; the cranial nerves, with the facial nerve (VII) cut into its branches. Modified: aligned to the
+  BodyParts3D skull, simplified, nerves made into tubes, names and actions written in English and Spanish, everything
   tied to the ICT-FaceKit skin.
 - **ICT-FaceKit**, © 2020 USC Institute for Creative Technologies, MIT licence
   ([repository](https://github.com/USC-ICT/ICT-FaceKit)). The generic head and its expressions. Modified: parts kept,

@@ -13,7 +13,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import * as THREE from "three";
 import type { FaceMovementId } from "@/lib/face";
-import { workingPieces, type FaceLayer, type FacePieceId } from "@/lib/faceAnatomy";
+import { isJoint, workingPieces, type FaceLayer, type FacePieceId } from "@/lib/faceAnatomy";
 import { loadFaceModel, type HeadPart, type Sides } from "@/lib/faceModel";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { painColor } from "@/lib/painMap";
@@ -28,6 +28,8 @@ const CENTER = new THREE.Vector3(0, 0.02, 0.02);
 const DISTANCE = 0.72;
 const TURN: Record<FaceView, number> = { front: 0, right: -1.2, left: 1.2 };
 const BONE = new THREE.Color("#dbd1bd");
+/** Ligaments, discs and the jaw joint's capsule: a pale shade of the app's teal, as on the body. */
+const JOINT = new THREE.Color("#8fc7bd");
 const SELECTED = new THREE.Color("#7fe9da");
 /** What steps back goes towards the studio's dark green. */
 const DARK = new THREE.Color(0.05, 0.1, 0.1);
@@ -38,7 +40,7 @@ const NERVES: Record<string, string> = {
 /** The color of a piece before the movement and the choice paint it. */
 function clayOf(id: string, layer: FaceLayer): THREE.Color {
   if (layer === "nerve") return new THREE.Color(NERVES[id] ?? "#e8e0c7");
-  if (layer === "bone") return BONE.clone();
+  if (layer === "bone") return (isJoint(id) ? JOINT : BONE).clone();
   // Neighbours slightly lighter or darker, so their edges can be told apart.
   let hash = 7;
   for (const c of id) hash = (hash * 31 + c.charCodeAt(0)) % 997;
@@ -58,7 +60,8 @@ const LABEL_Z = 14.5;
 const BEAT = [750, 900, 650, 350];
 const TIMES = 3;
 
-type Look = { movement: FaceMovementId; sides: Sides; layer: FaceLayer; selected: FacePieceId | null };
+/** `isolated`: the chosen piece alone in its layer, the bones as glass around it, so a deep one can be seen whole. */
+type Look = { movement: FaceMovementId; sides: Sides; layer: FaceLayer; selected: FacePieceId | null; isolated: boolean };
 type Stage = {
   look: (view: FaceView, intro?: boolean) => void;
   /** Does the movement; returns how to stop it. */
@@ -69,7 +72,7 @@ type Stage = {
 };
 
 export function FaceViewer({
-  movement, sides, run, layer, selected, view, labels, onPick,
+  movement, sides, run, layer, selected, isolated = false, view, labels, onPick,
 }: {
   movement: FaceMovementId;
   /** How far each side goes, 0 to 1. */
@@ -78,6 +81,8 @@ export function FaceViewer({
   run: number;
   layer: FaceLayer;
   selected: FacePieceId | null;
+  /** The selected piece shown alone (see `Look`). */
+  isolated?: boolean;
   view: { side: FaceView };
   /** What each side did, written beside it. null = no labels. */
   labels: Record<keyof Sides, ReactNode> | null;
@@ -333,8 +338,10 @@ export function FaceViewer({
           skin: [skin, inner, gums, teeth, eyes], muscle: [ghost, eyes, bare], nerve: [ghost, eyes, bare], bone: [ghost, eyes, bare],
         };
         const headParts = [skin, inner, gums, teeth, bare, eyes, ghost];
-        const paint: Stage["paint"] = ({ movement, sides, layer, selected }) => {
-          for (const o of headParts) o.visible = headShown[layer].includes(o);
+        const paint: Stage["paint"] = ({ movement, sides, layer, selected, isolated }) => {
+          const alone = isolated && selected ? selected : null;
+          // Alone, the eyeballs go too: the eye's own muscles reach into them.
+          for (const o of headParts) o.visible = headShown[layer].includes(o) && !(alone && o === eyes);
           const top = Math.max(sides.left, sides.right);
           // Green on the side that moved more; coral on the one that fell short, deeper the less it moved.
           const short = { left: top ? 1 - sides.left / top : 1, right: top ? 1 - sides.right / top : 1 };
@@ -346,13 +353,15 @@ export function FaceViewer({
             p.mesh.visible = p.hair
               ? layer === "skin"
               : layer === "muscle" ? own === "muscle" || own === "bone" : layer === "nerve" ? own !== "skin" : layer === "bone" && own === "bone";
+            if (alone && own === layer && p.group.id !== alone) p.mesh.visible = false;
             if (p.through) p.through.visible = p.mesh.visible;
             // Bones answer a tap under the muscles too, not under the nerves: there a tap between nerves would reach them.
-            p.mesh.userData.touchable = own === layer || (own === "bone" && layer === "muscle");
+            p.mesh.userData.touchable = own === layer || (own === "bone" && layer === "muscle" && !alone);
             if (!p.clay || !p.mesh.visible) continue;
             const color = p.clay.clone();
             // In the nerves layer the muscles stay as a dim, see-through map, so the branches under them show.
-            const dim = layer === "nerve" && own === "muscle";
+            // Around an isolated piece the bones turn to glass too, so one inside the skull or behind the jaw shows.
+            const dim = (layer === "nerve" && own === "muscle") || (!!alone && own === "bone" && layer !== "bone");
             if (dim) color.lerp(DARK, 0.72);
             // Behind the nerves the bone steps back too.
             if (layer === "nerve" && own === "bone") color.multiplyScalar(0.5);
@@ -360,7 +369,8 @@ export function FaceViewer({
             if (own === "nerve" && working.size && !working.has(p.group.id)) color.lerp(DARK, 0.55);
             if (working.has(p.group.id) && own === layer) color.lerp(tone[p.group.side ?? "left"], 0.85);
             const chosen = p.group.id === selected;
-            if (chosen) color.lerp(own === "bone" ? SELECTED : CHOSEN, 0.6);
+            // Alone it keeps its own color: whitened, it would be lost behind the glass bone.
+            if (chosen && !alone) color.lerp(own === "bone" ? SELECTED : CHOSEN, 0.6);
             // What wasn't chosen steps back, so the eye goes to the piece.
             else if (selected && own === layer) color.lerp(DARK, 0.5);
             const material = p.paint as THREE.MeshStandardMaterial;
@@ -434,7 +444,7 @@ export function FaceViewer({
   }, [stage, view]);
 
   const { left, right } = sides;
-  useEffect(() => stage?.paint({ movement, sides: { left, right }, layer, selected }), [stage, movement, left, right, layer, selected]);
+  useEffect(() => stage?.paint({ movement, sides: { left, right }, layer, selected, isolated }), [stage, movement, left, right, layer, selected, isolated]);
   useEffect(() => stage?.play(movement, { left, right }), [stage, movement, left, right, run]);
   useEffect(() => {
     if (selected) stage?.focus(selected);

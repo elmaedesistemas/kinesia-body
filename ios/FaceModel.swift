@@ -25,15 +25,17 @@ nonisolated struct FacePieceInfo: Identifiable {
     let action: String
     /// What happens when it fails (branches of the facial nerve).
     let weak: String?
-    /// The branch of the facial nerve that moves it (muscles).
+    /// The nerve, or branch of the facial nerve, that moves it (muscles).
     let nerve: String?
+    /// A ligament, disc or the jaw joint's capsule, drawn with the bones.
+    var joint = false
 }
 
 /// On the main actor: the texts follow the language chosen in Profile.
 enum FaceAnatomy {
     private struct File: Decodable {
         struct Text: Decodable { let name: String; let action: String; let weak: String? }
-        struct Piece: Decodable { let layer: String; let nerve: String?; let en: Text; let es: Text }
+        struct Piece: Decodable { let layer: String; let nerve: String?; let joint: Bool?; let en: Text; let es: Text }
         struct Movement: Decodable { let muscles: [String]; let nerves: [String] }
         let pieces: [String: Piece]
         let movements: [String: Movement]
@@ -50,8 +52,12 @@ enum FaceAnatomy {
     static func info(_ id: String) -> FacePieceInfo? {
         guard let piece = file?.pieces[id], let layer = FaceLayer(rawValue: piece.layer) else { return nil }
         let text = spanish ? piece.es : piece.en
-        return FacePieceInfo(id: id, layer: layer, name: text.name, action: text.action, weak: text.weak, nerve: piece.nerve)
+        return FacePieceInfo(id: id, layer: layer, name: text.name, action: text.action, weak: text.weak, nerve: piece.nerve,
+                             joint: piece.joint ?? false)
     }
+
+    /// A ligament, disc or the jaw joint's capsule.
+    static func isJoint(_ id: String) -> Bool { file?.pieces[id]?.joint ?? false }
 
     static func layer(of id: String) -> FaceLayer? { file?.pieces[id].flatMap { FaceLayer(rawValue: $0.layer) } }
 

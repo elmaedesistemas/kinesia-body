@@ -11,11 +11,11 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowLeft, RotateCw } from "lucide-react";
+import { ArrowLeft, Focus, RotateCw } from "lucide-react";
 import { FACE_MOVEMENTS, faceChange, faceResult, faceSides, isFaceTest, sideName, type FaceMovementId, type FaceSession } from "@/lib/face";
 import { ZANATOMY_CREDIT_URL } from "@/lib/anatomy";
 import {
-  FACE_CREDIT, FACE_LAYERS, layerPieces, movedBy, movementsUsing, pieceInfo, pieceName, workingPieces, type FaceLayer, type FacePieceId,
+  FACE_CREDIT, FACE_LAYERS, FACIAL_BRANCHES, layerPieces, movedBy, movementsUsing, pieceInfo, pieceName, workingPieces, type FaceLayer, type FacePieceId,
 } from "@/lib/faceAnatomy";
 import type { Sides } from "@/lib/faceModel";
 import { formatDateTime, formatShortDate } from "@/lib/format";
@@ -55,7 +55,13 @@ export function FaceStudio({ patientName, exitHref, sessions }: { patientName: s
   const [run, setRun] = useState(0);
   const [view, setView] = useState<{ side: FaceView }>({ side: "front" });
   const [layer, setLayer] = useState<FaceLayer>("skin");
-  const [piece, setPiece] = useState<FacePieceId | null>(null);
+  const [piece, choosePiece] = useState<FacePieceId | null>(null);
+  /** The chosen piece seen alone: the deep ones (the pterygoids, the eye's and the tongue's muscles) are hidden otherwise. */
+  const [isolated, setIsolated] = useState(false);
+  function setPiece(id: FacePieceId | null) {
+    choosePiece(id);
+    if (!id) setIsolated(false);
+  }
 
   const result = faceResult(test, movement);
   const sides = faceSides(result);
@@ -72,6 +78,7 @@ export function FaceStudio({ patientName, exitHref, sessions }: { patientName: s
   }
   function open(next: FaceLayer, id: FacePieceId | null = null) {
     setLayer(next);
+    setIsolated(false);
     setPiece(id);
   }
   function goTo(id: string | null) {
@@ -84,7 +91,7 @@ export function FaceStudio({ patientName, exitHref, sessions }: { patientName: s
       {/* On a phone the face stays in sight while the results scroll under it. */}
       <div className="stage-light stage-sticky sticky top-27 z-20 h-[44vh] min-h-72 bg-stage lg:absolute lg:inset-0 lg:z-auto lg:h-auto">
         <FaceViewer
-          movement={movement} sides={sides} run={run} layer={layer} selected={piece} view={view} onPick={setPiece}
+          movement={movement} sides={sides} run={run} layer={layer} selected={piece} isolated={isolated && layer !== "skin"} view={view} onPick={setPiece}
           labels={result && layer !== "bone" ? { right: <SideLabel side="right" sides={sides} />, left: <SideLabel side="left" sides={sides} /> } : null}
         />
         <div className="pointer-events-none absolute inset-x-3 top-3 z-20 flex items-center justify-between gap-2 *:pointer-events-auto lg:inset-x-auto lg:top-6 lg:right-6 lg:flex-col lg:items-end">
@@ -183,7 +190,10 @@ export function FaceStudio({ patientName, exitHref, sessions }: { patientName: s
               </>
             )}
             {piece ? (
-              <PieceDetail key={piece} id={piece} movement={movement} onMovement={(id) => { choose(id); setPiece(piece); }} onOpen={open} />
+              <PieceDetail
+                key={piece} id={piece} movement={movement} onMovement={(id) => { choose(id); setPiece(piece); }} onOpen={open}
+                isolated={isolated} onIsolate={() => setIsolated((on) => !on)}
+              />
             ) : (
               <p className="mt-3 text-sm text-white/60">Toca una pieza para saber qué es y qué hace.</p>
             )}
@@ -293,8 +303,9 @@ function changeText(first: number | null, last: number | null): string {
   return change === "better" ? `${size}: mejoró.` : change === "worse" ? `${size}: empeoró.` : `${size}: sin cambio claro.`;
 }
 
-function PieceDetail({ id, movement, onMovement, onOpen }: {
+function PieceDetail({ id, movement, onMovement, onOpen, isolated, onIsolate }: {
   id: FacePieceId; movement: FaceMovementId; onMovement: (id: FaceMovementId) => void; onOpen: (layer: FaceLayer, id: FacePieceId) => void;
+  isolated: boolean; onIsolate: () => void;
 }) {
   const info = pieceInfo(id);
   if (!info) return null;
@@ -308,8 +319,11 @@ function PieceDetail({ id, movement, onMovement, onOpen }: {
       <p className="text-lg font-semibold text-white">{pieceName(id)}</p>
       <p className="mt-1">{info.action}</p>
       {info.weak && <p className="mt-2"><span className="font-semibold text-white">Si falla:</span> {info.weak}</p>}
-      {nerve && (
+      {nerve && FACIAL_BRANCHES.has(nerve) && (
         <p className="mt-2">Lo mueve la <button type="button" className={link} onClick={() => onOpen("nerve", nerve)}>{pieceName(nerve).toLowerCase()} del nervio facial</button>.</p>
+      )}
+      {nerve && !FACIAL_BRANCHES.has(nerve) && (
+        <p className="mt-2">Lo mueve: <button type="button" className={link} onClick={() => onOpen("nerve", nerve)}>{pieceName(nerve)}</button>.</p>
       )}
       {moves.length > 0 && (
         <p className="mt-2">
@@ -327,6 +341,9 @@ function PieceDetail({ id, movement, onMovement, onOpen }: {
           ))}.
         </p>
       )}
+      <button type="button" className={`${textButton} mt-3`} aria-pressed={isolated} onClick={onIsolate}>
+        <Focus className="size-4" /> {isolated ? "Ver todo" : "Aislar"}
+      </button>
     </div>
   );
 }

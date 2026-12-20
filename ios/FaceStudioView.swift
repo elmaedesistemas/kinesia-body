@@ -26,7 +26,11 @@ struct FaceStudioView: View {
     @State private var play = FacePlay(movement: "face.smile", left: 1, right: 1)
     @State private var layer: FaceLayer = .skin
     @State private var look = FaceLook()
-    @State private var pick: FacePick?
+    @State private var pick: FacePick? {
+        didSet { if pick?.id != oldValue?.id { isolated = false } }
+    }
+    /// The chosen piece seen alone: the deep ones (the pterygoids, the eye's and the tongue's muscles) are hidden otherwise.
+    @State private var isolated = false
     @State private var detent: PanelDetent = .compact
 
     private var test: FaceTest? { tests.first { $0.id == testID } }
@@ -77,7 +81,7 @@ struct FaceStudioView: View {
     @ViewBuilder
     private func faceStage(insets: BodyInsets) -> some View {
         if let groups, !groups.isEmpty {
-            FaceSceneView(groups: groups, layer: layer, selected: pick, working: Set(FaceAnatomy.working(movement, in: layer)),
+            FaceSceneView(groups: groups, layer: layer, selected: pick, isolated: isolated, working: Set(FaceAnatomy.working(movement, in: layer)),
                           measured: result?.symmetry != nil, play: play, look: look, insets: insets) { picked in
                 withAnimation(.snappy) {
                     pick = picked
@@ -244,6 +248,7 @@ struct FaceStudioView: View {
             comparison
             if layer == .muscle || layer == .nerve { workingSection }
             if let test, !measured.isEmpty { testSection(test) }
+            if let test { FaceFindingsPhysioView(findings: FaceFindings(movements: test.movements)) }
             otherMovements
             if !tests.isEmpty { datesSection }
             if testsFailed {
@@ -465,6 +470,13 @@ struct FaceStudioView: View {
                         Button { show(item.id, in: .muscle) } label: { chipLabel(item.name, on: false) }
                     }
                 }
+            }
+            if info.layer != .skin {
+                Button { withAnimation(.snappy) { isolated.toggle() } } label: {
+                    Label(isolated ? "Show the whole face" : "Isolate", systemImage: "scope")
+                        .font(.subheadline.weight(.semibold))
+                }
+                .foregroundStyle(.white.opacity(0.8))
             }
             if !alsoIn.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {

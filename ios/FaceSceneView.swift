@@ -59,6 +59,8 @@ struct FaceSceneView: UIViewRepresentable {
     let groups: [FaceGroup]
     let layer: FaceLayer
     let selected: FacePick?
+    /// The selected piece alone in its layer, the bones as glass around it, so a deep one can be seen whole.
+    var isolated = false
     /// The pieces that do the movement, painted by how far their side went.
     let working: Set<String>
     /// Whether there is a result to paint them with; without one they are only marked.
@@ -99,7 +101,7 @@ struct FaceSceneView: UIViewRepresentable {
             coordinator.insets = insets
             coordinator.resized()
         }
-        coordinator.paint(layer: layer, selected: selected, working: working, measured: measured, play: play)
+        coordinator.paint(layer: layer, selected: selected, isolated: isolated, working: working, measured: measured, play: play)
         if coordinator.lastSelected != selected {
             coordinator.lastSelected = selected
             // To the piece chosen, or back to the whole face when it is let go.
@@ -149,7 +151,7 @@ struct FaceSceneView: UIViewRepresentable {
         private let ghost = Coordinator.xray()
         private let gone = Coordinator.invisible()
         private var prepared: String?
-        private var lastPaint: (FaceLayer, FacePick?, Set<String>, Bool, Double, Double)?
+        private var lastPaint: (FaceLayer, FacePick?, Bool, Set<String>, Bool, Double, Double)?
 
         private static let touchable = 2
         private static let untouchable = 1
@@ -370,10 +372,11 @@ struct FaceSceneView: UIViewRepresentable {
 
         // MARK: Look
 
-        func paint(layer: FaceLayer, selected: FacePick?, working: Set<String>, measured: Bool, play: FacePlay) {
-            if let last = lastPaint, last.0 == layer, last.1 == selected, last.2 == working, last.3 == measured,
-               last.4 == play.left, last.5 == play.right { return }
-            lastPaint = (layer, selected, working, measured, play.left, play.right)
+        func paint(layer: FaceLayer, selected: FacePick?, isolated: Bool, working: Set<String>, measured: Bool, play: FacePlay) {
+            if let last = lastPaint, last.0 == layer, last.1 == selected, last.2 == isolated, last.3 == working, last.4 == measured,
+               last.5 == play.left, last.6 == play.right { return }
+            lastPaint = (layer, selected, isolated, working, measured, play.left, play.right)
+            let alone = isolated && layer != .skin ? selected : nil
             for item in drawn where item.group.id != "head" {
                 let group = item.group
                 let own = group.layer
@@ -384,11 +387,14 @@ struct FaceSceneView: UIViewRepresentable {
                 case .nerve: shown = own == .nerve || own == .muscle || own == .bone
                 case .bone: shown = own == .bone
                 }
-                item.node.isHidden = !shown
-                // In the nerves layer the muscles stay as a dim map, out of the way of the finger.
-                let dim = layer == .nerve && own == .muscle
+                // Alone, the other pieces of the layer go (both sides of the one chosen stay when no side was picked).
+                let other = alone.map { own == layer && !($0.id == group.id && ($0.side == nil || $0.side == group.side)) } ?? false
+                item.node.isHidden = !shown || other
+                // In the nerves layer the muscles stay as a dim map, out of the way of the finger; around an isolated
+                // piece the bones turn to glass, so one inside the skull or behind the jaw shows.
+                let dim = (layer == .nerve && own == .muscle) || (alone != nil && own == .bone && layer != .bone)
                 // Bones answer a tap under the muscles too, not under the nerves: there a tap between nerves would reach them.
-                let touchable = own == layer || (own == .bone && layer == .muscle)
+                let touchable = own == layer || (own == .bone && layer == .muscle && alone == nil)
                 item.node.categoryBitMask = shown && !dim && group.id != "hair" && touchable ? Self.touchable : Self.untouchable
                 guard shown else { continue }
                 var color = Self.base(group)
@@ -400,7 +406,8 @@ struct FaceSceneView: UIViewRepresentable {
                     color = measured ? Self.shareColor(share) : Self.mix(color, Self.full, 0.55)
                 }
                 let chosen = selected?.id == group.id && (selected?.side == nil || selected?.side == group.side)
-                if chosen { color = Self.mix(color, (1, 1, 1), 0.6) }
+                // Alone it keeps its own color: whitened, it would be lost behind the glass bone.
+                if chosen && alone == nil { color = Self.mix(color, (1, 1, 1), 0.6) }
                 // What wasn't chosen steps back, so the eye goes to the piece.
                 else if selected != nil && own == layer { color = Self.mix(color, (0.06, 0.12, 0.12), 0.5) }
                 item.material.diffuse.contents = Self.color(color)
@@ -425,6 +432,8 @@ struct FaceSceneView: UIViewRepresentable {
                 case "skin": return skin ? own : ghost
                 case "inner", "gums": return skin ? own : gone
                 case "teeth": return layer == .nerve || skin || layer == .muscle ? own : gone
+                // Alone, the eyeballs go: the eye's own muscles reach into them.
+                case "eyes": return alone == nil ? own : gone
                 default: return own
                 }
             }
@@ -470,7 +479,8 @@ struct FaceSceneView: UIViewRepresentable {
         private static func base(_ group: FaceGroup) -> RGB {
             switch group.layer {
             case .nerve: return nerveColor(group.id)
-            case .bone: return (0.86, 0.82, 0.74)
+            // Ligaments, discs and the jaw joint's capsule in a pale shade of the app's teal, as on the body.
+            case .bone: return FaceAnatomy.isJoint(group.id) ? (0.561, 0.780, 0.741) : (0.86, 0.82, 0.74)
             case .skin: return (0.2, 0.14, 0.1)
             case .muscle:
                 // Neighbours slightly lighter or darker, so their edges can be told apart.

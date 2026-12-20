@@ -21,10 +21,16 @@ def camel(name):
     words = [w for w in re.split(r"[\s,_]+", n) if w]
     return words[0].lower() + "".join(w[:1].upper() + w[1:] for w in words[1:])
 
+# Z-Anatomy names these two the wrong way round: its "ascending part" is the upper fibres (from the skull and neck to
+# the clavicle), which anatomy calls descending, and the other way round.
+SWAPPED = {"Ascending part of trapezius muscle": "Descending part of trapezius muscle",
+           "Descending part of trapezius muscle": "Ascending part of trapezius muscle"}
+
 def node_of(name, system):
     side, base = "center", name
     m = re.search(r"\.([lr])$", name)
     if m: side = "left" if m.group(1) == "l" else "right"; base = name[:-2]
+    base = SWAPPED.get(base, base)
     layer = {"1": "bone", "3": "joint", "4": "muscle", "7": "nerve"}[system]
     return f"{layer}:{rename(layer, camel(base))}:{side}", base.strip(), layer == "muscle" and bool(FASCIA.search(base))
 

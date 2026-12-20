@@ -4,8 +4,9 @@
 //
 // Created by Deiby Mejia Ruiz on 16/12/26.
 //
-// What is under the 3D face: the muscles of expression, the branches of the facial nerve that move them, the
-// nerves that feel the skin, and the bones. Names, what each one does and which of the app's movements use it, from
+// What is under the 3D face: since 20/12/26 every piece of Z-Anatomy's head and neck (the muscles of expression,
+// chewing, the eye, the tongue and the neck; the bones, teeth and cartilages, the jaw joint and ligaments; the cranial
+// nerves, with the facial nerve cut into the branches the app names). Names, what each one does and which of the app's movements use it, from
 // faceAnatomy.json: the same file the iOS and Android apps read, next to the model in face.kface.
 //
 
@@ -28,7 +29,8 @@ export const FACE_CREDIT =
 export type FacePieceId = string;
 
 type Text = { name: string; action: string; weak?: string };
-type Piece = { layer: string; nerve?: string; es: Text; en: Text };
+/** `joint`: drawn with the bones, a ligament, disc or capsule. `nerve`: the nerve or branch that moves a muscle. */
+type Piece = { layer: string; nerve?: string; joint?: boolean; es: Text; en: Text };
 const PIECES: Record<FacePieceId, Piece> = file.pieces;
 const MOVEMENTS: Record<string, { muscles: FacePieceId[]; nerves: FacePieceId[] }> = file.movements;
 
@@ -48,6 +50,11 @@ export function pieceInfo(id: FacePieceId): FacePieceInfo | null {
   if (!piece) return null;
   return { id, layer: piece.layer as FaceLayer, name: piece.es.name, action: piece.es.action, weak: piece.es.weak ?? null, nerve: piece.nerve ?? null };
 }
+
+/** The branches of the facial nerve: the test's own nerves. */
+export const FACIAL_BRANCHES: ReadonlySet<FacePieceId> = new Set(["facialTrunk", "temporal", "zygomatic", "buccal", "marginal", "cervical"]);
+/** A ligament, disc or the capsule of the jaw joint, shown with the bones. */
+export const isJoint = (id: FacePieceId) => PIECES[id]?.joint === true;
 
 export const pieceLayer = (id: FacePieceId): FaceLayer | null => (PIECES[id]?.layer as FaceLayer | undefined) ?? null;
 export const isMuscle = (id: FacePieceId) => pieceLayer(id) === "muscle";
