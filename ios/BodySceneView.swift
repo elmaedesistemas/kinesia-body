@@ -44,6 +44,29 @@ enum BodyViewAngle: CaseIterable, Identifiable {
     }
 }
 
+/// Layers of muscles taken off from the outside in, to reach the deep ones. Same as the web's `PEELS`.
+enum BodyPeel: CaseIterable, Identifiable {
+    case all, middle, deep
+    var id: Self { self }
+
+    var label: LocalizedStringKey {
+        switch self {
+        case .all: "All muscles"
+        case .middle: "Without superficial"
+        case .deep: "Deep only"
+        }
+    }
+
+    /// Muscles at this depth or shallower are taken off.
+    var depth: Int {
+        switch self {
+        case .all: 0
+        case .middle: 1
+        case .deep: 2
+        }
+    }
+}
+
 /// A new id shows the whole body again, even from the same side. No side: from where the camera is now.
 struct BodyLook: Equatable {
     var side: BodyViewAngle? = .front
@@ -73,6 +96,10 @@ struct BodySceneView: UIViewRepresentable {
     let look: BodyLook
     let focus: BodyFocus?
     var insets = BodyInsets()
+    /// Muscle layers taken off from the outside in (`BodyPeel.depth`).
+    var peel = 0
+    /// A muscle shown alone: the other muscles turn into a faint outline and the skin goes.
+    var isolated: String?
     /// Pieces between the camera and a piece chosen by name: hidden, so a deep muscle is seen.
     var onUncover: (Set<String>) -> Void = { _ in }
     let onPick: (BodyPoint?) -> Void
@@ -108,7 +135,7 @@ struct BodySceneView: UIViewRepresentable {
             coordinator.insets = insets
             coordinator.resized()
         }
-        coordinator.paint(layer: layer, hidden: hidden, selected: selected, marks: marks)
+        coordinator.paint(layer: layer, hidden: hidden, selected: selected, marks: marks, peel: peel, isolated: isolated)
         coordinator.place(marks)
         if coordinator.lastLook != look {
             let first = coordinator.lastLook == nil
@@ -161,8 +188,10 @@ struct BodySceneView: UIViewRepresentable {
         private var nodes: [String: SCNNode] = [:]
         private var solid: [String: SCNMaterial] = [:]
         private let ghost = Coordinator.xray()
+        /// The other muscles around an isolated one: fainter than the skin's x-ray, so the chosen one stands out.
+        private let faint = Coordinator.xray(strength: 0.45)
         private let markGroup = SCNNode()
-        private var lastPaint: (BodyLayer, Set<String>, String?, [PainMark])?
+        private var lastPaint: (BodyLayer, Set<String>, String?, [PainMark], Int, String?)?
         private var lastMarks: [PainMark]?
 
         private static let touchable = 2
@@ -341,19 +370,32 @@ struct BodySceneView: UIViewRepresentable {
 
         // MARK: Look
 
-        func paint(layer: BodyLayer, hidden: Set<String>, selected: String?, marks: [PainMark]) {
-            if let last = lastPaint, last.0 == layer, last.1 == hidden, last.2 == selected, last.3 == marks { return }
-            lastPaint = (layer, hidden, selected, marks)
+        func paint(layer: BodyLayer, hidden: Set<String>, selected: String?, marks: [PainMark], peel: Int, isolated: String?) {
+            if let last = lastPaint, last.0 == layer, last.1 == hidden, last.2 == selected, last.3 == marks,
+               last.4 == peel, last.5 == isolated { return }
+            lastPaint = (layer, hidden, selected, marks, peel, isolated)
             var pain: [String: Int] = [:]
             for mark in marks { pain[mark.node] = max(pain[mark.node] ?? 0, mark.intensity) }
+            let alone = isolated.flatMap { nodes[$0] == nil ? nil : $0 }
             for (name, node) in nodes {
                 guard let own = BodyAnatomy.layer(of: name), let material = solid[name] else { continue }
-                let xray = layer == .bone && own == .skin
-                node.isHidden = !(xray || (!hidden.contains(name) && (own == layer || (layer == .muscle && own == .bone))))
-                node.geometry?.materials = [xray ? ghost : material]
-                node.categoryBitMask = !node.isHidden && !xray ? Self.touchable : Self.untouchable
-                node.renderingOrder = xray ? 5 : 0
-                if xray { continue }
+                // Glass: the skin over the bones, or the muscles around an isolated one. Seen, never touched.
+                let glass: SCNMaterial?
+                if let alone {
+                    // The chosen muscle and the bones stay solid; the other muscles are an outline.
+                    node.isHidden = own == .skin
+                    glass = own == .muscle && name != alone ? faint : nil
+                } else {
+                    glass = layer == .bone && own == .skin ? ghost : nil
+                    // Peeled layers go, except the piece chosen: it stays in sight.
+                    let peeled = own == .muscle && BodyAnatomy.depth(of: name) <= peel && name != selected
+                    node.isHidden = !(glass != nil
+                        || (!hidden.contains(name) && !peeled && (own == layer || (layer == .muscle && own == .bone))))
+                }
+                node.geometry?.materials = [glass ?? material]
+                node.categoryBitMask = !node.isHidden && glass == nil ? Self.touchable : Self.untouchable
+                node.renderingOrder = glass != nil ? 5 : 0
+                if glass != nil { continue }
                 var color = Self.rgb(Self.baseColor(name))
                 // Skin zones are large: there only the point is colored, not the whole abdomen.
                 if let intensity = pain[name], own != .skin { color = Self.mix(color, PainColor.rgb(intensity), 0.7) }
@@ -449,8 +491,8 @@ struct BodySceneView: UIViewRepresentable {
             (a.r + (b.r - a.r) * t, a.g + (b.g - a.g) * t, a.b + (b.b - a.b) * t)
         }
 
-        /// The skin seen as glass while the bones are shown: only its edges glow.
-        private static func xray() -> SCNMaterial {
+        /// The skin seen as glass while the bones are shown (or the muscles around an isolated one): only its edges glow.
+        private static func xray(strength: Float = 1) -> SCNMaterial {
             let material = SCNMaterial()
             material.lightingModel = .constant
             material.diffuse.contents = UIColor(red: 0.62, green: 0.72, blue: 0.76, alpha: 1)
@@ -460,7 +502,7 @@ struct BodySceneView: UIViewRepresentable {
             material.shaderModifiers = [
                 .fragment: """
                 float rim = 1.0 - abs(dot(normalize(_surface.normal), normalize(_surface.view)));
-                float alpha = 0.05 + 0.42 * pow(rim, 2.4);
+                float alpha = (0.05 + 0.42 * pow(rim, 2.4)) * \(strength);
                 _output.color = float4(0.62 * alpha, 0.72 * alpha, 0.76 * alpha, alpha);
                 """,
             ]

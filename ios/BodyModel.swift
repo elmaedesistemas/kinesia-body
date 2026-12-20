@@ -31,6 +31,8 @@ nonisolated enum BodyAnatomy {
         struct Text: Decodable { let name: String; let side: String?; let action: String? }
         let en: Text
         let es: Text
+        /// Muscles only: 1 superficial, 2 middle, 3 deep.
+        let depth: Int?
     }
 
     private static let entries: [String: Entry] = {
@@ -45,6 +47,12 @@ nonisolated enum BodyAnatomy {
         guard let entry = entries[node] else { return nil }
         let text = spanish ? entry.es : entry.en
         return BodyPieceInfo(name: text.name, side: text.side, action: text.action)
+    }
+
+    /// How deep a muscle lies, from the skin in: 1 superficial, 2 middle, 3 deep. 0 for anything that isn't a muscle.
+    static func depth(of node: String) -> Int {
+        guard layer(of: node) == .muscle else { return 0 }
+        return entries[node]?.depth ?? 1
     }
 
     static func layer(of node: String) -> BodyLayer? { BodyLayer(rawValue: String(node.split(separator: ":").first ?? "")) }

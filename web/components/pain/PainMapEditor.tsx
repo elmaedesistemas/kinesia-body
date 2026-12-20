@@ -11,9 +11,9 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
-import { ArrowLeft, EyeOff, Minus, Plus, RotateCcw, Trash2, X } from "lucide-react";
+import { ArrowLeft, EyeOff, Focus, Minus, Plus, RotateCcw, Trash2, X } from "lucide-react";
 import { savePainMap, deletePainMap } from "@/app/(panel)/pain-actions";
-import { ANATOMY_CREDIT, ANATOMY_CREDIT_URL, LAYERS, pieceInfo, ZANATOMY_CREDIT, ZANATOMY_CREDIT_URL, type Layer } from "@/lib/anatomy";
+import { ANATOMY_CREDIT, ANATOMY_CREDIT_URL, LAYERS, PEELS, peelDepth, pieceInfo, ZANATOMY_CREDIT, ZANATOMY_CREDIT_URL, type Layer, type Peel } from "@/lib/anatomy";
 import { formatDateTime, formatShortDate } from "@/lib/format";
 import { MAX_MARKS, PAIN_QUALITIES, earlierIntensity, painColor, type PainMap, type PainMark, type PainQuality } from "@/lib/painMap";
 import { BODY_PIECES } from "@/lib/bodyPieces";
@@ -69,6 +69,8 @@ export function PainMapEditor({
   const [layer, setLayer] = useState<Layer>("muscle");
   const [view, setView] = useState<{ side: BodyView }>({ side: "front" });
   const [hidden, setHidden] = useState<ReadonlySet<string>>(new Set());
+  const [peel, setPeel] = useState<Peel>("all");
+  const [isolated, setIsolated] = useState<string | null>(null);
   const [point, setPoint] = useState<BodyPoint | null>(null);
   const [focus, setFocus] = useState<{ node: string } | null>(null);
   const [intensity, setIntensity] = useState(5);
@@ -102,6 +104,13 @@ export function PainMapEditor({
   function changeLayer(next: Layer) {
     setLayer(next);
     setPoint(null);
+    setIsolated(null);
+  }
+
+  /** One muscle alone, the camera on it: to see a deep one whole. */
+  function isolate(node: string | null) {
+    setIsolated(node);
+    if (node) setFocus({ node });
   }
 
   /** Goes to a piece: changes the layer and brings it back if it was hidden. */
@@ -142,6 +151,7 @@ export function PainMapEditor({
       <div className="stage-light relative h-[50vh] min-h-80 lg:absolute lg:inset-0 lg:h-auto">
         <BodyViewer
           layer={layer} view={view} hidden={hidden} selected={point?.node ?? null} focus={focus} marks={shown}
+          peel={peelDepth(peel)} isolated={isolated}
           onPick={choose} onFocused={choose}
         />
       </div>
@@ -205,7 +215,12 @@ export function PainMapEditor({
                   Marcar dolor aquí
                 </button>
               )}
-              {info.layer !== "skin" && (
+              {info.layer === "muscle" && (
+                <button type="button" className={textButton} aria-pressed={isolated === point.node} onClick={() => isolate(isolated === point.node ? null : point.node)}>
+                  <Focus className="size-4" /> {isolated === point.node ? "Ver todo" : "Aislar"}
+                </button>
+              )}
+              {info.layer !== "skin" && !isolated && (
                 <button type="button" className={textButton} onClick={() => { setHidden(new Set([...hidden, point.node])); setPoint(null); }}>
                   <EyeOff className="size-4" /> Ver debajo
                 </button>
@@ -288,6 +303,12 @@ export function PainMapEditor({
       {/* Over the body: what is seen and from where. Only the controls take touches: the rest goes to the body. */}
       <div className="pointer-events-none absolute top-3 right-3 z-20 flex flex-col items-end gap-2 *:pointer-events-auto sm:top-6 sm:right-6">
         <Segmented label="Capa" options={LAYERS} value={layer} onChange={changeLayer} />
+        {layer === "muscle" && !isolated && <Segmented label="Músculos que se ven" options={PEELS} value={peel} onChange={setPeel} />}
+        {isolated && (
+          <button type="button" className={chip(true)} onClick={() => isolate(null)}>
+            <Focus className="mr-1.5 inline size-3.5" />Ver todo el cuerpo
+          </button>
+        )}
         <Views options={VIEWS} value={view.side} onChange={(side) => setView({ side })} />
         {hidden.size > 0 && (
           <button type="button" className={chip(false)} onClick={() => setHidden(new Set())}>

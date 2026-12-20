@@ -11,7 +11,7 @@ import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
-import type { Layer } from "@/lib/anatomy";
+import { muscleDepth, type Layer } from "@/lib/anatomy";
 import { painColor, type PainMark } from "@/lib/painMap";
 import { openStudio, xrayMaterial } from "../studio/scene";
 
@@ -37,7 +37,11 @@ function baseColor(node: string): THREE.Color {
   return color;
 }
 
-type Look = { layer: Layer; hidden: ReadonlySet<string>; selected: string | null; marks: PainMark[] };
+/**
+ * `peel`: muscles this deep or shallower are taken off (0 = none). `isolated`: one muscle shown alone, the others as a
+ * faint outline and the skin gone, so a deep muscle can be seen whole.
+ */
+type Look = { layer: Layer; hidden: ReadonlySet<string>; selected: string | null; marks: PainMark[]; peel: number; isolated: string | null };
 type Piece = THREE.Mesh<THREE.BufferGeometry, THREE.Material>;
 
 /** What React tells the scene to do. */
@@ -56,6 +60,8 @@ export function BodyViewer({
   selected,
   focus,
   marks,
+  peel = 0,
+  isolated = null,
   calm = false,
   onPick,
   onFocused,
@@ -68,6 +74,10 @@ export function BodyViewer({
   /** A piece chosen from the list: the camera goes to it. A new object repeats it. */
   focus: { node: string } | null;
   marks: PainMark[];
+  /** Muscle layers taken off from the outside in: 0 none, 1 the superficial ones, 2 also the middle ones. */
+  peel?: number;
+  /** A muscle shown alone: the others turn into a faint outline and the skin goes. */
+  isolated?: string | null;
   /** Inside a page that scrolls: it turns, but the wheel and a vertical swipe move the page. Fixed on mount. */
   calm?: boolean;
   onPick: (point: BodyPoint | null) => void;
@@ -124,6 +134,8 @@ export function BodyViewer({
 
     const solid = new Map<string, THREE.MeshStandardMaterial>();
     const ghost = xrayMaterial();
+    // The other muscles around an isolated one: fainter than the skin's x-ray, so the chosen one stands out.
+    const faint = xrayMaterial(0.45);
     const group = new THREE.Group();
     scene.add(group);
 
@@ -165,16 +177,28 @@ export function BodyViewer({
     scene.add(glow);
 
     /** What is shown and in which color. */
-    const paint = ({ layer, hidden, selected, marks }: Look) => {
+    const paint = ({ layer, hidden, selected, marks, peel, isolated }: Look) => {
       const pain = new Map<string, number>();
       for (const m of marks) pain.set(m.node, Math.max(pain.get(m.node) ?? 0, m.intensity));
+      const alone = isolated && pieces.has(isolated) ? isolated : null;
       for (const [node, mesh] of pieces) {
         const own = node.split(":")[0] as Layer;
-        const xray = layer === "bone" && own === "skin";
-        mesh.visible = xray || (!hidden.has(node) && (own === layer || (layer === "muscle" && own === "bone")));
-        mesh.material = xray ? ghost : solid.get(node)!;
-        mesh.userData.touchable = mesh.visible && !xray;
-        if (xray) continue;
+        if (alone) {
+          // The chosen muscle and the bones stay solid; the other muscles are an outline you can't touch.
+          const outline = own === "muscle" && node !== alone;
+          mesh.visible = own !== "skin";
+          mesh.material = outline ? faint : solid.get(node)!;
+          mesh.userData.touchable = mesh.visible && !outline;
+          if (outline || !mesh.visible) continue;
+        } else {
+          const xray = layer === "bone" && own === "skin";
+          // Peeled layers go, except the piece chosen: it stays in sight.
+          const peeled = own === "muscle" && muscleDepth(node) <= peel && node !== selected;
+          mesh.visible = xray || (!hidden.has(node) && !peeled && (own === layer || (layer === "muscle" && own === "bone")));
+          mesh.material = xray ? ghost : solid.get(node)!;
+          mesh.userData.touchable = mesh.visible && !xray;
+          if (xray) continue;
+        }
         const color = baseColor(node);
         // Skin zones are large: there only the point is colored, not the whole abdomen.
         const intensity = pain.get(node);
@@ -186,7 +210,7 @@ export function BodyViewer({
         clay.emissiveIntensity = node === selected ? 0.12 : 0;
       }
       const chosen = selected ? pieces.get(selected) : undefined;
-      glow.visible = !!chosen?.visible;
+      glow.visible = !!chosen?.visible && !alone;
       if (chosen) {
         glow.geometry = chosen.geometry;
         glow.matrix.copy(chosen.matrixWorld);
@@ -250,6 +274,7 @@ export function BodyViewer({
       });
       solid.forEach((m) => m.dispose());
       ghost.dispose();
+      faint.dispose();
       dotShape.dispose();
       glow.material.dispose();
       studio.close();
@@ -270,7 +295,7 @@ export function BodyViewer({
     if (point) focused.current(point);
   }, [stage, focus]);
 
-  useEffect(() => stage?.paint({ layer, hidden, selected, marks }), [stage, layer, hidden, selected, marks]);
+  useEffect(() => stage?.paint({ layer, hidden, selected, marks, peel, isolated }), [stage, layer, hidden, selected, marks, peel, isolated]);
   useEffect(() => stage?.placeMarks(marks), [stage, marks]);
 
   return (

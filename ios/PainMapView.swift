@@ -26,6 +26,8 @@ struct PainMapView: View {
     @State private var layer: BodyLayer = .muscle
     @State private var look = BodyLook()
     @State private var hidden: Set<String> = []
+    @State private var peel: BodyPeel = .all
+    @State private var isolated: String?
     @State private var point: BodyPoint?
     @State private var focus: BodyFocus?
     @State private var intensity = 5
@@ -106,7 +108,8 @@ struct PainMapView: View {
     private func bodyStage(insets: BodyInsets) -> some View {
         if let pieces, !pieces.isEmpty {
             BodySceneView(pieces: pieces, layer: layer, hidden: hidden, selected: point?.node, marks: shown,
-                          look: look, focus: focus, insets: insets, onUncover: { hidden.formUnion($0) }) { picked in
+                          look: look, focus: focus, insets: insets, peel: peel.depth, isolated: isolated,
+                          onUncover: { if isolated == nil { hidden.formUnion($0) } }) { picked in
                 withAnimation(.snappy) {
                     point = picked
                     // An open piece needs the panel; nothing open gives the body back its room.
@@ -177,6 +180,7 @@ struct PainMapView: View {
                     Button {
                         layer = option
                         point = nil
+                        isolated = nil
                     } label: {
                         if option == layer { Label(layerLabel(option), systemImage: "checkmark") } else { Text(layerLabel(option)) }
                     }
@@ -185,6 +189,23 @@ struct PainMapView: View {
                 floatingLabel(layerLabel(layer), icon: "square.3.layers.3d")
             }
             .accessibilityLabel("Layer")
+            if layer == .muscle && isolated == nil {
+                Menu {
+                    ForEach(BodyPeel.allCases) { option in
+                        Button { peel = option } label: {
+                            if option == peel { Label(option.label, systemImage: "checkmark") } else { Text(option.label) }
+                        }
+                    }
+                } label: {
+                    floatingLabel(peel.label, icon: "square.stack.3d.down.right")
+                }
+                .accessibilityLabel("Muscles shown")
+            }
+            if isolated != nil {
+                Button { isolated = nil } label: {
+                    floatingLabel("Show every muscle", icon: "scope")
+                }
+            }
             Menu {
                 ForEach(BodyViewAngle.allCases) { side in
                     Button { look = BodyLook(side: side) } label: {
@@ -324,7 +345,19 @@ struct PainMapView: View {
                     }
                     .disabled(marks.count >= PainMapRepository.maxMarks)
                 }
-                if BodyAnatomy.layer(of: point.node) != .skin {
+                if BodyAnatomy.layer(of: point.node) == .muscle {
+                    let alone = isolated == point.node
+                    Button {
+                        isolated = alone ? nil : point.node
+                        // The camera goes to it, so the whole muscle is in sight.
+                        if !alone { focus = BodyFocus(node: point.node) }
+                    } label: {
+                        Label(alone ? "Show every muscle" : "Isolate", systemImage: "scope")
+                            .font(.subheadline.weight(.semibold))
+                    }
+                    .foregroundStyle(.white.opacity(0.8))
+                }
+                if BodyAnatomy.layer(of: point.node) != .skin && isolated == nil {
                     Button {
                         hidden.insert(point.node)
                         self.point = nil
